@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-11-27",
-  "nextCountry": "Spain",
+  "lastRun": "2026-12-05",
+  "nextCountry": "Portugal",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -17800,6 +17800,156 @@
       "nextReviewAt": "2026-12-27",
       "scope": "Local shore orientation applied; new dynamic measurements and cameras not integrated.",
       "evidence": "runs/2026-11-27.json"
+    },
+    {
+      "locationId": "eea-ES522M085996",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES705M0191772",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES111M03469",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES130M075561",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES130M075560",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES111M071177",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES111M071178",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES111M073207",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES111M053130",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES111M01632",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES114M003281",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES111M067163",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES114M022336",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES114M022326",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-ES114M029354",
+      "country": "Spain",
+      "waterType": "coastal",
+      "status": "integrated",
+      "checkedAt": "2026-12-05",
+      "nextReviewAt": "2027-01-04",
+      "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
+      "evidence": "runs/2026-12-05.json"
     }
   ]
 }

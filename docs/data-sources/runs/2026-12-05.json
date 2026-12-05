@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-05",
+  "status": "completed",
+  "researchStarted": "2026-11-30",
+  "scope": "Fifteen Spanish coastal sites. Source/camera screening completed with unresolved candidates explicitly deferred; local shore orientations applied. No new dynamic measurements enabled.",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "locationsReviewed": 15,
+    "locationsPrepared": 15,
+    "locationsWithNewLiveCoverage": 15,
+    "dynamicAdaptersAdded": 0,
+    "cameraSourcesBrowserReviewed": 3,
+    "newCamerasVerified": 1,
+    "newCamerasIntegrated": 0,
+    "shoreOrientationsDetermined": 15,
+    "shoreOrientationsApplied": 15
+  },
+  "production": {
+    "schema": "Exact15 active coastal identities/coordinates matched; all bearings null before guarded import. RLS enabled; anon SELECT/authenticated UPDATE denied. No DDL or grants changed.",
+    "import": "supabase/imports/20261205_spain_shore_orientations.sql",
+    "schedule": "One active minute safe-to-swim-source-checks job. Wind and model canaries checked December5; UiRaS observations advancing. Official-temperature last success November30; storm last success November1. These failed observations are not fresh. No duplicate cron or manual collection/contact call.",
+    "api": "Lake/coastal limit15 offset0 lists returned items,total,nations; all15 detail IDs/coordinates/bearings, weather+marine bindings and observations envelopes validated. All15 reach wind assessment without missing shoreOrientation."
+  },
+  "geometry": {
+    "snapshot": "data/shorelines/2026-12-04-spain-osm.json",
+    "license": "ODbL-1.0 OpenStreetMap contributors",
+    "method": "Seven local60m weighted right normals and eight individually reviewed beach chords. North-up directed geometry checked with land left/water right; competing headlands, piers and rocky loops excluded. All estimates, not surveyed. Existing603 records unchanged.",
+    "correction": "Research download omitted type:way; restored when constructing canonical snapshot. Initial no-local-coastline result was an input-format error, not absent geometry."
+  },
+  "providers": [
+    {
+      "sourceId": "es-meteogalicia-beach-forecast",
+      "status": "candidate",
+      "url": "https://www.meteogalicia.gal/datosred/infoweb/meteo/docs/rss/JSON_Pred_Praia_es.pdf",
+      "probeUrl": "https://servizos.meteogalicia.gal/mgrss/predicion/jsonPredPraia.action?idPraia=1875",
+      "evidence": "Actual December5 JSON read: predPraia1875 Praia de Ézaro42.9074,-9.1275; December5-7 forecast water temperatures15/15/15 Celsius. Forecast validity dates, no issue timestamp. mar/vento categorical, not wave height/current measurement. -9999 missing sentinel in docs. Earlier parameterless HTML error omitted mandatory idPraia and did not establish provider outage. Catalogue Ézaro335m away; beach coverage/terms unresolved, no binding. Existing Open-Meteo preserved.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "sourceId": "es-sergas-bathing",
+      "status": "candidate",
+      "url": "https://abertos.sergas.gal/dataset/mapa-augas-bano-galicia",
+      "probeUrl": "https://abertos.sergas.gal/dataset/54b34087-d1b7-4035-b0f1-a9c1aa681a9b/resource/3ce1e6bf-a073-4c93-b289-e87f2ed667c8/download/resultados-analiticos-rabg-campana.csv",
+      "evidence": "Primary catalogue declares CC BY4.0, weekly seasonal updates, last update October1,2026. Actual CSV read returned502 HTML341bytes. No parsed sample, no current safety or individual station mapping asserted. Cianobacteria guidance is not a current beach alert.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "sourceId": "es-aemet",
+      "status": "awaiting-access",
+      "url": "https://opendata.aemet.es/dist/",
+      "evidence": "Official OpenData API documents CAP coastal warning resource; API-key configuration not established. No account created, no secret guessed and no official warning assigned.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "sourceId": "es-puertos",
+      "status": "candidate",
+      "url": "https://portuscopia.puertos.es/",
+      "documentation": "https://www.puertos.es/servicios/oceanografia/faqs",
+      "evidence": "Official hourly buoy/model services screened. No parsed current payload, terms/rate-limit agreement or exact beach/station representativeness established. Regional/offshore wave/current data not assigned by proximity.",
+      "reviewAfter": "2027-01-04"
+    }
+  ],
+  "cameras": [
+    {
+      "cameraId": "es-santander-skyline-sardinero",
+      "consideredLocationIds": [
+        "eea-ES130M075561",
+        "eea-ES130M075560"
+      ],
+      "locationIds": [],
+      "operator": "SkylineWebcams",
+      "sourcePage": "https://www.skylinewebcams.com/es/webcam/espana/cantabria/santander/playa-del-sardinero.html",
+      "coordinates": null,
+      "checkedAt": "2026-12-05T09:00:00Z",
+      "type": "external-player",
+      "status": "unavailable",
+      "freshness": "Unable to play media in ordinary Chrome; current date time-lapse link/server clock does not prove live image.",
+      "coverage": "Sardinero panorama advertised; exact mount/FOV unverified",
+      "embedding": "No permission assumed; not integrated",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "cameraId": "es-santander-sardicam",
+      "consideredLocationIds": [
+        "eea-ES130M075561",
+        "eea-ES130M075560"
+      ],
+      "locationIds": [],
+      "operator": "SardiCam / epicDay / oroojo",
+      "sourcePage": "https://www.stream.somocam.com/",
+      "coordinates": null,
+      "checkedAt": "2026-12-05T09:00:00Z",
+      "type": "external-player",
+      "status": "candidate",
+      "freshness": "Angelcam iframe remained blank; no changing frames established",
+      "coverage": "Operator describes both Sardinero beaches; exact mount/FOV unresolved",
+      "embedding": "No permission assumed; not integrated",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "cameraId": "es-g24-baiona",
+      "consideredLocationIds": [
+        "eea-ES114M003281"
+      ],
+      "locationIds": [],
+      "operator": "G24 / CRTVG",
+      "sourcePage": "https://camarasweb.g24.gal/camviewer/?camera=TLjRm3gHiHCkieU5d5TwJb",
+      "coordinates": {
+        "latitude": 42.117771,
+        "longitude": -8.851633,
+        "precision": "operator map link; mount not independently verified"
+      },
+      "checkedAt": "2026-12-05T09:03:53Z",
+      "type": "external-player",
+      "status": "candidate",
+      "freshness": "Two changing PTZ frames observed in primary live viewer; no capture-date overlay. One functioning camera verified, no bathing-site assignment verified.",
+      "coverage": "Frames show Parador rocky headland/open sea/Cíes. Barbeira beach not established in actual frames; operator says360degree Parador camera. Published map pin may describe locality rather than mount.",
+      "embedding": "No permission assumed; not integrated",
+      "reviewAfter": "2027-01-04"
+    }
+  ],
+  "cameraSearches": [
+    {
+      "locationId": "eea-ES522M085996",
+      "query": "PLATGETES DE BELLVER PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "No exact-site updating primary-source camera established. Search result webcam labels, old videos and nearby town views are insufficient.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES705M0191772",
+      "query": "PLAYA ?GUILA (EL) PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "Playa del Inglés/hotel/other-island coast cameras not substituted for Águila.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M03469",
+      "query": "PLAYA ?ZARO PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "Dumbría official waterfall camera is not Ézaro beach.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES130M075561",
+      "query": "PLAYA 1? SARDINERO PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "candidate",
+      "evidence": "Skyline unable to play; SardiCam blank player.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES130M075560",
+      "query": "PLAYA 2? SARDINERO PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "candidate",
+      "evidence": "Skyline unable to play; SardiCam blank player.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M071177",
+      "query": "PLAYA A AGUIEIRA PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "No exact-site updating primary-source camera established. Search result webcam labels, old videos and nearby town views are insufficient.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M071178",
+      "query": "PLAYA A AGUIEIRA PM2 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "No exact-site updating primary-source camera established. Search result webcam labels, old videos and nearby town views are insufficient.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M073207",
+      "query": "PLAYA A AMEIXIDA PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "No exact-site updating primary-source camera established. Search result webcam labels, old videos and nearby town views are insufficient.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M053130",
+      "query": "PLAYA A AREA MAIOR PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "No exact-site updating primary-source camera established. Search result webcam labels, old videos and nearby town views are insufficient.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M01632",
+      "query": "PLAYA A AREI?A BRANCA PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "No exact-site updating primary-source camera established. Search result webcam labels, old videos and nearby town views are insufficient.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES114M003281",
+      "query": "PLAYA A BARBEIRA PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "candidate",
+      "evidence": "G24 Parador PTZ changing view; Barbeira not confirmed visible.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M067163",
+      "query": "PLAYA A BARCA PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "No exact-site updating primary-source camera established. Search result webcam labels, old videos and nearby town views are insufficient.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES114M022336",
+      "query": "PLAYA A BARCELA PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "O Grove official tourism links A Lanzada/harbour views, not Barcela/Barrosa.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES114M022326",
+      "query": "PLAYA A BARROSA PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "O Grove official tourism links A Lanzada/harbour views, not Barcela/Barrosa.",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES114M029354",
+      "query": "PLAYA A BORNA PM1 webcam / cámara; local operator, municipality and tourism context",
+      "checkedDuring": "2026-11-30/2026-12-05",
+      "status": "not-found",
+      "evidence": "No exact-site updating primary-source camera established. Search result webcam labels, old videos and nearby town views are insufficient.",
+      "reviewAfter": "2027-01-04"
+    }
+  ],
+  "cameraPrimaryReferences": [
+    "https://turismo.santander.es/conoce-la-ciudad/santander-360",
+    "https://visitogrove.com/cat/-45",
+    "https://dumbria.gal/gl/actualidade/fervenza-do-ezaro-en-directo"
+  ],
+  "locations": [
+    {
+      "locationId": "eea-ES522M085996",
+      "sourceTargetIds": [
+        "eea:eea-ES522M085996",
+        "open-meteo-marine:eea-ES522M085996",
+        "open-meteo-weather:eea-ES522M085996"
+      ],
+      "shoreOrientation": 174,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES705M0191772",
+      "sourceTargetIds": [
+        "eea:eea-ES705M0191772",
+        "open-meteo-marine:eea-ES705M0191772",
+        "open-meteo-weather:eea-ES705M0191772"
+      ],
+      "shoreOrientation": 141,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M03469",
+      "sourceTargetIds": [
+        "eea:eea-ES111M03469",
+        "open-meteo-marine:eea-ES111M03469",
+        "open-meteo-weather:eea-ES111M03469"
+      ],
+      "shoreOrientation": 225,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES130M075561",
+      "sourceTargetIds": [
+        "eea:eea-ES130M075561",
+        "open-meteo-marine:eea-ES130M075561",
+        "open-meteo-weather:eea-ES130M075561"
+      ],
+      "shoreOrientation": 43,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES130M075560",
+      "sourceTargetIds": [
+        "eea:eea-ES130M075560",
+        "open-meteo-marine:eea-ES130M075560",
+        "open-meteo-weather:eea-ES130M075560"
+      ],
+      "shoreOrientation": 63,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M071177",
+      "sourceTargetIds": [
+        "eea:eea-ES111M071177",
+        "open-meteo-marine:eea-ES111M071177",
+        "open-meteo-weather:eea-ES111M071177"
+      ],
+      "shoreOrientation": 85,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M071178",
+      "sourceTargetIds": [
+        "eea:eea-ES111M071178",
+        "open-meteo-marine:eea-ES111M071178",
+        "open-meteo-weather:eea-ES111M071178"
+      ],
+      "shoreOrientation": 315,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M073207",
+      "sourceTargetIds": [
+        "eea:eea-ES111M073207",
+        "open-meteo-marine:eea-ES111M073207",
+        "open-meteo-weather:eea-ES111M073207"
+      ],
+      "shoreOrientation": 163,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M053130",
+      "sourceTargetIds": [
+        "eea:eea-ES111M053130",
+        "open-meteo-marine:eea-ES111M053130",
+        "open-meteo-weather:eea-ES111M053130"
+      ],
+      "shoreOrientation": 219,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M01632",
+      "sourceTargetIds": [
+        "eea:eea-ES111M01632",
+        "open-meteo-marine:eea-ES111M01632",
+        "open-meteo-weather:eea-ES111M01632"
+      ],
+      "shoreOrientation": 224,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES114M003281",
+      "sourceTargetIds": [
+        "eea:eea-ES114M003281",
+        "open-meteo-marine:eea-ES114M003281",
+        "open-meteo-weather:eea-ES114M003281"
+      ],
+      "shoreOrientation": 105,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES111M067163",
+      "sourceTargetIds": [
+        "eea:eea-ES111M067163",
+        "open-meteo-marine:eea-ES111M067163",
+        "open-meteo-weather:eea-ES111M067163"
+      ],
+      "shoreOrientation": 181,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES114M022336",
+      "sourceTargetIds": [
+        "eea:eea-ES114M022336",
+        "open-meteo-marine:eea-ES114M022336",
+        "open-meteo-weather:eea-ES114M022336"
+      ],
+      "shoreOrientation": 358,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES114M022326",
+      "sourceTargetIds": [
+        "eea:eea-ES114M022326",
+        "open-meteo-marine:eea-ES114M022326",
+        "open-meteo-weather:eea-ES114M022326"
+      ],
+      "shoreOrientation": 114,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    },
+    {
+      "locationId": "eea-ES114M029354",
+      "sourceTargetIds": [
+        "eea:eea-ES114M029354",
+        "open-meteo-marine:eea-ES114M029354",
+        "open-meteo-weather:eea-ES114M029354"
+      ],
+      "shoreOrientation": 198,
+      "checkedAt": "2026-12-05",
+      "reviewAfter": "2027-01-04"
+    }
+  ],
+  "validation": {
+    "tests": 135,
+    "lint": "passed",
+    "build": "passed",
+    "geometry": "618 bearings reproduced; previous603 unchanged",
+    "postgres": "Actual15-row disposable transaction: update15, preserve custom metadata, rerun update0, all15 rows including updated_at identical. Rolled back.",
+    "ui": "No UI component change;15 actual production details passed through getWindAssessment, missing shoreOrientation absent."
+  }
+}

@@ -644,3 +644,7 @@ Completed the fifteen coastal reviews begun November24:15 local shore bearings a
 ## 2026-11-27 — Cyprus coastal shores
 
 15 first-time coastal reviews:15 local estimated bearings applied and production API/wind-assessment verified;603 reproducible total. Historic official BWD CSV access403; current regional sea bulletin is not a beach measurement. Limassol Marina operator browser player fails despite a fresh poster: cameras verified/integrated0/0. No schema, adapter or schedule change.135 tests, lint/build and actual15-row PostgreSQL idempotence pass. [Evidence](runs/2026-11-27.json). Next country Spain; unresolved research dueDecember27.
+
+## 2026-12-05 — Spain batch completed
+
+15 coastal sites reviewed;15 local shore orientations determined and applied to the authoritative database and verified through the production API and wind assessment. Seven weighted local normals and eight individually reviewed beach chords;618 total reproducible orientations. One changing G24 camera verified, zero beach camera assignments integrated: Barbeira visibility/mount unresolved. Sardinero players failed/blank. MeteoGalicia forecast and SERGAS sample candidates remain deferred with evidence and January4 review dates; no new dynamic adapter. Full evidence: `runs/2026-12-05.json`. Next country: Portugal.

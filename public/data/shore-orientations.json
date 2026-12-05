@@ -20999,6 +20999,458 @@
           }
         ]
       }
+    },
+    {
+      "locationId": "eea-ES522M085996",
+      "latitude": 40.0567,
+      "longitude": 0.0958,
+      "seaBearing": 174,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "wayIds": [
+          160450188
+        ],
+        "reviewedVertexIndices": [
+          17,
+          19
+        ],
+        "reviewNote": "Central local cove chord; both flanking rocky bends excluded.",
+        "wayVersions": [
+          {
+            "id": 160450188,
+            "version": 9
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES705M0191772",
+      "latitude": 27.7758,
+      "longitude": -15.5286,
+      "seaBearing": 141,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "length-weighted-local-coastline-right-normal",
+        "wayIds": [
+          25991391
+        ],
+        "reviewNote": "North-up local directed shoreline reviewed: water on right. Small landward catalogue offsets retained; no relocation or neighbouring beach substitution.",
+        "wayVersions": [
+          {
+            "id": 25991391,
+            "version": 89
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES111M03469",
+      "latitude": 42.9096,
+      "longitude": -9.1303,
+      "seaBearing": 225,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "length-weighted-local-coastline-right-normal",
+        "wayIds": [
+          246150229
+        ],
+        "reviewNote": "North-up local directed shoreline reviewed: water on right. Small landward catalogue offsets retained; no relocation or neighbouring beach substitution.",
+        "wayVersions": [
+          {
+            "id": 246150229,
+            "version": 9
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES130M075561",
+      "latitude": 43.4733,
+      "longitude": -3.7815,
+      "seaBearing": 43,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "length-weighted-local-coastline-right-normal",
+        "wayIds": [
+          100542115
+        ],
+        "reviewNote": "North-up local directed shoreline reviewed: water on right. Small landward catalogue offsets retained; no relocation or neighbouring beach substitution.",
+        "wayVersions": [
+          {
+            "id": 100542115,
+            "version": 81
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES130M075560",
+      "latitude": 43.4776,
+      "longitude": -3.7858,
+      "seaBearing": 63,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "length-weighted-local-coastline-right-normal",
+        "wayIds": [
+          100542115
+        ],
+        "reviewNote": "North-up local directed shoreline reviewed: water on right. Small landward catalogue offsets retained; no relocation or neighbouring beach substitution.",
+        "wayVersions": [
+          {
+            "id": 100542115,
+            "version": 81
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES111M071177",
+      "latitude": 42.7431,
+      "longitude": -8.9759,
+      "seaBearing": 85,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "wayIds": [
+          646025121
+        ],
+        "reviewedVertexIndices": [
+          19,
+          21
+        ],
+        "reviewNote": "Eastern beach flank northward chord; opposing western headland excluded.",
+        "wayVersions": [
+          {
+            "id": 646025121,
+            "version": 4
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES111M071178",
+      "latitude": 42.7432,
+      "longitude": -8.964,
+      "seaBearing": 315,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "length-weighted-local-coastline-right-normal",
+        "wayIds": [
+          646025121
+        ],
+        "reviewNote": "North-up local directed shoreline reviewed: water on right. Small landward catalogue offsets retained; no relocation or neighbouring beach substitution.",
+        "wayVersions": [
+          {
+            "id": 646025121,
+            "version": 4
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES111M073207",
+      "latitude": 42.538,
+      "longitude": -8.9881,
+      "seaBearing": 163,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "wayIds": [
+          936680197
+        ],
+        "reviewedVertexIndices": [
+          2,
+          3
+        ],
+        "reviewNote": "Inner beach chord; eastern landing-stage loop excluded.",
+        "wayVersions": [
+          {
+            "id": 936680197,
+            "version": 2
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES111M053130",
+      "latitude": 42.7554,
+      "longitude": -9.1011,
+      "seaBearing": 219,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "length-weighted-local-coastline-right-normal",
+        "wayIds": [
+          720387633
+        ],
+        "reviewNote": "North-up local directed shoreline reviewed: water on right. Small landward catalogue offsets retained; no relocation or neighbouring beach substitution.",
+        "wayVersions": [
+          {
+            "id": 720387633,
+            "version": 4
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES111M01632",
+      "latitude": 43.1312,
+      "longitude": -9.1664,
+      "seaBearing": 224,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "wayIds": [
+          720385406
+        ],
+        "reviewedVertexIndices": [
+          102,
+          104
+        ],
+        "reviewNote": "Southeastward local beach chord; northern rocky corner excluded.",
+        "wayVersions": [
+          {
+            "id": 720385406,
+            "version": 6
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES114M003281",
+      "latitude": 42.1235,
+      "longitude": -8.8485,
+      "seaBearing": 105,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "length-weighted-local-coastline-right-normal",
+        "wayIds": [
+          652276112
+        ],
+        "reviewNote": "North-up local directed shoreline reviewed: water on right. Small landward catalogue offsets retained; no relocation or neighbouring beach substitution.",
+        "wayVersions": [
+          {
+            "id": 652276112,
+            "version": 9
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES111M067163",
+      "latitude": 42.5866,
+      "longitude": -8.9257,
+      "seaBearing": 181,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "wayIds": [
+          936680193
+        ],
+        "reviewedVertexIndices": [
+          4,
+          6
+        ],
+        "reviewNote": "Central eastward beach chord; western rocky inlet excluded.",
+        "wayVersions": [
+          {
+            "id": 936680193,
+            "version": 2
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES114M022336",
+      "latitude": 42.4784,
+      "longitude": -8.9244,
+      "seaBearing": 358,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "wayIds": [
+          512799622
+        ],
+        "reviewedVertexIndices": [
+          10,
+          14
+        ],
+        "reviewNote": "Westward local beach chord; flanking rocky loops excluded.",
+        "wayVersions": [
+          {
+            "id": 512799622,
+            "version": 5
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES114M022326",
+      "latitude": 42.4529,
+      "longitude": -8.9243,
+      "seaBearing": 114,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "wayIds": [
+          512799615
+        ],
+        "reviewedVertexIndices": [
+          47,
+          49
+        ],
+        "reviewNote": "Northeastward local beach flank; rocky loop north of beach excluded.",
+        "wayVersions": [
+          {
+            "id": 512799615,
+            "version": 7
+          }
+        ]
+      }
+    },
+    {
+      "locationId": "eea-ES114M029354",
+      "latitude": 42.282,
+      "longitude": -8.6999,
+      "seaBearing": 198,
+      "shoreOrientation": {
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-05",
+        "snapshotFile": "2026-12-04-spain-osm.json",
+        "sourceTimestamp": "2026-12-04",
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "wayIds": [
+          655347851
+        ],
+        "reviewedVertexIndices": [
+          0,
+          3
+        ],
+        "reviewNote": "Eastward local beach chord; western pier on separate coastline way excluded.",
+        "wayVersions": [
+          {
+            "id": 655347851,
+            "version": 2
+          }
+        ]
+      }
     }
   ]
 }
