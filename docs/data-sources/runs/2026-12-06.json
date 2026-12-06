@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-06",
+  "status": "completed-screening",
+  "scope": "15 previously unreviewed Portuguese inland catalogue sites; shared-provider and individual local-name camera discovery. No current measurement or new usable camera verified.",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "locationsReviewed": 15,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "providerIdentitiesMatched": 14,
+    "dynamicAdaptersAdded": 0,
+    "newCamerasVerified": 0,
+    "newCamerasIntegrated": 0,
+    "cameraPlayersBrowserReviewed": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsNotApplicable": 15
+  },
+  "production": {
+    "gitMain": "1ba02d3f9f6b65c37ca9c8e78d4292a8fcf993b5",
+    "api": "GET catalogue kind=lake country=Portugal limit15 offset0 returned49 total. All15 exact detail IDs, lake types, observation-envelope IDs and item arrays checked.",
+    "collector": "Source_state checked December6 16:13UTC: wind observations16:06, Open-Meteo canaries16:00, UiRaS15:22 advancing. Known official-temperature unavailable since November30 and storm since November1 persist. No new duplicate incident, manual collector call, contact call, cron or database write."
+  },
+  "providers": [
+    {
+      "sourceId": "pt-apa-bathing-identity",
+      "status": "candidate",
+      "url": "https://sniambgeoogc.apambiente.pt/getogc/rest/services/SNIAmb/Aguas_Balneares/MapServer",
+      "probeUrl": "https://sniambgeoogc.apambiente.pt/getogc/rest/services/SNIAmb/Aguas_Balneares/MapServer/0/query?where=1%3D1&outFields=codigo%2Cnome%2Clatitude%2Clongitude%2Cid&returnGeometry=false&f=json",
+      "evidence": "Actual read JSON671 features, no exceededTransferLimit. Fields codigo,nome,id,latitude,longitude,shape;14 exact selected codes matched. No sample values, units, observedAt or publication timestamp in this layer. Empty copyrightText is not redistribution permission. No authentication needed for probe; reuse terms/rate limits unresolved. No parallel catalogue imported."
+    },
+    {
+      "sourceId": "pt-apa-infoagua",
+      "status": "candidate",
+      "url": "https://infoagua.apambiente.pt/pt/praias",
+      "documentation": "https://apambiente.pt/apa/infoagua-praias",
+      "evidence": "Primary portal describes seasonal enterococci/E.coli monitoring, algae evaluation and annual4-year classifications. No documented machine-readable sample endpoint with measured temperature, current algae event, units, timezone and sample timestamp validated. Annual class/profile not treated as current safety. SNIRH remains a follow-up for freshwater temperature; no station substituted."
+    },
+    {
+      "sourceId": "pt-ipma-warnings",
+      "status": "candidate",
+      "url": "https://api.ipma.pt/",
+      "probeUrl": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
+      "evidence": "Actual JSON200 warnings parsed; example BGC maritime agitation green, validity2026-12-06T11:34:00 to2026-12-09T11:00:00. Regional forecast warnings, not local lake storm signal. API doc provides start/end without offset; timezone/issuance/reuse/rate-limit semantics and district mapping unresolved. Air/sea temperature is not inland-water temperature; maritime waves/currents not assigned to lakes."
+    }
+  ],
+  "cameraReferences": [
+    "https://www.cm-sabugal.pt/visitar/o-que-fazer/zonas-fluviais-de-lazer/",
+    "https://www.visitmertola.pt/experiencias/ferias-em-familia/ferias-na-praia/",
+    "https://cm-fafe.pt/viver/albufeira-da-queimadela",
+    "https://cm-castromarim.pt/site/node/10381",
+    "https://www.cm-tomar.pt/visitar/o-que-visitar/aguas-balneares",
+    "https://cm-oleiros.pt/locais-visitar/praias-fluviais/",
+    "https://turismo.portel.pt/patrim%C3%B3nio/o-que-visitar/amieira-marina/"
+  ],
+  "cameraCaveat": "Search screening only; no sufficiently specific player candidate reached browser verification. Zero verified/integrated cameras. No claim that cameras do not exist.",
+  "locations": [
+    {
+      "locationId": "eea-PTCP7X",
+      "sourceTargetIds": [
+        "eea:eea-PTCP7X",
+        "open-meteo-weather:eea-PTCP7X"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCP7X",
+        "apaId": 100000376,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Albergaria dos Fusos webcam câmara praia",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCT8H",
+      "sourceTargetIds": [
+        "eea:eea-PTCT8H",
+        "open-meteo-weather:eea-PTCT8H"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCT8H",
+        "apaId": 100000456,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Meimôa webcam praia município",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCQ3F",
+      "sourceTargetIds": [
+        "eea:eea-PTCQ3F",
+        "open-meteo-weather:eea-PTCQ3F"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCQ3F",
+        "apaId": 100000398,
+        "coordinateOffsetMetres": 202,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples. Offset over150m requires local beach-segment review before any sample binding; exact code does not establish station representativeness."
+      },
+      "cameraSearch": {
+        "query": "Tapada Grande webcam praia Mértola",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCL8H",
+      "sourceTargetIds": [
+        "eea:eea-PTCL8H",
+        "open-meteo-weather:eea-PTCL8H"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCL8H",
+        "apaId": 100000311,
+        "coordinateOffsetMetres": 4,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Alfaiates webcam praia Sabugal",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCV8C",
+      "sourceTargetIds": [
+        "eea:eea-PTCV8C",
+        "open-meteo-weather:eea-PTCV8C"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCV8C",
+        "apaId": 100000522,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Odeleite webcam barragem município",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCQ2X",
+      "sourceTargetIds": [
+        "eea:eea-PTCQ2X",
+        "open-meteo-weather:eea-PTCQ2X"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCQ2X",
+        "apaId": 100000397,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Queimadela webcam praia Fafe",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCN8Q",
+      "sourceTargetIds": [
+        "eea:eea-PTCN8Q",
+        "open-meteo-weather:eea-PTCN8Q"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCN8Q",
+        "apaId": 100000344,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Caldeirão webcam praia Guarda",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCJ9P",
+      "sourceTargetIds": [
+        "eea:eea-PTCJ9P",
+        "open-meteo-weather:eea-PTCJ9P"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCJ9P",
+        "apaId": 100000258,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Ermal webcam praia Vieira Minho",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCK3E",
+      "sourceTargetIds": [
+        "eea:eea-PTCK3E",
+        "open-meteo-weather:eea-PTCK3E"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCK3E",
+        "apaId": 100000265,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Vilar Sernancelhe webcam praia",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCT9H",
+      "sourceTargetIds": [
+        "eea:eea-PTCT9H",
+        "open-meteo-weather:eea-PTCT9H"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCT9H",
+        "apaId": 100000466,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Aldeia do Mato webcam praia Abrantes",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCT3H",
+      "sourceTargetIds": [
+        "eea:eea-PTCT3H",
+        "open-meteo-weather:eea-PTCT3H"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCT3H",
+        "apaId": 100000440,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Alqueidão webcam praia Tomar",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCE7L",
+      "sourceTargetIds": [
+        "eea:eea-PTCE7L",
+        "open-meteo-weather:eea-PTCE7L"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCE7L",
+        "apaId": 100000136,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Alqueirão webcam praia Gerês",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCW8N",
+      "sourceTargetIds": [
+        "eea:eea-PTCW8N",
+        "open-meteo-weather:eea-PTCW8N"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCW8N",
+        "apaId": 100000563,
+        "coordinateOffsetMetres": 0,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples."
+      },
+      "cameraSearch": {
+        "query": "Álvaro praia webcam Oleiros",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCN7Q",
+      "sourceTargetIds": [
+        "eea:eea-PTCN7Q",
+        "open-meteo-weather:eea-PTCN7Q"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": null,
+        "apaId": null,
+        "coordinateOffsetMetres": null,
+        "note": "PTCN7Q absent from671-record current-season layer; not retired or rebound by inference."
+      },
+      "cameraSearch": {
+        "query": "Alverangel webcam praia Tomar",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    },
+    {
+      "locationId": "eea-PTCJ2P",
+      "sourceTargetIds": [
+        "eea:eea-PTCJ2P",
+        "open-meteo-weather:eea-PTCJ2P"
+      ],
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2027-01-05",
+      "status": "candidate",
+      "identity": {
+        "productionDetail": true,
+        "waterType": "lake",
+        "apaCode": "PTCJ2P",
+        "apaId": 100000235,
+        "coordinateOffsetMetres": 173,
+        "note": "Exact code match; coordinates compared. This layer supplies identity only, not current samples. Offset over150m requires local beach-segment review before any sample binding; exact code does not establish station representativeness."
+      },
+      "cameraSearch": {
+        "query": "Amieira webcam praia Portel",
+        "status": "not-found",
+        "evidence": "Targeted Portuguese query run; no exact-site primary-source updating camera established. Recorded video, municipality text and nearby/coastal namesakes do not establish live coverage.",
+        "reviewAfter": "2027-01-05"
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue waterType lake; marine orientation not assigned."
+      },
+      "observations": {
+        "itemCount": 0,
+        "scope": "Exact production response envelope identity checked; no new observations integrated."
+      }
+    }
+  ],
+  "validation": {
+    "runtimeChanged": false,
+    "sqlChanged": false,
+    "uiChanged": false,
+    "note": "Documentation and evidence only; no adapter/import prepared until current payload semantics and terms validated.",
+    "tests": 135,
+    "lint": "passed",
+    "build": "passed"
+  },
+  "nextCountry": "Switzerland"
+}

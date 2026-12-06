@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-05",
-  "nextCountry": "Portugal",
+  "lastRun": "2026-12-06",
+  "nextCountry": "Switzerland",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -17950,6 +17950,171 @@
       "nextReviewAt": "2027-01-04",
       "scope": "Local shore orientation applied; dynamic providers deferred; no camera assignment integrated.",
       "evidence": "runs/2026-12-05.json"
+    },
+    {
+      "locationId": "eea-PTCP7X",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCT8H",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCQ3F",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCL8H",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCV8C",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCQ2X",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCN8Q",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCJ9P",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCK3E",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCT9H",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCT3H",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCE7L",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCW8N",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCN7Q",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-PTCJ2P",
+      "country": "Portugal",
+      "waterType": "lake",
+      "provider": "pt-apa-infoagua",
+      "status": "candidate",
+      "checkedAt": "2026-12-06",
+      "nextReviewAt": "2027-01-05",
+      "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
+      "evidence": "runs/2026-12-06.json"
     }
   ]
 }
