@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-07",
+  "status": "completed-screening",
+  "scope": "15 first-time Swiss lake catalogue sites,13 Ticino hotel bathing areas and2 Geneva sites. Shared official-provider screening and individual local-language camera discovery; no current sample or usable beach camera verified.",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "locationsReviewed": 15,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "dynamicAdaptersAdded": 0,
+    "cameraSourcePagesBrowserReviewed": 1,
+    "newCamerasVerified": 0,
+    "newCamerasIntegrated": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsNotApplicable": 15
+  },
+  "production": {
+    "gitMain": "d0c4242165171ff799964d0e0e9458e3e8cd5f58",
+    "api": "Paginated Switzerland lake list total135; exact15 detail IDs/lake types and observation envelopes validated. All observation item arrays empty; no fresh observations inferred.",
+    "schedule": "One active minute collector. December7 wind08:56, LHMT08:00 and Open-Meteo canaries09:00 advance. Known storm and temperature failures unchanged. No duplicate schedule, manual collection, contact send or database write."
+  },
+  "providers": [
+    {
+      "sourceId": "ch-foen-hydro",
+      "status": "candidate",
+      "documentation": "https://www.hydrodaten.admin.ch/it/aktuelle-hydrologische-daten-beziehen",
+      "terms": "https://www.hydrodaten.admin.ch/en/questions",
+      "probeUrl": "https://www.hydrodaten.admin.ch/it/seen-und-fluesse/stationen-und-daten/2101",
+      "evidence": "Actual station-page read50892bytes for Lago di Lugano Melide Ferrera2101; water-level values present. This is not proof that lake temperature exists at that station. Primary docs describe raw5/10-minute measurements, local summer/winter time and free use with source citation. LINDAS10-minute publication route discovered; no parsed machine-readable temperature series, issuance, depth or exact station/beach representativeness validated. No river temperature substituted for lake water."
+    },
+    {
+      "sourceId": "ch-ticino-oasi",
+      "status": "candidate",
+      "url": "https://www.oasi.ti.ch/web/dati/qualita-acque-laghi.html",
+      "evidence": "Primary page describes lake temperature at1-15m depth, oxygen,pH,chlorophyll/phycocyanin; stations Castagnola,Figino,Magliaso,Riva San Vitale,Vico Morcote,Porto Ronco. Actual read timed out after25seconds; search snapshot timestamp15November is not fresh data. No parsedAPI series, terms/rate limits or exact bathing point bindings validated; pigments not bacterial safety."
+    },
+    {
+      "sourceId": "ch-ge-sitg-beaches",
+      "status": "candidate",
+      "url": "https://sitg.ge.ch/donnees/eco-plages",
+      "probeUrl": "https://thematic.sitg.ge.ch/arcgis/rest/services/HYDROGRAPHIE/FeatureServer/5/query?where=1%3D1&outFields=NOM_PLAGE%2CCODE_PLAGE%2CQUALITE%2CMISE_A_JOUR&returnGeometry=false&f=json",
+      "evidence": "Actual JSON35features. Baby-plage code1_22 Bonne updated31-08-2026; Anciens Bains de Versoix1_55 Bonne updated01-09-2026. Layer is explicitly quality calculated over2years, not current bacterial sample. No sample units/concentrations present. Matching names only, no verified coordinate/externalID crosswalk; reuse terms/rate limits unresolved. No fresh-safe assessment."
+    },
+    {
+      "sourceId": "ch-ge-seasonal-samples",
+      "status": "candidate",
+      "url": "https://www.ge.ch/document/suivi-qualite-eau-baignade-saison-2026",
+      "evidence": "Official seasonal monitoring source discovered; no parsed dated individual sample series or normalized API validated. Lake wave/current or local storm signal not obtained; regional water levels and weather not relabelled as local hazard clearance."
+    }
+  ],
+  "cameras": [
+    {
+      "cameraId": "ch-ascona-eden-roc",
+      "operator": "Hotel Eden Roc / Tschuggen Collection",
+      "sourcePage": "https://tschuggencollection.ch/de/hotel/hotel-eden-roc",
+      "consideredLocationIds": [
+        "eea-CH21053",
+        "eea-CH21050"
+      ],
+      "locationIds": [],
+      "coordinates": null,
+      "status": "unconfirmed",
+      "type": "operator-source-page",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "freshness": "No live camera verified",
+      "embedding": "No embedding or playback enabled",
+      "evidence": "Directory led to primary hotel page, opened in ordinary Chrome. It provides seasonal hotel information and promotional video Pause control, no identifiable live webcam player/capture timestamp. Directory has old13September2022 thumbnail and offline label. Promo video not counted as live lake image; no exact FOV/mount established."
+    }
+  ],
+  "cameraSearches": [
+    {
+      "locationId": "eea-CH21050",
+      "query": "Hotel ASCOLAGO Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    },
+    {
+      "locationId": "eea-CH21033",
+      "query": "Hotel BATTELLO Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Melide Galicia namesakes excluded; no exact Swiss hotel live source established."
+    },
+    {
+      "locationId": "eea-CH21051",
+      "query": "Hotel CASTELLO DEL SOLE Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Castello Seeschloss panorama is a different hotel from Castello del Sole; not assigned by name."
+    },
+    {
+      "locationId": "eea-CH21052",
+      "query": "Hotel COLLINETTA Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    },
+    {
+      "locationId": "eea-CH21034",
+      "query": "Hotel DEL LAGO Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Melide Galicia namesakes excluded; no exact Swiss hotel live source established."
+    },
+    {
+      "locationId": "eea-CH21053",
+      "query": "Hotel EDEN ROC Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "unconfirmed",
+      "evidence": "Operator page browser reviewed; no live camera established."
+    },
+    {
+      "locationId": "eea-CH21014",
+      "query": "Hotel ELVEZIA AL LAGO Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Elvezia Ascona/Cardada panorama is not Elvezia al Lago Castagnola; excluded."
+    },
+    {
+      "locationId": "eea-CH21069",
+      "query": "Hotel LA ROCCA Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    },
+    {
+      "locationId": "eea-CH21035",
+      "query": "Hotel RIVIERA Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Melide Galicia namesakes excluded; no exact Swiss hotel live source established."
+    },
+    {
+      "locationId": "eea-CH21047",
+      "query": "Hotel TRESA BAY Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    },
+    {
+      "locationId": "eea-CH21015",
+      "query": "Hotel VILLA CASTAGNOLA Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    },
+    {
+      "locationId": "eea-CH21083",
+      "query": "Hotel VIRALAGO Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    },
+    {
+      "locationId": "eea-CH21009",
+      "query": "Hotel ZAPPA Ticino lago webcam camera live",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    },
+    {
+      "locationId": "eea-CH25040",
+      "query": "ANCIENS BAINS DE VERSOIX Genève Versoix webcam tourisme",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    },
+    {
+      "locationId": "eea-CH25017",
+      "query": "BABY-PLAGE Genève Versoix webcam tourisme",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "status": "not-found",
+      "evidence": "Local-language operator/tourism queries did not establish an exact-site updating primary camera. This does not prove absence; neighbouring hotel, mountain or other-lake views not assigned."
+    }
+  ],
+  "cameraReferences": [
+    "https://www.collinetta.ch/",
+    "https://www.elvezialago.ch/en/hotel",
+    "https://www.la-rocca.ch/en/contact",
+    "https://tresabay.ch/it/",
+    "https://www.villacastagnola.com/contatti",
+    "https://www.versoix.ch/administration/sports-et-manifestations/autres-infrastructures-3105",
+    "https://www.geneve.com/fr/attractions/detail/baby-plage"
+  ],
+  "locations": [
+    {
+      "locationId": "eea-CH21050",
+      "sourceTargetIds": [
+        "eea:eea-CH21050",
+        "open-meteo-weather:eea-CH21050"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21033",
+      "sourceTargetIds": [
+        "eea:eea-CH21033",
+        "open-meteo-weather:eea-CH21033"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21051",
+      "sourceTargetIds": [
+        "eea:eea-CH21051",
+        "open-meteo-weather:eea-CH21051"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21052",
+      "sourceTargetIds": [
+        "eea:eea-CH21052",
+        "open-meteo-weather:eea-CH21052"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21034",
+      "sourceTargetIds": [
+        "eea:eea-CH21034",
+        "open-meteo-weather:eea-CH21034"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21053",
+      "sourceTargetIds": [
+        "eea:eea-CH21053",
+        "open-meteo-weather:eea-CH21053"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21014",
+      "sourceTargetIds": [
+        "eea:eea-CH21014",
+        "open-meteo-weather:eea-CH21014"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21069",
+      "sourceTargetIds": [
+        "eea:eea-CH21069",
+        "open-meteo-weather:eea-CH21069"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21035",
+      "sourceTargetIds": [
+        "eea:eea-CH21035",
+        "open-meteo-weather:eea-CH21035"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21047",
+      "sourceTargetIds": [
+        "eea:eea-CH21047",
+        "open-meteo-weather:eea-CH21047"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21015",
+      "sourceTargetIds": [
+        "eea:eea-CH21015",
+        "open-meteo-weather:eea-CH21015"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21083",
+      "sourceTargetIds": [
+        "eea:eea-CH21083",
+        "open-meteo-weather:eea-CH21083"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH21009",
+      "sourceTargetIds": [
+        "eea:eea-CH21009",
+        "open-meteo-weather:eea-CH21009"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH25040",
+      "sourceTargetIds": [
+        "eea:eea-CH25040",
+        "open-meteo-weather:eea-CH25040"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    },
+    {
+      "locationId": "eea-CH25017",
+      "sourceTargetIds": [
+        "eea:eea-CH25017",
+        "open-meteo-weather:eea-CH25017"
+      ],
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "reviewAfter": "2027-01-06",
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative lake type; no marine data/orientation applied."
+      }
+    }
+  ],
+  "validation": {
+    "runtimeChanged": false,
+    "sqlChanged": false,
+    "uiChanged": false,
+    "tests": 135,
+    "lint": "passed",
+    "build": "passed"
+  },
+  "nextCountry": "Norway"
+}

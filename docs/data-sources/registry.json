@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-06",
-  "nextCountry": "Switzerland",
+  "lastRun": "2026-12-07",
+  "nextCountry": "Norway",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -18115,6 +18115,156 @@
       "nextReviewAt": "2027-01-05",
       "scope": "Shared provider screening, exact production identity/observations check and local-name camera search; no current samples or camera integration.",
       "evidence": "runs/2026-12-06.json"
+    },
+    {
+      "locationId": "eea-CH21050",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21033",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21051",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21052",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21034",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21053",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21014",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21069",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21035",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21047",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21015",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21083",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH21009",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH25040",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-CH25017",
+      "country": "Switzerland",
+      "waterType": "lake",
+      "status": "candidate",
+      "checkedAt": "2026-12-07",
+      "nextReviewAt": "2027-01-06",
+      "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
+      "evidence": "runs/2026-12-07.json"
     }
   ]
 }
