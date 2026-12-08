@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-08",
+  "status": "completed-screening",
+  "scope": "15 new Austrian lake sites after configured next-country Norway returned no coastal catalogue sites. Source identity/sample screening completed; no new current data or camera enabled.",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "locationsReviewed": 15,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "providerIdentitiesMatched": 15,
+    "dynamicAdaptersAdded": 0,
+    "newCamerasVerified": 0,
+    "newCamerasIntegrated": 0,
+    "cameraSourcePagesBrowserReviewed": 1,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsNotApplicable": 15
+  },
+  "production": {
+    "gitMain": "49bd5313b540ade092c39088e5589f8c24c06e89",
+    "api": "Norway coastal paginated list total0; Austria total254. Skipped previously reviewed first page; selected15 new IDs from subsequent15-row page(s). All15 exact detail IDs, lake types and observations envelopes validated.",
+    "health": "December8 wind08:56, model canaries08:45,UiRaS08:24 advance. Known official-temperature failure sinceNovember30 and storm sinceNovember1 persist. No manual collection/contact call, database mutation or additional schedule."
+  },
+  "providers": [
+    {
+      "sourceId": "ages-austria",
+      "status": "candidate",
+      "url": "https://www.ages.at/typo3temp/badegewaesser_db.json",
+      "documentation": "https://www.ages.at/umwelt/wasser/badegewaesser-monitoring",
+      "catalogue": "https://www.data.gv.at/katalog/datasets/2646025c-8ab9-4850-b76c-c2f508b34798",
+      "evidence": "Actual public GET200 JSON312348bytes, VERSION122847,260records;15 unique exact IDs matched, coordinate offsets computed. Seasonal measured E.coli/enterococci KBE/100ml,temperature Celsius,visibility m, date-only D. Latest selected samples retained below; no fresh December observation inferred. Earlier audit identifies CC BY3.0AT. CRS/datum and <N/A qualifier semantics and closure flag publication time remain unverified; not ready for adapter/target import. No annual class treated as current safety.",
+      "rateLimit": "Not documented; one shared request, not15 beach requests."
+    },
+    {
+      "sourceId": "at-geosphere-warnings",
+      "status": "candidate",
+      "documentation": "https://openapi.hub.geosphere.at/warnapi/v1/",
+      "evidence": "Official Swagger page reachable; no parsed alert payload, exact area mapping, issuance or redistribution/rate limits validated. Regional warnings not a verified lake storm signal. No wave/current observation obtained for these inland sites."
+    }
+  ],
+  "cameras": [
+    {
+      "cameraId": "at-hohenlohe-ausee-cable",
+      "operator": "Hohenlohe Ausee / Ausee Cable",
+      "sourcePage": "https://www.ausee.at/webcam-lift/",
+      "consideredLocationIds": [
+        "eea-AT3130003700180010"
+      ],
+      "locationIds": [],
+      "coordinates": null,
+      "type": "external-player",
+      "status": "verification-blocked",
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "freshness": "Unknown; player not accessed",
+      "embedding": "No embedding enabled or rights assumed",
+      "evidence": "Primary operator page opened in ordinary Chrome. Visible placeholder requests Inhalt entsperren and warns of third-party data transmission. Automatic approval review rejected the click because third-party browser-data sharing lacked explicit approval. No workaround, player URL extraction or stream fetching attempted. No frames, mount or bathing-site FOV verified."
+    },
+    {
+      "cameraId": "at-seewalchen-tourism",
+      "operator": "Linked by TVB Attersee-Attergau",
+      "sourcePage": "https://attersee-attergau.salzkammergut.at/informieren/service/webcam.html",
+      "consideredLocationIds": [
+        "eea-AT3150005900010050"
+      ],
+      "locationIds": [],
+      "coordinates": null,
+      "type": "image-link",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "freshness": "Not verified",
+      "embedding": "No reuse/embed permission assumed",
+      "evidence": "Tourism links Strandbad Seewalchen image https://outsid.han-solo.net/outside/steincam/seewalchen_wetter.jpg . Link reachability does not establish capture timestamp/two updating frames or camera mount. Not integrated."
+    }
+  ],
+  "cameraResearch": {
+    "atterseeSites": [
+      "eea-AT3150002200010040",
+      "eea-AT3150005900010030",
+      "eea-AT3150005900010050",
+      "eea-AT3150006000010020",
+      "eea-AT3150006500010060",
+      "eea-AT3150006000010010",
+      "eea-AT3150006900010070"
+    ],
+    "sharedSource": "https://attersee-attergau.salzkammergut.at/informieren/service/webcam.html",
+    "evidence": "Tourism references Seewalchen lido,Unterach,UYCA,Gahberg and camping views. Mountain panorama and UYCA Aufham35 are not automatically connected to all7 bathing sites; exact beach FOV remains unverified.",
+    "otherQueries": [
+      "Alter Rhein Lustenau badesee webcam Gemeinde",
+      "Aubad Tulln webcam Stadt",
+      "Auseen Blindenmarkt webcam Gemeinde",
+      "Ausee Luftenberg webcam Hohenlohe",
+      "Badesee Andau webcam Gemeinde",
+      "Badesee Apetlon webcam Gemeinde",
+      "Attersee Steinbach Weissenbach webcam Tourismus",
+      "Attersee Weyregg Litzlberg webcam Yachtclub"
+    ],
+    "references": [
+      "https://www.lustenau.at/de/webcam",
+      "https://blindenmarkt.gv.at/erholungszentrum-auseen",
+      "https://www.tulln.at/erleben/natur-bewegung/aubad-erholungspark",
+      "https://tourismus-weyregg.at/webcams/"
+    ],
+    "result": "No timestamped updating exact-site primary camera verified. Lustenau town/waterworks views not assigned to Alter Rhein; different Ausee lakes not conflated; Andau/Apetlon recorded videos not live proof."
+  },
+  "locations": [
+    {
+      "locationId": "eea-AT3420002400010010",
+      "sourceTargetIds": [
+        "eea:eea-AT3420002400010010",
+        "open-meteo-weather:eea-AT3420002400010010"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3420002400010010",
+        "name": "Alter Rhein, Lustenau",
+        "coordinateOffsetMetres": 70,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "24.08.2026",
+        "temperature": 24.7,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT3150002200010040",
+      "sourceTargetIds": [
+        "eea:eea-AT3150002200010040",
+        "open-meteo-weather:eea-AT3150002200010040"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3150002200010040",
+        "name": "Attersee, Attersee",
+        "coordinateOffsetMetres": 90,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "25.08.2026",
+        "temperature": 21,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT3150005900010030",
+      "sourceTargetIds": [
+        "eea:eea-AT3150005900010030",
+        "open-meteo-weather:eea-AT3150005900010030"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3150005900010030",
+        "name": "Attersee, Litzlberg",
+        "coordinateOffsetMetres": 90,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "25.08.2026",
+        "temperature": 21.2,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT3150005900010050",
+      "sourceTargetIds": [
+        "eea:eea-AT3150005900010050",
+        "open-meteo-weather:eea-AT3150005900010050"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3150005900010050",
+        "name": "Attersee, Seewalchen",
+        "coordinateOffsetMetres": 82,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "25.08.2026",
+        "temperature": 21,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT3150006000010020",
+      "sourceTargetIds": [
+        "eea:eea-AT3150006000010020",
+        "open-meteo-weather:eea-AT3150006000010020"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3150006000010020",
+        "name": "Attersee, Steinbach",
+        "coordinateOffsetMetres": 90,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "25.08.2026",
+        "temperature": 21.2,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT3150006500010060",
+      "sourceTargetIds": [
+        "eea:eea-AT3150006500010060",
+        "open-meteo-weather:eea-AT3150006500010060"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3150006500010060",
+        "name": "Attersee, Unterach",
+        "coordinateOffsetMetres": 82,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "25.08.2026",
+        "temperature": 21.2,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT3150006000010010",
+      "sourceTargetIds": [
+        "eea:eea-AT3150006000010010",
+        "open-meteo-weather:eea-AT3150006000010010"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3150006000010010",
+        "name": "Attersee, Weißenbach",
+        "coordinateOffsetMetres": 82,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "25.08.2026",
+        "temperature": 21.1,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT3150006900010070",
+      "sourceTargetIds": [
+        "eea:eea-AT3150006900010070",
+        "open-meteo-weather:eea-AT3150006900010070"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3150006900010070",
+        "name": "Attersee, Weyregg",
+        "coordinateOffsetMetres": 90,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "25.08.2026",
+        "temperature": 21.1,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT1260007800030010",
+      "sourceTargetIds": [
+        "eea:eea-AT1260007800030010",
+        "open-meteo-weather:eea-AT1260007800030010"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT1260007800030010",
+        "name": "Aubad, Tulln",
+        "coordinateOffsetMetres": 439,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "19.08.2026",
+        "temperature": 24.3,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT1210003900040010",
+      "sourceTargetIds": [
+        "eea:eea-AT1210003900040010",
+        "open-meteo-weather:eea-AT1210003900040010"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT1210003900040010",
+        "name": "Ausee 1, Blindenmarkt",
+        "coordinateOffsetMetres": 0,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "19.08.2026",
+        "temperature": 23.7,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT1210003900040020",
+      "sourceTargetIds": [
+        "eea:eea-AT1210003900040020",
+        "open-meteo-weather:eea-AT1210003900040020"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT1210003900040020",
+        "name": "Ausee 2, Blindenmarkt",
+        "coordinateOffsetMetres": 99,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "19.08.2026",
+        "temperature": 25.3,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT1210003900040030",
+      "sourceTargetIds": [
+        "eea:eea-AT1210003900040030",
+        "open-meteo-weather:eea-AT1210003900040030"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT1210003900040030",
+        "name": "Ausee 3, Blindenmarkt",
+        "coordinateOffsetMetres": 87,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "19.08.2026",
+        "temperature": 24.7,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT3130003700180010",
+      "sourceTargetIds": [
+        "eea:eea-AT3130003700180010",
+        "open-meteo-weather:eea-AT3130003700180010"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT3130003700180010",
+        "name": "Ausee Hohenlohe, Luftenberg",
+        "coordinateOffsetMetres": 95,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "24.08.2026",
+        "temperature": 22.9,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "verification-blocked"
+    },
+    {
+      "locationId": "eea-AT1120004400010010",
+      "sourceTargetIds": [
+        "eea:eea-AT1120004400010010",
+        "open-meteo-weather:eea-AT1120004400010010"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT1120004400010010",
+        "name": "Badesee Andau",
+        "coordinateOffsetMetres": 112,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "18.08.2026",
+        "temperature": 25.1,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    },
+    {
+      "locationId": "eea-AT1120004500020010",
+      "sourceTargetIds": [
+        "eea:eea-AT1120004500020010",
+        "open-meteo-weather:eea-AT1120004500020010"
+      ],
+      "checkedAt": "2026-12-08",
+      "reviewAfter": "2027-01-07",
+      "status": "candidate",
+      "providerIdentity": {
+        "externalId": "AT1120004500020010",
+        "name": "Badesee Apetlon",
+        "coordinateOffsetMetres": 107,
+        "coordinateDatumVerified": false
+      },
+      "latestSample": {
+        "date": "18.08.2026",
+        "temperature": 24.9,
+        "temperatureUnit": "°C",
+        "enterococciUnit": "KBE/100ml",
+        "ecoliUnit": "KBE/100ml",
+        "qualifierSemanticsVerified": false
+      },
+      "seaBearing": {
+        "status": "not-applicable",
+        "reason": "Authoritative catalogue lake type"
+      },
+      "cameraStatus": "not-verified"
+    }
+  ],
+  "validation": {
+    "runtimeChanged": false,
+    "sqlChanged": false,
+    "uiChanged": false,
+    "tests": 135,
+    "lint": "passed",
+    "build": "passed"
+  },
+  "nextCountry": "Netherlands"
+}

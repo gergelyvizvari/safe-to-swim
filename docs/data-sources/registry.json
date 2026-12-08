@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-07",
-  "nextCountry": "Norway",
+  "lastRun": "2026-12-08",
+  "nextCountry": "Netherlands",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -18265,6 +18265,171 @@
       "nextReviewAt": "2027-01-06",
       "scope": "Official provider and local-language camera screening; no dynamic adapter or camera integration.",
       "evidence": "runs/2026-12-07.json"
+    },
+    {
+      "locationId": "eea-AT3420002400010010",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT3150002200010040",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT3150005900010030",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT3150005900010050",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT3150006000010020",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT3150006500010060",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT3150006000010010",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT3150006900010070",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT1260007800030010",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT1210003900040010",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT1210003900040020",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT1210003900040030",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT3130003700180010",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT1120004400010010",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
+    },
+    {
+      "locationId": "eea-AT1120004500020010",
+      "country": "Austria",
+      "waterType": "lake",
+      "provider": "ages-austria",
+      "status": "candidate",
+      "checkedAt": "2026-12-08",
+      "nextReviewAt": "2027-01-07",
+      "scope": "Exact AGES identity/sample screening and shared/local camera discovery; no integration.",
+      "evidence": "runs/2026-12-08.json"
     }
   ]
 }
