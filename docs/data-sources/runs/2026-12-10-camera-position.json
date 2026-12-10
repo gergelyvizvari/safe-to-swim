@@ -1,0 +1,32 @@
+{
+  "retrievedAt": "2026-12-10",
+  "sourceUrl": "https://www.openstreetmap.org/node/5076225843",
+  "license": "ODbL-1.0",
+  "attribution": "OpenStreetMap contributors",
+  "node": {
+    "id": 5076225843,
+    "version": 12,
+    "latitude": 53.3042065,
+    "longitude": 5.0499134,
+    "tags": {
+      "addr:city": "Vlieland",
+      "addr:housenumber": "6",
+      "addr:postcode": "8899BV",
+      "addr:street": "Badweg",
+      "amenity": "restaurant",
+      "check_date:opening_hours": "2026-09-17",
+      "cuisine": "pizza;sandwich;seafood",
+      "diet:vegetarian": "yes",
+      "indoor_seating": "yes",
+      "name": "'t Badhuys",
+      "opening_hours": "Mo-Su 10:00-21:30",
+      "outdoor_seating": "yes",
+      "phone": "+31 562 451 992",
+      "source": "BAG",
+      "source:date": "2017-09-03",
+      "toilets:wheelchair": "yes",
+      "website": "https://www.badhuys.com/",
+      "wheelchair": "yes"
+    }
+  }
+}

@@ -133,3 +133,18 @@ test('Herrsching camera is a nearby lake view for the reviewed bay only', () => 
     { ...site, id: undefined },
   ]) assert.ok(!getWebcamsForLocation(changed).some(c => c.id === camera.id))
 })
+
+test('Badhuys uses the reviewed pavilion position and excludes neighbouring beaches and lakes', () => {
+  const site = {id:'eea-NLBW81_VLIELBSD',waterType:'coastal',latitude:53.30499,longitude:5.06097}
+  const camera = getWebcamForLocation(site)
+  assert.equal(camera.id,'nl-vlieland-badhuys')
+  assert.ok(camera.distance > 0.7 && camera.distance < 0.8)
+  assert.equal(camera.approximateCoordinates,true)
+  assert.equal(camera.coverage,'nearby-shore')
+  assert.equal(camera.pageUrl,'https://www.badhuys.com/webcam/')
+  assert.equal(camera.streams,undefined)
+  assert.equal(camera.imageUrl,undefined)
+  for (const altered of [{...site,id:'eea-NLBW81_BALLMBSD'},{...site,waterType:'lake'},{...site,id:undefined}]) {
+    assert.ok(!getWebcamsForLocation(altered).some(c=>c.id===camera.id))
+  }
+})

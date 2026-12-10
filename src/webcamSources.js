@@ -15,6 +15,16 @@ const BRIGHTON_STREAMS = [
 
 export const VERIFIED_WEBCAMS = [
   {
+    id: 'nl-vlieland-badhuys', name: 'Vlieland · ’t Badhuys',
+    // Pavilion position (OSM node5076225843 / operator address), not sampling point.
+    latitude: 53.3042065, longitude: 5.0499134, approximateCoordinates: true,
+    sourceName: 'Strandpaviljoen ’t Badhuys / Webcam.nl',
+    pageUrl: 'https://www.badhuys.com/webcam/',
+    waterType: 'coastal', coverage: 'nearby-shore',
+    locationIds: ['eea-NLBW81_VLIELBSD'],
+    verification: 'verified', verifiedOn: '2026-12-10',
+  },
+  {
     id: 'de-ammersee-herrsching-hsc', name: 'Herrschinger Segelclub · Ammersee',
     // Approximate end of the HSC western mole, not the bathing sampling point.
     latitude: 47.9899, longitude: 11.1684, approximateCoordinates: true,

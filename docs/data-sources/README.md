@@ -648,3 +648,7 @@ Completed the fifteen coastal reviews begun November24:15 local shore bearings a
 ## 2026-12-05 — Spain batch completed
 
 15 coastal sites reviewed;15 local shore orientations determined and applied to the authoritative database and verified through the production API and wind assessment. Seven weighted local normals and eight individually reviewed beach chords;618 total reproducible orientations. One changing G24 camera verified, zero beach camera assignments integrated: Barbeira visibility/mount unresolved. Sardinero players failed/blank. MeteoGalicia forecast and SERGAS sample candidates remain deferred with evidence and January4 review dates; no new dynamic adapter. Full evidence: `runs/2026-12-05.json`. Next country: Portugal.
+
+## 2026-12-10 — Netherlands coastal review
+
+15 new coastal sites screened;9 local estimated shore bearings applied and production-checked (627 total). One dated updating Badhuys camera integrated as an explicit nearby-shore external link using independently checked pavilion coordinates. Six harbour/inner-water geometries deferred for local polygon review December11; missing coastline tags are not absent geometry. RWS new catalogue read2492locations/264metadata, no fresh matched beach measurement enabled.136 tests,lint,build and actual9-row PostgreSQL idempotence/preservation passed. [Evidence](runs/2026-12-10.json). Next country Belgium.

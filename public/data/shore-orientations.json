@@ -21451,6 +21451,329 @@
           }
         ]
       }
+    },
+    {
+      "locationId": "eea-NLBW81_VLIELBSD",
+      "latitude": 53.30499,
+      "longitude": 5.06097,
+      "seaBearing": 350,
+      "shoreOrientation": {
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "reviewedVertexIndices": [
+          92,
+          95
+        ],
+        "reviewNote": "Broad North Sea beach; catalogue point is landward about249m from mapped high-water shoreline. Local west-directed beach chord; water north/northwest, land south. Point retained without relocation.",
+        "wayIds": [
+          549341964
+        ],
+        "wayVersions": [
+          {
+            "id": 549341964,
+            "version": 11
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_BALLMBSD",
+      "latitude": 53.4623,
+      "longitude": 5.69503,
+      "seaBearing": 15,
+      "shoreOrientation": {
+        "seaBearing": 15,
+        "distanceMetres": 94,
+        "radiusMetres": 60,
+        "wayIds": [
+          106487624
+        ],
+        "nearestSegment": 27,
+        "nearestWayId": 106487624,
+        "shorePoint": {
+          "latitude": 53.4631107395713,
+          "longitude": 5.695403726869481
+        },
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Locally reviewed directed shore: land left, North Sea water right. Catalogue point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 106487624,
+            "version": 7
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_BURBSD",
+      "latitude": 53.46274,
+      "longitude": 5.8087,
+      "seaBearing": 353,
+      "shoreOrientation": {
+        "seaBearing": 353,
+        "distanceMetres": 65,
+        "radiusMetres": 60,
+        "wayIds": [
+          1047511294
+        ],
+        "nearestSegment": 11,
+        "nearestWayId": 1047511294,
+        "shorePoint": {
+          "latitude": 53.4621610301209,
+          "longitude": 5.808823318775444
+        },
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Locally reviewed directed shore: land left, North Sea water right. Catalogue point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 1047511294,
+            "version": 2
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_HOLLBSD",
+      "latitude": 53.44963,
+      "longitude": 5.61594,
+      "seaBearing": 279,
+      "shoreOrientation": {
+        "seaBearing": 279,
+        "distanceMetres": 132,
+        "radiusMetres": 60,
+        "wayIds": [
+          106487624
+        ],
+        "nearestSegment": 147,
+        "nearestWayId": 106487624,
+        "shorePoint": {
+          "latitude": 53.4499084554499,
+          "longitude": 5.6140017557504285
+        },
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Locally reviewed directed shore: land left, North Sea water right. Catalogue point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 106487624,
+            "version": 7
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_HOORNTSLG",
+      "latitude": 53.42075,
+      "longitude": 5.34476,
+      "seaBearing": 346,
+      "shoreOrientation": {
+        "method": "map-reviewed-local-beach-chord-right-normal",
+        "reviewedVertexIndices": [
+          89,
+          92
+        ],
+        "reviewNote": "Hoorn local north-facing beach; catalogue point is about186m seaward of mapped shoreline. West-directed beach chord excludes distant headlands; water north, dune land south. Point retained.",
+        "wayIds": [
+          1045354072
+        ],
+        "wayVersions": [
+          {
+            "id": 1045354072,
+            "version": 3
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "precision": "estimated",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_NESBSD",
+      "latitude": 53.46107,
+      "longitude": 5.77946,
+      "seaBearing": 354,
+      "shoreOrientation": {
+        "seaBearing": 354,
+        "distanceMetres": 8,
+        "radiusMetres": 60,
+        "wayIds": [
+          1047511294
+        ],
+        "nearestSegment": 29,
+        "nearestWayId": 1047511294,
+        "shorePoint": {
+          "latitude": 53.46099438891452,
+          "longitude": 5.779472833193719
+        },
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Locally reviewed directed shore: land left, North Sea water right. Catalogue point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 1047511294,
+            "version": 2
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_SCHIERMNOBSD",
+      "latitude": 53.50226,
+      "longitude": 6.19044,
+      "seaBearing": 3,
+      "shoreOrientation": {
+        "seaBearing": 3,
+        "distanceMetres": 98,
+        "radiusMetres": 60,
+        "wayIds": [
+          917446036
+        ],
+        "nearestSegment": 8,
+        "nearestWayId": 917446036,
+        "shorePoint": {
+          "latitude": 53.5013793048159,
+          "longitude": 6.190356795554276
+        },
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Locally reviewed directed shore: land left, North Sea water right. Catalogue point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 917446036,
+            "version": 3
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_TERSLPL8",
+      "latitude": 53.40539,
+      "longitude": 5.25416,
+      "seaBearing": 344,
+      "shoreOrientation": {
+        "seaBearing": 344,
+        "distanceMetres": 141,
+        "radiusMetres": 60,
+        "wayIds": [
+          1045354072
+        ],
+        "nearestSegment": 147,
+        "nearestWayId": 1045354072,
+        "shorePoint": {
+          "latitude": 53.404173609087344,
+          "longitude": 5.254754218373233
+        },
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Locally reviewed directed shore: land left, North Sea water right. Catalogue point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 1045354072,
+            "version": 3
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-NLBW95_BROUWDBSD",
+      "latitude": 51.76287,
+      "longitude": 3.84629,
+      "seaBearing": 321,
+      "shoreOrientation": {
+        "seaBearing": 321,
+        "distanceMetres": 136,
+        "radiusMetres": 60,
+        "wayIds": [
+          1156150525
+        ],
+        "nearestSegment": 38,
+        "nearestWayId": 1156150525,
+        "shorePoint": {
+          "latitude": 51.76381508622177,
+          "longitude": 3.8450338661337966
+        },
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Locally reviewed directed shore: land left, North Sea water right. Catalogue point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 1156150525,
+            "version": 3
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": true,
+        "checkedAt": "2026-12-10",
+        "sourceTimestamp": "2026-12-09",
+        "snapshotFile": "2026-12-09-netherlands-osm.json"
+      }
     }
   ]
 }

@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-10",
+  "researchStarted": "2026-12-09",
+  "status": "completed-screening-with-deferred-geometry",
+  "scope": "15 first-time Dutch coastal site source/camera reviews;9 local shore estimates applied and1 verified external camera integrated. Six unresolved local water geometries retained for next review; no missing geography inferred from absent coastline tags.",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "locationsReviewed": 15,
+    "locationsPrepared": 9,
+    "locationsWithNewLiveCoverage": 9,
+    "dynamicAdaptersAdded": 0,
+    "cameraSourcePagesBrowserReviewed": 1,
+    "newCamerasVerified": 1,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 1,
+    "locationsWithNewCameraCoverage": 1,
+    "shoreOrientationsDetermined": 9,
+    "shoreOrientationsApplied": 9,
+    "shoreOrientationsDeferred": 6
+  },
+  "geometry": {
+    "snapshot": "data/shorelines/2026-12-09-netherlands-osm.json",
+    "source": "OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "method": "Seven60m weighted right normals;Vlieland and Hoorn individually map-reviewed chords. North-up directed coastline plot reviewed;water right/land left. All estimates. Previous618 records unchanged.",
+    "waterBodyProof": "https://lokaleregelgeving.overheid.nl/CVDR738424/1 identifies Brouwersdam Kabbelaarsbank as Noordzee. PDF6042456 is West Nieuwland, NOT a Kabbelaarsbank identity match."
+  },
+  "providers": [
+    {
+      "sourceId": "nl-rws-waterwebservices",
+      "status": "candidate",
+      "documentation": "https://rijkswaterstaatdata.nl/projecten/waterwebservices-overschakeling/",
+      "probeUrl": "https://ddapi20-waterwebservices.rijkswaterstaat.nl/METADATASERVICES/OphalenCatalogus",
+      "method": "Read-only POST, CatalogusFilter Eenheden/Grootheden/Hoedanigheden=true",
+      "evidence": "Actual200 JSON2169893bytes Succesvol=true,2492locations,264Aquo metadata. Exact15 bathing-code equality finds0. Returned T metadata describes air temperature Celsius, not water. No current observation or station representation proved. New service replaces legacy endpoint; no old endpoint adapter built.",
+      "licenseAndRateLimits": "RWS primary documentation says unreasonable usage may be limited; redistribution terms and current measurement contract require verification before integration. One shared catalogue request.",
+      "reviewAfter": "2027-01-09"
+    },
+    {
+      "sourceId": "nl-zwemwater-profiles",
+      "status": "candidate",
+      "url": "https://register.zwemwater.nl/zwr/api/files/6039370",
+      "evidence": "Official Badhuis profile BWID NLBW81_VLIELBSD,2020-03-12. Identifies North Sea beach and pavilion. Historical identity/FOV context only, not fresh quality/algae/storm safety. No new fresh sample API parsed."
+    }
+  ],
+  "cameras": [
+    {
+      "cameraId": "nl-vlieland-badhuys",
+      "locationIds": [
+        "eea-NLBW81_VLIELBSD"
+      ],
+      "operator": "Strandpaviljoen ’t Badhuys / Webcam.nl",
+      "sourcePage": "https://www.badhuys.com/webcam/",
+      "coordinates": {
+        "latitude": 53.3042065,
+        "longitude": 5.0499134,
+        "precision": "Approximate pavilion position, OSM node5076225843 Badweg6; operator homepage N53 18.245 E5 3.004 independently agrees within~20m. Not bathing sample point."
+      },
+      "coordinateSource": "https://www.openstreetmap.org/node/5076225843",
+      "coordinateLicense": "ODbL-1.0",
+      "coverage": "nearby-shore",
+      "fieldOfView": "North Sea breakers and beach from pavilion terrace;glass panels,wooden terrace/benches,flagpoles and low beach platform visible. Official profile associates pavilion with this long beach. Does not promise exact sampling point always visible.",
+      "checkedAt": "2026-12-10T09:13:06Z",
+      "type": "external-source-link",
+      "freshness": "Changing surf frames with overlays Thu Dec10 2026 10:12:59 then10:13:06 CET.25fps indicator not used alone as proof.",
+      "embedding": "Stable operator source link only. No new embed rights assumed, no token/stream URL committed.",
+      "status": "integrated",
+      "reviewAfter": "2027-01-09"
+    }
+  ],
+  "production": {
+    "import": "supabase/imports/20261210_netherlands_shore_orientations.sql",
+    "database": "Verified exact9 active coastal IDs/coordinates with missing bearings;RLS enabled,anon SELECT/authenticated UPDATE denied. No DDL/grants changed.",
+    "schedule": "One active minute safe-to-swim-source-checks. Dec10 wind09:06,weather/marine09:00,UiRaS08:25,LHMT08:00 publications advancing. Known official-temperature Nov30/storm Oct31 payloads remain failed/stale. No collection/contact request or duplicate schedule.",
+    "api": "All15 exact detail IDs/type/coordinates/sources and observations envelopes validated; paged lake/coastal limit15 offset0 schemas validated."
+  },
+  "locations": [
+    {
+      "locationId": "eea-NLBW81_VLIELBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_VLIELBSD",
+        "open-meteo-marine:eea-NLBW81_VLIELBSD",
+        "open-meteo-weather:eea-NLBW81_VLIELBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 350,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "Vlieland Badstrand Badhuis webcam VVV Badhuys",
+        "primaryOrDiscoveryReference": "https://vlieland.net/nl/info/webcams-op-vlieland",
+        "evidence": "Two dated changing frames at pavilion; verified explicit association, nearby-shore to sampling point approximately0.7km.",
+        "status": "integrated",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_BALLMBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_BALLMBSD",
+        "open-meteo-marine:eea-NLBW81_BALLMBSD",
+        "open-meteo-weather:eea-NLBW81_BALLMBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 15,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "Ballum strandpaviljoen webcam",
+        "primaryOrDiscoveryReference": "https://www.vvvameland.nl/zien-en-doen/strand-en-natuur/strand?language=nl",
+        "evidence": "VVV distinguishes Ballum from Nes; airport camera excluded. No exact-beach live proof.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_BURBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_BURBSD",
+        "open-meteo-marine:eea-NLBW81_BURBSD",
+        "open-meteo-weather:eea-NLBW81_BURBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 353,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "Buren Ameland webcam strand",
+        "primaryOrDiscoveryReference": "https://www.persbureau-ameland.nl/buren",
+        "evidence": "Strandhotel/Strandhuys candidate; directory coordinates and thumbnail not live/mount proof.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_HOLLBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_HOLLBSD",
+        "open-meteo-marine:eea-NLBW81_HOLLBSD",
+        "open-meteo-weather:eea-NLBW81_HOLLBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 279,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "Hollum strandpaviljoen webcam",
+        "primaryOrDiscoveryReference": "https://ameland4u.nethulp.com/hollum/",
+        "evidence": "Town/golf views not beach proof; Nes camera not substituted.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_HOORNTSLG",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_HOORNTSLG",
+        "open-meteo-marine:eea-NLBW81_HOORNTSLG",
+        "open-meteo-weather:eea-NLBW81_HOORNTSLG"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 346,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "Hoorn Terschelling webcam strand",
+        "primaryOrDiscoveryReference": "https://www.vvvterschelling.nl/webcams-op-terschelling/",
+        "evidence": "Other Hoorn mainland cameras and Midsland/harbour views excluded.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_NESBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_NESBSD",
+        "open-meteo-marine:eea-NLBW81_NESBSD",
+        "open-meteo-weather:eea-NLBW81_NESBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 354,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "Nes webcam vvvameland.nl",
+        "primaryOrDiscoveryReference": "https://www.vvvameland.nl/webcam",
+        "evidence": "VVV Sjoerd candidate, not automatically assigned to neighbouring Buren. Playback/mount pending.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_SCHIERMNOBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_SCHIERMNOBSD",
+        "open-meteo-marine:eea-NLBW81_SCHIERMNOBSD",
+        "open-meteo-weather:eea-NLBW81_SCHIERMNOBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 3,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "Prins Bernhardweg webcam Schiermonnikoog",
+        "primaryOrDiscoveryReference": "https://www.vvvschiermonnikoog.nl/webcam?language=nl",
+        "evidence": "VVV marina/Veerdam Wadden views not North Sea Prins Bernhardweg; no exact-beach live proof.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_TERSLPL8",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_TERSLPL8",
+        "open-meteo-marine:eea-NLBW81_TERSLPL8",
+        "open-meteo-weather:eea-NLBW81_TERSLPL8"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 344,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "West aan Zee webcam paviljoen",
+        "primaryOrDiscoveryReference": "https://www.visitwadden.nl/nl/waddeneilanden/waddeneilanden-webcam",
+        "evidence": "Visit Wadden West aan Zee discovery candidate; current operator/player/mount pending.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW89_BERGSDSNBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW89_BERGSDSNBSD",
+        "open-meteo-marine:eea-NLBW89_BERGSDSNBSD",
+        "open-meteo-weather:eea-NLBW89_BERGSDSNBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": null,
+      "shoreStatus": "deferred-local-water-geometry-review",
+      "shoreReason": "No natural=coastline way in local bbox. This is a geometry representation limitation; local water polygon/harbour boundary review required, not proof of absent geometry.",
+      "reviewAfter": "2026-12-11",
+      "cameraSearch": {
+        "query": "Bergse Diepsluis webcam",
+        "primaryOrDiscoveryReference": "https://www.zwemwater.nl/",
+        "evidence": "Recorded diving videos excluded. No exact-site updating camera established.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW95_BROUWDBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW95_BROUWDBSD",
+        "open-meteo-marine:eea-NLBW95_BROUWDBSD",
+        "open-meteo-weather:eea-NLBW95_BROUWDBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": 321,
+      "shoreStatus": "applied",
+      "shoreReason": null,
+      "reviewAfter": "2027-01-09",
+      "cameraSearch": {
+        "query": "Brouwersdam Kabbelaarsbank webcam strandpaviljoen",
+        "primaryOrDiscoveryReference": "https://brouwersdam.nl/nl/",
+        "evidence": "Brouwersdam surfcentre/Port Zelande explicitly Grevelingen, excluded from this North Sea site.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW89_COLPBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW89_COLPBSD",
+        "open-meteo-marine:eea-NLBW89_COLPBSD",
+        "open-meteo-weather:eea-NLBW89_COLPBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": null,
+      "shoreStatus": "deferred-local-water-geometry-review",
+      "shoreReason": "No natural=coastline way in local bbox. This is a geometry representation limitation; local water polygon/harbour boundary review required, not proof of absent geometry.",
+      "reviewAfter": "2026-12-11",
+      "cameraSearch": {
+        "query": "Colijnsplaat webcam haven strand",
+        "primaryOrDiscoveryReference": "https://www.deltayacht.com/webcam/",
+        "evidence": "Delta Yacht describes marina at Jachthavenweg5; bathing-beach FOV unproven.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW89_GREVLGDPOBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW89_GREVLGDPOBSD",
+        "open-meteo-marine:eea-NLBW89_GREVLGDPOBSD",
+        "open-meteo-weather:eea-NLBW89_GREVLGDPOBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": null,
+      "shoreStatus": "deferred-local-water-geometry-review",
+      "shoreReason": "No natural=coastline way in local bbox. This is a geometry representation limitation; local water polygon/harbour boundary review required, not proof of absent geometry.",
+      "reviewAfter": "2026-12-11",
+      "cameraSearch": {
+        "query": "Grevelingendam webcam strand",
+        "primaryOrDiscoveryReference": "https://surfspots.nl/spots/grevelingendam/",
+        "evidence": "Historic surfshop link candidate, current player/mount/FOV unproven.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW81_HARLGSBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW81_HARLGSBSD",
+        "open-meteo-marine:eea-NLBW81_HARLGSBSD",
+        "open-meteo-weather:eea-NLBW81_HARLGSBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": null,
+      "shoreStatus": "deferred-local-water-geometry-review",
+      "shoreReason": "Mapped nearest dike356m away cannot identify local tidal bathing shore.",
+      "reviewAfter": "2026-12-11",
+      "cameraSearch": {
+        "query": "Harlingerstrand webcam gemeente",
+        "primaryOrDiscoveryReference": "https://webcam-harlingen.nl/",
+        "evidence": "Harlingen operator network primarily harbour/pier views; directory Harlingerstrand claim lacks verified primary beach player.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW95_IJMDZHVKSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW95_IJMDZHVKSD",
+        "open-meteo-marine:eea-NLBW95_IJMDZHVKSD",
+        "open-meteo-weather:eea-NLBW95_IJMDZHVKSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": null,
+      "shoreStatus": "deferred-local-water-geometry-review",
+      "shoreReason": "No natural=coastline way in local bbox. This is a geometry representation limitation; local water polygon/harbour boundary review required, not proof of absent geometry.",
+      "reviewAfter": "2026-12-11",
+      "cameraSearch": {
+        "query": "IJmuiden Klein Strand webcam",
+        "primaryOrDiscoveryReference": "https://www.ijmuiden.nl/webcams/",
+        "evidence": "Citymarketing distinguishes Seaport Marina, harbour mouth,locks and Noordpier; Klein Strand view not proven.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    },
+    {
+      "locationId": "eea-NLBW89_KAMPLRPBSD",
+      "sourceTargetIds": [
+        "eea:eea-NLBW89_KAMPLRPBSD",
+        "open-meteo-marine:eea-NLBW89_KAMPLRPBSD",
+        "open-meteo-weather:eea-NLBW89_KAMPLRPBSD"
+      ],
+      "checkedAt": "2026-12-10",
+      "shoreOrientation": null,
+      "shoreStatus": "deferred-local-water-geometry-review",
+      "shoreReason": "No natural=coastline way in local bbox. This is a geometry representation limitation; local water polygon/harbour boundary review required, not proof of absent geometry.",
+      "reviewAfter": "2026-12-11",
+      "cameraSearch": {
+        "query": "Roompot webcam strand Kamperland",
+        "primaryOrDiscoveryReference": "https://kitegids.nl/kitespots/kamperland-roompot/",
+        "evidence": "Nearby Breezand/Vrouwenpolder cameras not substituted; no primary exact-site updating camera established.",
+        "status": "candidate",
+        "reviewAfter": "2027-01-09"
+      }
+    }
+  ],
+  "validation": {
+    "tests": 136,
+    "lint": "passed",
+    "build": "passed",
+    "geometry": "627 bearings reproduced;old618unchanged",
+    "postgres": "Disposable transaction UPDATE9,repeatUPDATE0,custommetadata and curated0 preserved,allrows including updated_at identical;rolled back.",
+    "ui": "Local desktop and390px mobile: actual catalogue picker selects Badhuis;verified source,Dec10listing date,nearby-shore label,approx0.7km and correct operator external URL visible;no embedded player. Wind panel has along-shore direction and no missing-orientation note.",
+    "productionBearings": "All9 production detail bearings matched guarded import and getWindAssessment excludes missing shoreOrientation."
+  }
+}
