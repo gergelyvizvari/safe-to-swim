@@ -1,0 +1,681 @@
+{
+  "date": "2026-12-11",
+  "status": "completed-screening",
+  "scope": "15 new Belgian inland sites plus6 due Dutch geometry reviews. One obsolete Coupure location retired after municipality-confirmed relocation. No new dynamic data or verified camera enabled.",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "dueGeometryReviews": 6,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "catalogueLocationsRetired": 1,
+    "historicalWfsIdentitiesMatched": 13,
+    "samplePagesRead": 13,
+    "samplePagesHttp200": 12,
+    "cameraSourcesBrowserReviewed": 2,
+    "cameraSourcePagesBrowserReviewed": 3,
+    "newCamerasVerified": 0,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 0,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsNotApplicable": 15,
+    "shoreOrientationsStillDeferred": 6
+  },
+  "providers": [
+    {
+      "sourceId": "be-vmm-zwemwater",
+      "status": "candidate",
+      "documentation": "https://vmm.vlaanderen.be/diensten-producten/widget-kwaliteit-zwemwater",
+      "wfsDocumentation": "https://www.vlaanderen.be/datavindplaats/catalogus/wfs-vlaamse-zwemwaterlocaties",
+      "probeUrl": "https://geo.api.vlaanderen.be/VlaamseZwemwaterlocaties/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=VlaamseZwemwaterlocaties:Vlzwl&count=200&outputFormat=application/json&srsName=EPSG:4326",
+      "evidence": "Actual GET200 JSON145523bytes99features. Historical2022 layer matches13/15 exact EEA codes; not current measurement coverage.13 distinct linked sample-page reads:12HTTP200,old Nieuwdonk link404. Recent official discovery pages separately identify Galgenweel and current Nieuwdonk; no guessed coordinate/ID mapping. VMM pages contain date-specific measured temperature Celsius,E.coli/enterococci and cyanobacteria labels. Latest linked samples September2026;CoupureSeptember2025. No December freshness inferred from page footer11-12-2026. No new adapter before units,exact site/qualifier contracts,reuse and sample refresh validated.",
+      "licence": "Geographic service public access without restriction under Digitaal Vlaanderen geographic webservice terms;does not establish independent sample-page redistribution terms.",
+      "rateLimit": "Not documented. One WFS request;each distinct sample page read once.",
+      "references": [
+        "https://kwaliteitzwemwater.be/nl/galgenweel-antwerpen",
+        "https://www.kwaliteitzwemwater.be/nl/nieuwdonk",
+        "https://vmm.vlaanderen.be/nieuws/tien-nieuwe-openwaterzwemzones-in-vlaanderen"
+      ]
+    },
+    {
+      "sourceId": "be-rmi-cap",
+      "status": "candidate",
+      "documentation": "https://data-portal.climatecentre.be/nl/dataset/waarschuwingen-voor-belgie",
+      "license": "CC BY4.0",
+      "probe": {
+        "url": "https://opendata.meteo.be/ftp/warnings/2.49.0.0.56.0.BE.20261209080000.1620055-delete.xml",
+        "bytes": 5655,
+        "root": "{urn:oasis:names:tc:emergency:cap:1.2}alert",
+        "sent": "2026-12-09T07:00:00+01:00",
+        "status": "Actual",
+        "msgType": "Update",
+        "infos": [
+          {
+            "language": "nl-BE",
+            "event": "Groene waarschuwing voor sneeuw ijzel",
+            "effective": "2026-12-09T08:00:00+01:00",
+            "expires": "2026-12-09T11:00:00+01:00",
+            "areas": [
+              "Luxemburg"
+            ]
+          },
+          {
+            "language": "fr-BE",
+            "event": "Avertissement verte de chute de neige verglas",
+            "effective": "2026-12-09T08:00:00+01:00",
+            "expires": "2026-12-09T11:00:00+01:00",
+            "areas": [
+              "Luxembourg"
+            ]
+          },
+          {
+            "language": "en-GB",
+            "event": "Green warning for ice snow",
+            "effective": "2026-12-09T08:00:00+01:00",
+            "expires": "2026-12-09T11:00:00+01:00",
+            "areas": [
+              "Luxembourg"
+            ]
+          },
+          {
+            "language": "de-DE",
+            "event": "Grüne Warnung fur Glätte",
+            "effective": "2026-12-09T08:00:00+01:00",
+            "expires": "2026-12-09T11:00:00+01:00",
+            "areas": [
+              "Luxemburg"
+            ]
+          }
+        ]
+      },
+      "evidence": "Actual shared directory and one lexically latest CAP1.2 XML read. Message sentDec9,expiredDec9,provinceLuxembourg. Delete filename,Update message and references/cancellation reconciliation require validation;not fresh lake storm clearance. Province warnings not beach observations. No arbitrary full-archive repeated per-site calls."
+    }
+  ],
+  "cameras": [
+    {
+      "cameraId": "be-brugge-aan-de-plas",
+      "operator": "Domein Aan de Plas / Weercamera",
+      "sourcePage": "https://www.aandeplas.be/sporten/meteo-en-webcam/",
+      "consideredLocationIds": [
+        "eea-BEVL_BW_BRU02"
+      ],
+      "locationIds": [],
+      "coordinates": null,
+      "type": "external-player",
+      "status": "candidate",
+      "checkedAt": "2026-12-11",
+      "freshness": "Playback starts and two images show different water/flag movement. No capture-date overlay;sunny image cannot establish today. Freshness unconfirmed.",
+      "coverage": "Operator explicitly Sint-Pietersplas;two docks/flags,opposite pitched-roof building and tree-lined lake visible. Exact mount and target swimming-course FOV unresolved.",
+      "embedding": "No new embed/stream URL committed. Operator source URL retained as research candidate.",
+      "reviewAfter": "2027-01-10"
+    },
+    {
+      "cameraId": "be-antwerpen-vvw-galgenweel",
+      "operator": "VVW Galgenweel",
+      "sourcePage": "https://www.vvw-galgenweel.be/#home-weer",
+      "playerPage": "https://myearthcam.com/galgenweel",
+      "consideredLocationIds": [
+        "eea-BEVL_BW_ANT01"
+      ],
+      "locationIds": [],
+      "coordinates": null,
+      "type": "external-player",
+      "status": "unavailable",
+      "freshness": "Actual player Unable to play media;10:04AM page clock not camera freshness proof.",
+      "checkedAt": "2026-12-11",
+      "coverage": "Club says Galgenweel,but Eaglefish bathing concession FOV/mount unverified.",
+      "embedding": "No embedding permission assumed.",
+      "reviewAfter": "2027-01-10"
+    }
+  ],
+  "catalogueCorrection": {
+    "locationId": "eea-BEVL_BW_BRU01",
+    "action": "active=false",
+    "status": "applied",
+    "source": "https://www.brugge.be/nieuws/nieuwe-locatie-voor-zomerzwemmen-de-brugse-binnenstad",
+    "sourcePublishedAt": "2025-09-17",
+    "corroboration": [
+      "https://www.brugge.be/vrije-tijd/sport/zwemmen",
+      "https://vmm.vlaanderen.be/nieuws/tien-nieuwe-openwaterzwemzones-in-vlaanderen"
+    ],
+    "reason": "Municipality moved Coupure bathing zone to Langerei/Sasplein for2026. Current municipal swimming page lists Sasplein. Do not rename/recoordinate old EEAID or transfer annual class to new site. New site requires independently verified current identity/geometry.",
+    "import": "supabase/imports/20261211_retire_brugge_coupure.sql",
+    "verified": "Exact stableID/name/nation/type/coords guarded. Production activefalse,detail404,searchtotal0. Existing2025 Good EEA annual row including imported_at and2bindings unchanged. Catalogue importer does not update active."
+  },
+  "production": {
+    "gitBase": "51d9920218ee474386452a3774394d126af79e50",
+    "schema": "Migration/model available locally and configured project:locations/source bindings/source_state;RLS enabled,anon SELECT/authenticated UPDATE denied. Production Badhuis bearing350 matches database,confirming origin/project state.",
+    "api": "Before correction all15 exact lakeIDs/details/coords/source targets and observations envelopes validated. Lake/coastal limit15offset0 schemas valid.",
+    "schedule": "Exactly1active minute safe-to-swim-source-checks. Wind08:56,weather08:45,marine09:00,LHMT08:00,UiRaS07:56 publications advance Dec11. Known failed official-temperature Nov30/storm Oct31 not fresh. No manual collector/contact call or new job."
+  },
+  "locations": [
+    {
+      "locationId": "eea-BEVL_BW_ANT01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_ANT01",
+        "open-meteo-weather:eea-BEVL_BW_ANT01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": false,
+      "historicalWfsCoordinates": null,
+      "samplePage": {
+        "url": null,
+        "http": null,
+        "title": null,
+        "latestSampleDate": null,
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Galgenweel webcam zeilclub Antwerpen",
+        "reference": "https://www.vvw-galgenweel.be/#home-weer",
+        "status": "candidate",
+        "evidence": "VVW operator links MyEarthCam Galgenweel; actual player Unable to play media after necessary-only cookies. No current image proved.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_BRN01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_BRN01",
+        "open-meteo-weather:eea-BEVL_BW_BRN01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.14284,
+        "longitude": 3.29461
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/gevaert-zuid",
+        "http": 200,
+        "title": "Gevaert-Zuid - Beernem",
+        "latestSampleDate": "15-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Beernem Gevaerts Zuid webcam zwemmen",
+        "reference": "https://www.beernem.be/product/2650/kanaalzwemmen-in-de-zomer",
+        "status": "not-found",
+        "evidence": "Municipality describes canal swim zone; no primary updating camera established.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_BRG01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_BRG01",
+        "open-meteo-weather:eea-BEVL_BW_BRG01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.05671,
+        "longitude": 5.158900812
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/paalse-plas/paalse-plas-zwemvijver-beringen",
+        "http": 200,
+        "title": "Paalse Plas (zwemvijver) - Beringen",
+        "latestSampleDate": "15-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Paalse Plas webcam zeilclub Beringen",
+        "reference": "https://www.visitberingen.be/paalse-plas",
+        "status": "not-found",
+        "evidence": "Tourism identifies Sirocco sailing club but no current primary lake camera playback established.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_BRG02",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_BRG02",
+        "open-meteo-weather:eea-BEVL_BW_BRG02"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.08076,
+        "longitude": 5.326039992
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/t-fonteintje-beringen",
+        "http": 200,
+        "title": "Vrije zwemzone t Fonteintje - Beringen",
+        "latestSampleDate": "15-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Beringen t Fonteintje Koersels Kapelleke webcam zwemvijver",
+        "reference": "https://www.visitberingen.be/",
+        "status": "not-found",
+        "evidence": "Pilgrimage/church town images not bathing-pond evidence.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_BLE01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_BLE01",
+        "open-meteo-weather:eea-BEVL_BW_BLE01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.03576,
+        "longitude": 3.970350348
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/nieuwdonk-berlare-0",
+        "http": null,
+        "title": null,
+        "latestSampleDate": null,
+        "error": "HTTP Error 404: Not Found",
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Nieuwdonk Berlare webcam provincie",
+        "reference": "https://www.oost-vlaanderen.be/nieuwdonk",
+        "status": "not-found",
+        "evidence": "Nearby Donkmeer wildlife recordings and Melle cameras excluded; no current Nieuwdonk camera established.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_PEE01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_PEE01",
+        "open-meteo-weather:eea-BEVL_BW_PEE01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.17391,
+        "longitude": 5.535421261
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/goolderheide/goolderheide-zwemvijver-bocholt",
+        "http": 200,
+        "title": "Goolderheide (zwemvijver) - Bocholt",
+        "latestSampleDate": "15-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Goolderheide Bocholt webcam zwemvijver",
+        "reference": "https://www.goolderheide.be/openingstijden",
+        "status": "not-found",
+        "evidence": "German Bocholt Aasee DLRG camera excluded: another country/waterbody.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_BRU01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_BRU01",
+        "open-meteo-weather:eea-BEVL_BW_BRU01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.20827,
+        "longitude": 3.23400642
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/coupure",
+        "http": 200,
+        "title": "Coupure",
+        "latestSampleDate": "16-09-2025",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Brugge Coupure webcam zwemmen",
+        "reference": "https://www.brugge.be/nieuws/nieuwe-locatie-voor-zomerzwemmen-de-brugse-binnenstad",
+        "status": "not-found",
+        "evidence": "City moved bathing area to Langerei/Sasplein; do not assign new location camera to old Coupure point.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_BRU06",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_BRU06",
+        "open-meteo-weather:eea-BEVL_BW_BRU06"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.20421,
+        "longitude": 3.18289
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/koude-keuken",
+        "http": 200,
+        "title": "Koude Keuken - Brugge",
+        "latestSampleDate": "15-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Brugge Koude Keuken webcam vijver",
+        "reference": "https://www.brugge.be/vrije-tijd/sport/zwemmen",
+        "status": "not-found",
+        "evidence": "Koude Keuken pond not nearby Sint-Pietersplas camera; no exact-pond updating view established.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_BRU02",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_BRU02",
+        "open-meteo-weather:eea-BEVL_BW_BRU02"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.23318,
+        "longitude": 3.197904163
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/sint-pietersplas-brugge",
+        "http": 200,
+        "title": "Sint-Pietersplas - Brugge",
+        "latestSampleDate": "15-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Sint Pietersplas webcam Domein Aan de Plas Brugge",
+        "reference": "https://www.aandeplas.be/sporten/meteo-en-webcam/",
+        "status": "candidate",
+        "evidence": "Operator YouTube playback starts; waves/flags differ in two observations, no capture date. Freshness remains unconfirmed.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_SIN03",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_SIN03",
+        "open-meteo-weather:eea-BEVL_BW_SIN03"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.17033595,
+        "longitude": 4.188604387
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/de-ster/de-ster-aquarena-sint-niklaas",
+        "http": 200,
+        "title": "De Ster Aquarena - Sint-Niklaas",
+        "latestSampleDate": "14-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "De Ster Sint Niklaas zwemvijver webcam",
+        "reference": "https://www.sint-niklaas.be/",
+        "status": "not-found",
+        "evidence": "Official swimming restrictions found, no current verified camera; old council algae notice not current closure proof.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_DEI01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_DEI01",
+        "open-meteo-weather:eea-BEVL_BW_DEI01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 50.9985,
+        "longitude": 3.556469096
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/vosselare-put-deinze",
+        "http": 200,
+        "title": "Vosselare Put - Deinze",
+        "latestSampleDate": "15-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Vosselare Put Deinze webcam",
+        "reference": "https://www.vosselareput.be/",
+        "status": "not-found",
+        "evidence": "Friends-of-Vosselare operator site found; no exact-site updating camera established.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_DES01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_DES01",
+        "open-meteo-weather:eea-BEVL_BW_DES01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.26302,
+        "longitude": 5.136227791
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/campinastrand-dessel",
+        "http": 200,
+        "title": "Vrije Zwemzone Campinastrand - Dessel",
+        "latestSampleDate": "24-08-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Campinastrand Dessel webcam",
+        "reference": "https://www.provincieantwerpen.be/",
+        "status": "not-found",
+        "evidence": "Recorded videos and camping information not current camera proof.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_DST01",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_DST01",
+        "open-meteo-weather:eea-BEVL_BW_DST01"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.00556,
+        "longitude": 5.68347
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/terhills-resort/center-parcs-terhills",
+        "http": 200,
+        "title": "Center Parcs Terhills - Dilsen-Stokkem",
+        "latestSampleDate": "15-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Terhills Resort webcam meer waterski",
+        "reference": "https://terhills.be/contact/",
+        "status": "not-found",
+        "evidence": "Cablepark/Resort are distinct water recreation areas; no exact-resort view/current camera established.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_GNT04",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_GNT04",
+        "open-meteo-weather:eea-BEVL_BW_GNT04"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": false,
+      "historicalWfsCoordinates": null,
+      "samplePage": {
+        "url": null,
+        "http": null,
+        "title": null,
+        "latestSampleDate": null,
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Blaarmeersen langeafstandszwemmen webcam Gent",
+        "reference": "https://stad.gent/nl/blaarmeersen/watersport-de-blaarmeersen/zwemmen-de-blaarmeersen/afstandszwemmen-open-water-de-blaarmeersen",
+        "status": "not-found",
+        "evidence": "City training course is a separate zone from toddler creek. Old2009recording excluded.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    },
+    {
+      "locationId": "eea-BEVL_BW_GNT03",
+      "sourceTargetIds": [
+        "eea:eea-BEVL_BW_GNT03",
+        "open-meteo-weather:eea-BEVL_BW_GNT03"
+      ],
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2027-01-10",
+      "historicalWfsIdentityMatched": true,
+      "historicalWfsCoordinates": {
+        "latitude": 51.04394,
+        "longitude": 3.689182326
+      },
+      "samplePage": {
+        "url": "https://kwaliteitzwemwater.be/nl/blaarmeersen/blaarmeersen-peuterspeelkreek-gent",
+        "http": 200,
+        "title": "Blaarmeersen peuterspeelkreek - Gent",
+        "latestSampleDate": "14-09-2026",
+        "error": null,
+        "note": "Page updated date is not sample date; September2026 or2025 samples are stale in December. Exact current coordinates/units/reuse contract not fully verified."
+      },
+      "cameraSearch": {
+        "query": "Blaarmeersen peuterspeelkreek webcam stad Gent",
+        "reference": "https://stad.gent/nl/blaarmeersen/recreatie/spelen-de-blaarmeersen",
+        "status": "not-found",
+        "evidence": "Toddler creek distinct from main lake/swim course; no current verified exact-zone camera.",
+        "reviewAfter": "2027-01-10"
+      },
+      "shoreOrientation": "not-applicable:catalogue-lake"
+    }
+  ],
+  "dueGeometryReviews": [
+    {
+      "locationId": "eea-NLBW89_BERGSDSNBSD",
+      "request": "https://api.openstreetmap.org/api/0.6/map?bbox=4.170750000000001,51.50967,4.17875,51.517669999999995",
+      "waterWayIds": [
+        76371908,
+        76371910,
+        548767512
+      ],
+      "status": "awaiting-local-geometry-evidence",
+      "reason": "Local ways are small ponds far from the tidal bathing shore; outer estuary water relation not resolved.",
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2026-12-12"
+    },
+    {
+      "locationId": "eea-NLBW89_COLPBSD",
+      "request": "https://api.openstreetmap.org/api/0.6/map?bbox=3.83741,51.59979,3.84541,51.607789999999994",
+      "waterWayIds": [
+        46261456,
+        46261704,
+        46261705,
+        495843673
+      ],
+      "status": "awaiting-local-geometry-evidence",
+      "reason": "Local ways are Valkreek/inland ponds south of sample point, not the adjacent Oosterschelde beach.",
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2026-12-12"
+    },
+    {
+      "locationId": "eea-NLBW89_GREVLGDPOBSD",
+      "request": "https://api.openstreetmap.org/api/0.6/map?bbox=4.13539,51.671040000000005,4.143389999999999,51.67904",
+      "waterWayIds": [
+        971601498
+      ],
+      "status": "awaiting-local-geometry-evidence",
+      "reason": "Krammer polygon contains sample point but nearest boundary is not established as target bathing beach. Requires official local swimming-zone polygon and land/water verification.",
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2026-12-12"
+    },
+    {
+      "locationId": "eea-NLBW81_HARLGSBSD",
+      "request": "https://api.openstreetmap.org/api/0.6/map?bbox=5.404990000000001,53.16286,5.41299,53.17086",
+      "waterWayIds": [
+        430441692,
+        1216510962
+      ],
+      "status": "awaiting-local-geometry-evidence",
+      "reason": "Nearest coastline is distant dike/harbour curve; local tidal-beach boundary remains unverified.",
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2026-12-12"
+    },
+    {
+      "locationId": "eea-NLBW95_IJMDZHVKSD",
+      "request": "https://api.openstreetmap.org/api/0.6/map?bbox=4.55965,52.45711,4.5676499999999995,52.465109999999996",
+      "waterWayIds": [
+        365062903,
+        1105341590
+      ],
+      "status": "awaiting-local-geometry-evidence",
+      "reason": "Oude Buitenhaven tidal polygon found at sample point; true beach vs harbour wall/curve needs local official beach geometry. No nearest-edge guess applied.",
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2026-12-12"
+    },
+    {
+      "locationId": "eea-NLBW89_KAMPLRPBSD",
+      "request": "https://api.openstreetmap.org/api/0.6/map?bbox=3.72368,51.589240000000004,3.73168,51.59724",
+      "waterWayIds": [],
+      "status": "awaiting-local-geometry-evidence",
+      "reason": "No local standalone water/coastline ways; must retrieve outer water multipolygon members and local beach geometry.",
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2026-12-12"
+    }
+  ],
+  "geometrySnapshot": "data/shorelines/2026-12-11-netherlands-water-review.json",
+  "validation": {
+    "tests": 136,
+    "lint": "passed",
+    "build": "passed",
+    "postgres": "Actual disposable transaction UPDATE1,repeatUPDATE0 exact row equality;real generated catalogue reimport retains inactive state and curated bearing0;annual fixture unchanged. Rolled back.",
+    "ui": "No UIcode change. Production API search excludes retired point;historical data retained."
+  }
+}

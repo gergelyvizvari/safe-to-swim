@@ -652,3 +652,7 @@ Completed the fifteen coastal reviews begun November24:15 local shore bearings a
 ## 2026-12-10 — Netherlands coastal review
 
 15 new coastal sites screened;9 local estimated shore bearings applied and production-checked (627 total). One dated updating Badhuys camera integrated as an explicit nearby-shore external link using independently checked pavilion coordinates. Six harbour/inner-water geometries deferred for local polygon review December11; missing coastline tags are not absent geometry. RWS new catalogue read2492locations/264metadata, no fresh matched beach measurement enabled.136 tests,lint,build and actual9-row PostgreSQL idempotence/preservation passed. [Evidence](runs/2026-12-10.json). Next country Belgium.
+
+## 2026-12-11 — Belgian inland review and Coupure correction
+
+15 new inland sites reviewed;historical WFS matches13identities and12linked sample pages read successfully. Seasonal samples are stale;page updated dates are not measurement dates. Two primary camera sources browser-reviewed:Aan de Plas playback has no capture date;Galgenweel EarthCam fails. Cameras verified/integrated0/0;new coverage0. Retired obsolete Brugge Coupure after official relocation to Langerei/Sasplein, preserving stableID,2025annual class and2source bindings. Six due Dutch local-water geometries reviewed and retained unresolved with concrete missing evidence;0new bearings.136tests,lint/build and real PostgreSQL repeat/reimport preservation pass. [Evidence](runs/2026-12-11.json). Next country Denmark.
