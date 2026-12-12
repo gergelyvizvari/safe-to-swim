@@ -656,3 +656,7 @@ Completed the fifteen coastal reviews begun November24:15 local shore bearings a
 ## 2026-12-11 — Belgian inland review and Coupure correction
 
 15 new inland sites reviewed;historical WFS matches13identities and12linked sample pages read successfully. Seasonal samples are stale;page updated dates are not measurement dates. Two primary camera sources browser-reviewed:Aan de Plas playback has no capture date;Galgenweel EarthCam fails. Cameras verified/integrated0/0;new coverage0. Retired obsolete Brugge Coupure after official relocation to Langerei/Sasplein, preserving stableID,2025annual class and2source bindings. Six due Dutch local-water geometries reviewed and retained unresolved with concrete missing evidence;0new bearings.136tests,lint/build and real PostgreSQL repeat/reimport preservation pass. [Evidence](runs/2026-12-11.json). Next country Denmark.
+
+## 2026-12-12 — Danish inland source screening
+
+15 first-time lake reviews;15 exact official PULS station identities matched in one shared1488-feature WFS read. Master-data sample dates remain historical; actual Eurofins index supersedes stale search snippets with November16 entries. No current analyte values or dynamic integration claimed. Cameras verified/integrated0/0;new coverage0;shore bearings0/0 (15lakes not applicable). No schema, import, schedule or application change. [Evidence](runs/2026-12-12.json). Next country Norway; deferred research dueJanuary11.
