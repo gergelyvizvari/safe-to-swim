@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-13",
+  "status": "completed-initial-screening",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "scope": "15 first-time Finnish lake reviews; deferred candidates, no application or database change.",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "cameraSourcesBrowserReviewed": 0,
+    "newCamerasVerified": 0,
+    "newCamerasIntegrated": 0,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsNotApplicable": 15
+  },
+  "rotation": {
+    "requestedCountry": "Norway",
+    "productionLakeTotal": 0,
+    "productionCoastalTotal": 0,
+    "databaseActiveMatches": 0,
+    "selectedCountry": "Finland",
+    "nextCountry": "Sweden"
+  },
+  "providers": [
+    {
+      "sourceId": "fi-syke-hydrology",
+      "status": "candidate",
+      "documentation": "https://www.syke.fi/fi/ymparistotieto/avoimet-rajapinnat/ymparistotiedon-rajapinnat",
+      "api": "https://rajapinnat.ymparisto.fi/api/Hydrologiarajapinta/1.2/",
+      "evidence": "Actual GET Paikka?$top=2 and LampoPintavesi?$top=2&$orderby=Aika%20desc with Accept application/json returned200. Temperature rows Paikka_Id1667 and3094,2026-12-12T00:00:00,decimal strings2.8 and1.2,documented Celsius. These are national schema/sample probes, not selected-site coverage. Initial $format=json query rejected400; corrected header succeeded, not provider outage.",
+      "remaining": "Same-waterbody matching, encoded angular/projected CRS normalization, timezone-free midnight interpretation, flags, rate limits and reuse terms. No adapter enabled."
+    },
+    {
+      "sourceId": "fi-fmi-cap",
+      "status": "candidate",
+      "documentation": "https://www.ilmatieteenlaitos.fi/varoitusten-latauspalvelun-pikaohje",
+      "licenceUrl": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi",
+      "probeUrl": "https://alerts.fmi.fi/cap/feed/atom_en-GB.xml",
+      "evidence": "Actual HTTP2002165989characters XML parsed:7entries/7CAP alerts,Atom updated2026-12-13T06:33:08Z. Sea-wind Cancel and traffic-weather Update observed. Sea wind and road weather not assigned as lake storm signals. Geographic matching,cancellation,multilingual deduplication remain unimplemented."
+    },
+    {
+      "sourceId": "fi-municipal-samples",
+      "status": "candidate",
+      "references": [
+        "https://www.jyvaskyla.fi/ymparisto/ymparistoterveys/uimaveden-laadun-valvonta/uimarantojen-vesinaytteiden-tulokset",
+        "https://keskisavonymparistotoimi.fi/terveysvalvonta/uimarannat/uimarantojen-vesinaytetulokset/",
+        "https://www.kuusamo.fi/tiedostot/uimavesitulokset-helilampi/"
+      ],
+      "evidence": "Actual Jyväskylä GET200122772bytes; Äänejärvi latest listed August11,2026 historical temperature,bacteria and algae. Keski-Savo sample-index GET200125849bytes; Haijanvirta August12 link. Helilampi report GET5003322bytes from this runner despite indexed PDF. No December freshness or provider-wide outage inferred."
+    }
+  ],
+  "identityEvidence": [
+    {
+      "locationId": "eea-FI124908001",
+      "url": "https://www.tampere.fi/sites/default/files/2023-05/apia_uimavesiprofiili2021.pdf",
+      "evidence": "Official profile exact FI124908001 and61.2673,24.0431."
+    },
+    {
+      "locationId": "eea-FI124980001",
+      "url": "https://pirteva.pirkkala.fi/wp-content/uploads/files/62a6cd18475a6c6e843db924/3495576uimavesiprofiili_aro_ylojarvi_1859119859.pdf",
+      "evidence": "Official profile exact FI124980001,Aronranta,Ylöjärvi; initial Uusikaupunki query was wrong locality and superseded."
+    },
+    {
+      "locationId": "eea-FI121252001",
+      "url": "https://kohteet.visitsalo.fi/wp-content/uploads/sites/5/2020/05/2025-04-29-Uimavesiprofiili-Harjanvatsa.pdf",
+      "evidence": "Official profile exact FI121252001,60.4323,23.5950."
+    }
+  ],
+  "cameraExclusions": "Swedish Hasselholmen housing surveillance and Indian Haveri traffic camera are unrelated. Haveri corrected to Ylöjärvi. No credible primary lake-camera candidate emerged; no browser playback verification claimed.",
+  "locations": [
+    {
+      "locationId": "eea-FI193992006",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Äänejärvi uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI133197004",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Aavaranta uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI133276004",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Aittolampi uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI124908001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Apia uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI124980001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Aronranta Ylöjärvi uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI122684001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Bergströmin lampi uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI151626001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Emolahti uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI132915001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Haijanvirta uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI118580001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Häkli uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI121252001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Härjänvatsa uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI116130001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Hasselholmen uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI192980005",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Haveri Ylöjärvi uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI131740001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Heikinpohja uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI1D9305002",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Helilampi uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-FI131593001",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "camera": {
+        "status": "not-found",
+        "evidence": "Targeted local-name search identified no verified primary operator lake camera. No live playback or camera coordinates claimed.",
+        "searchTerms": "Hiekanpää uimaranta webkamera"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    }
+  ],
+  "production": {
+    "detailIdentitiesVerified": 15,
+    "observationIdentitiesVerified": 15,
+    "listKindsVerified": [
+      "lake",
+      "coastal"
+    ],
+    "health": "One existing minute job active. LHMT advanced to Dec13 08:00 healthy; UiRaS08:28,wind09:06,weather/marine09:00. Known temperature/storm/EA failures unchanged. Coupure inactive and Badhuys active independently read from configured database.",
+    "mutations": "No source-check/contact call,DB/app/schedule change."
+  },
+  "validation": {
+    "npmTest": "136 passed,0 failed",
+    "lint": "passed",
+    "build": "passed",
+    "ui": "No UI change"
+  }
+}

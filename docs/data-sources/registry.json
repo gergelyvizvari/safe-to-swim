@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-12",
-  "nextCountry": "Norway",
+  "lastRun": "2026-12-13",
+  "nextCountry": "Sweden",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -19016,6 +19016,171 @@
       "sourceTargetId": "259bdac2-df1f-4051-b6a1-c665cce9a1e0",
       "reason": "Public WFS supplies station master data and a sample date, not bacterial values, measured temperature or current algae/alert results. No dynamic coverage enabled.",
       "researchRun": "runs/2026-12-12.json"
+    },
+    {
+      "locationId": "eea-FI193992006",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI133197004",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI133276004",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI124908001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI124980001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI122684001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI151626001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI132915001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI118580001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI121252001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI116130001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI192980005",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI131740001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI1D9305002",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-FI131593001",
+      "country": "Finland",
+      "waterType": "lake",
+      "provider": "fi-syke-and-municipal-candidates",
+      "status": "candidate",
+      "checkedAt": "2026-12-13",
+      "nextReviewAt": "2027-01-12",
+      "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
+      "researchRun": "runs/2026-12-13.json"
     }
   ]
 }

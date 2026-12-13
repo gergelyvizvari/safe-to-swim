@@ -660,3 +660,7 @@ Completed the fifteen coastal reviews begun November24:15 local shore bearings a
 ## 2026-12-12 — Danish inland source screening
 
 15 first-time lake reviews;15 exact official PULS station identities matched in one shared1488-feature WFS read. Master-data sample dates remain historical; actual Eurofins index supersedes stale search snippets with November16 entries. No current analyte values or dynamic integration claimed. Cameras verified/integrated0/0;new coverage0;shore bearings0/0 (15lakes not applicable). No schema, import, schedule or application change. [Evidence](runs/2026-12-12.json). Next country Norway; deferred research dueJanuary11.
+
+## 2026-12-13 — Finnish inland initial screening
+
+Norway has0 active catalogue sites in both production list kinds and database; continued to15 new Finnish lakes. Actual SYKE station/temperature JSON and FMI seven-alert CAP parsed; national probes are not beach assignments. Municipal summer samples remain historical; Helilampi report returned500. Cameras verified/integrated0/0;new coverage0;shore bearings0/0 (15lakes not applicable). No DB/app/schedule change. [Evidence](runs/2026-12-13.json). Next country Sweden; candidates dueJanuary12.
