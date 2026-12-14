@@ -664,3 +664,7 @@ Completed the fifteen coastal reviews begun November24:15 local shore bearings a
 ## 2026-12-13 — Finnish inland initial screening
 
 Norway has0 active catalogue sites in both production list kinds and database; continued to15 new Finnish lakes. Actual SYKE station/temperature JSON and FMI seven-alert CAP parsed; national probes are not beach assignments. Municipal summer samples remain historical; Helilampi report returned500. Cameras verified/integrated0/0;new coverage0;shore bearings0/0 (15lakes not applicable). No DB/app/schedule change. [Evidence](runs/2026-12-13.json). Next country Sweden; candidates dueJanuary12.
+
+## 2026-12-14 — Swedish lakes and Brunnsviken coordinate correction
+
+15 first-time lake reviews;no new live observation or verified camera (0/0). Fixed Brunnsvikens strandbad from erroneous EEA coordinates about7km southwest to the exact-ID official HaV point59.3618,18.0485;updated authoritative location and linked weather model point,production API verified. Reviewed coordinates/provenance now survive catalogue reimport. StableID,2025Good classification and2bindings retained. SMHI station/warning JSON parsed;river temperatures and water-shortage notices are not lake bathing data.136tests,lint/build and real PostgreSQL idempotence/reimport preservation passed. [Evidence](runs/2026-12-14.json). Next country Germany; deferred sources dueJanuary13.

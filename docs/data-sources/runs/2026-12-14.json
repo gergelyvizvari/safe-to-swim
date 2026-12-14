@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-14",
+  "status": "completed-screening-and-catalogue-correction",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "catalogueLocationsCorrected": 1,
+    "cameraSourcesBrowserReviewed": 0,
+    "newCamerasVerified": 0,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 0,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsNotApplicable": 15
+  },
+  "providers": [
+    {
+      "sourceId": "hav-sweden",
+      "status": "candidate",
+      "documentation": "https://www.havochvatten.se/data-kartor-och-rapporter/data-och-statistik/data-och-apier/api-badplatser-och-badvatten.html",
+      "specification": "https://www.havochvatten.se/download/18.7ab09d111a090904525601ea/1789627403450/apispec-bathing-waters-public-2.3.0.1-hav-doc.zip",
+      "evidence": "Actual ZIP GET20015780bytes,OpenAPI2.3.0,production gw/external-public/bathing-waters/v2; documented limit1000requests/minute. List and exact Brunnsviken detail GET failed from this runner; detail UND_ERR_CONNECT_TIMEOUT. No global outage claim. Official HTML remains readable: Annebergssjön GET200119160characters latest listed sample2026-08-05,not current December evidence. Copernicus temperature forecasts coastal-only, not substituted for these lakes.",
+      "remaining": "Exact station schema/qualifiers, current freshness, complete usage terms and target bindings before adapter."
+    },
+    {
+      "sourceId": "smhi-hydro-temperature",
+      "status": "candidate",
+      "documentation": "https://opendata.smhi.se/hydroobs/resources/parameter",
+      "probeUrl": "https://opendata-download-hydroobs.smhi.se/api/version/latest/parameter/4.json",
+      "evidence": "Actual GET200148814characters parsed176stations,unit Celsius,parameter Vattendragstemperatur (watercourse temperature). First station ALBY KRV TEMP inactive since1975. Station index is not a measurement; no river or nearest-point value assigned to selected lakes."
+    },
+    {
+      "sourceId": "smhi-warnings",
+      "status": "candidate",
+      "documentation": "https://opendata.smhi.se/warnings/introduction",
+      "licenceUrl": "https://www.smhi.se/data/om-smhis-data/villkor-for-anvandning",
+      "probeUrl": "https://opendata-download-warnings.smhi.se/ibww/api/version/1/warning.json",
+      "evidence": "Actual GET20088198characters JSON11warning records. First record WATER_SHORTAGE,Skåne area,published2026-12-01T13:37:28.650Z; not a beach storm warning. Polygon/time/event relevance and usage conditions need implementation before assigning. No absence-of-alert claim."
+    }
+  ],
+  "cameras": {
+    "evidence": "15 targeted original-name/local-language searches. Bredsand weather aggregator inaccessible through web reader; municipal campsite source read, no primary camera link identified. Gräfsnäs2023travel video not live. No primary camera candidate with verifiable playback emerged; no browser playback claimed."
+  },
+  "catalogueCorrection": {
+    "locationId": "eea-SE0110180000001864",
+    "oldCoordinates": [
+      59.3147,
+      17.9669
+    ],
+    "newCoordinates": [
+      59.3618,
+      18.0485
+    ],
+    "evidence": "Actual official HaV HTML embeds Feature Point[18.0485,59.3618] with NUTSKOD SE0110180000001864 and identical Hitta hit coordinates. Municipal page independently places beach at Frescati Hagväg18, Norra innerstaden. Old EEA point is about7km southwest. Secondary sites copying EEA coordinates not treated as corroboration.",
+    "sourceUrl": "https://www.havochvatten.se/badplatser-och-badvatten/kommuner/badplatser-i-stockholms-kommun/brunnsvikens-strandbad.html",
+    "municipalUrl": "https://parker.stockholm/hitta-badplats/badplats/brunnsvikens-strandbad",
+    "import": "supabase/imports/20261214_correct_brunnsviken_coordinates.sql",
+    "status": "applied",
+    "preservation": "Stable ID,lake type,2025Good annual class and2source bindings retained. Weather target coordinates corrected too. Reviewed correction provenance and coordinates preserved by catalogue reimport.",
+    "production": "Actual GETdetail200 exactID59.3618,18.0485; weather model target returns same corrected coordinates."
+  },
+  "production": {
+    "detailIdentitiesVerified": 15,
+    "observationIdentitiesVerified": 15,
+    "listKindsVerified": [
+      "lake",
+      "coastal"
+    ],
+    "health": "Wind,UiRaS,LHMT and model canaries advancing Dec14. Known temperature/storm/quality/EA failures unchanged. No source-check/contact call or new schedule.",
+    "permissions": "Locations and source_targets RLS enabled; no anon/authenticated grants returned."
+  },
+  "locations": [
+    {
+      "locationId": "eea-SE0910683000001516",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.havochvatten.se/badplatser-och-badvatten/kommuner/badplatser-i-varnamo-kommun/annebergssjon.html"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Annebergssjön webbkamera badplats",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0A21489000001706",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.alingsas.se/nyheter/algblomning-i-grafsnas/"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Gräfsnäs webbkamera badplats",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0110188000002154",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.norrtalje.se/info/kultur-och-fritid/bad/badplatser/arkadien/"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Arkadien badplats webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0910680000003485",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.jonkoping.se/fritid-kultur--natur/friluftsliv-natur-och-parker/badplatser-friluftsbad/asabadet"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Åsabadet webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0A21441000001039",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://lerum.se/kultur-och-fritid/idrott-motion-och-friluftsliv/friluftsliv-och-motion/badplatser-och-vattentemperaturer"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Aspen Lerum badplats webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0910680000003506",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.jonkoping.se/fritid-kultur--natur/friluftsliv-natur-och-parker/badplatser-friluftsbad/axamobadet"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Axamobadet webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0A21480000000388",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://goteborg.se/"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Bergsjön Göteborg badplats webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0251980000002543",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.havochvatten.se/badplatser-och-badvatten/kommuner/badplatser-i-vasteras-kommun/bjornobadet-badviken.html"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Björnöbadet Västerås webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0940980000004397",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.lansstyrelsen.se/gotland/besoksmal/kulturmiljoer/fleringe-bla-lagunen.html"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Blå lagunen Gotland webbkamera badplats",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0920763000001126",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.visittingsryd.se/badplats-blotan-stora-hensjon"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Blötan Tingsryd webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0920781000001302",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.mynewsdesk.com/se/ljungby_kommun/pressreleases/kommunen-kollar-badvattnet-159270"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Mjälens badplats webbkamera Bolmen",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0210381000001365",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://enkoping.se/underwebbar/bredsands-bad-och-camping.html"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Bredsand Enköping webbkamera camping",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0110180000001864",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.havochvatten.se/badplatser-och-badvatten/kommuner/badplatser-i-stockholms-kommun/brunnsvikens-strandbad.html"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Brunnsvikens strandbad webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0220483000001141",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://www.havochvatten.se/badplatser-och-badvatten/kommuner/badplatser-i-katrineholms-kommun/djulosjon.html"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Djulösjön webbkamera camping",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-SE0920763000001128",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "references": [
+        "https://tingsryd.se/bygga-bo-och-miljo/livsmedel-miljo-och-halsoskydd/halsoskydd/badvatten/"
+      ],
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "camera": {
+        "searchTerms": "Djupasjön Yxnanäs webbkamera",
+        "status": "not-found",
+        "reason": "No primary lake/beach camera verified. Aggregator pages and old travel videos are discovery/recordings, not live proof.",
+        "nextReviewAt": "2027-01-13"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    }
+  ],
+  "validation": {
+    "npmTest": "136passed",
+    "lint": "passed",
+    "build": "passed",
+    "sql": "Real disposable PostgreSQL: guarded patch/repeat idempotence, reviewed coordinate columns and metadata retained on reimport, ordinary coordinates still update, weather config preserved. Versioned scripts/check-coordinate-import.mjs.",
+    "browser": "Production Chrome: search exact beach, select lake detail, annual Good,current-quality unknown, no verified camera; rendered location map marker on Brunnsviken shore near Norra Djurgården,not old southwest point. No UI code change."
+  },
+  "nextCountry": "Germany"
+}

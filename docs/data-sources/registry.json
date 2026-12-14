@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-13",
-  "nextCountry": "Sweden",
+  "lastRun": "2026-12-14",
+  "nextCountry": "Germany",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -19181,6 +19181,171 @@
       "nextReviewAt": "2027-01-12",
       "reason": "Initial local source screening; national measurement probes are not beach assignments. No same-waterbody station mapping established.",
       "researchRun": "runs/2026-12-13.json"
+    },
+    {
+      "locationId": "eea-SE0910683000001516",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0A21489000001706",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0110188000002154",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0910680000003485",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0A21441000001039",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0910680000003506",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0A21480000000388",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0251980000002543",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0940980000004397",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0920763000001126",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0920781000001302",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0210381000001365",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0110180000001864",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0220483000001141",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
+    },
+    {
+      "locationId": "eea-SE0920763000001128",
+      "country": "Sweden",
+      "waterType": "lake",
+      "provider": "hav-sweden",
+      "status": "candidate",
+      "checkedAt": "2026-12-14",
+      "nextReviewAt": "2027-01-13",
+      "reason": "Local official sources screened; no verified fresh beach observation enabled. Summer samples and old algae advisories remain historical. Shared-provider station mapping unresolved.",
+      "researchRun": "runs/2026-12-14.json"
     }
   ]
 }
