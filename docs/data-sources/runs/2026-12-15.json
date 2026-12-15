@@ -1,18 +1,18 @@
 {
   "date": "2026-12-15",
-  "status": "completed-research-pending-publication",
+  "status": "completed-and-published",
   "catalogueOrigin": "https://safe-to-swim.vercel.app",
   "databaseProject": "zpqhqdndaloivnyzoigb",
   "counts": {
     "newLocationsReviewed": 15,
     "locationsPrepared": 0,
-    "locationsWithNewLiveCoverage": 0,
+    "locationsWithNewLiveCoverage": 1,
     "cameraSourcesBrowserReviewed": 1,
     "cameraSourcePagesBrowserReviewed": 2,
     "newCamerasVerified": 1,
     "existingCamerasReverified": 0,
-    "newCamerasIntegrated": 0,
-    "locationsWithNewCameraCoverage": 0,
+    "newCamerasIntegrated": 1,
+    "locationsWithNewCameraCoverage": 1,
     "shoreOrientationsDetermined": 0,
     "shoreOrientationsApplied": 0,
     "shoreOrientationsNotApplicable": 15,
@@ -66,7 +66,7 @@
     "embedding": "Operator imprint requires written permission for foreign frames; no image/iframe/stream embedded or copied into app. External operator source page only.",
     "terms": "https://wsca.aartalsee.de/impressum/",
     "nextReviewAt": "2027-01-14",
-    "status": "integrated-in-code-pending-deployment",
+    "status": "integrated-and-production-verified",
     "distance": "Approximately0.4km; displayed ≈, nearby lake shore rather than beach view."
   },
   "locations": [
@@ -339,5 +339,10 @@
     "build": "passed",
     "ui": "Local Chrome desktop and390x844 mobile: AARTAL SEE lake card,nearby-shore label,verified source,date15Dec,operator external page and≈0.4km all visible;no embedded image/stream. Viewport reset."
   },
-  "nextCountry": "France"
+  "nextCountry": "France",
+  "release": {
+    "commit": "dab50075dd9ab22730a712c5e7e1e09d16f287c8",
+    "deployment": "https://vercel.com/gergely-s-projects/safe-to-swim/312xeqwi87ZQtEdefA42XqHsuf62",
+    "status": "Vercel success; production Chrome reloaded after deployment,exact AARTAL SEE lake card shows WSCA external source,verified15Dec,nearby-shore,≈0.4km. Detail/observations200 exact IDs,lake type and2sources retained."
+  }
 }

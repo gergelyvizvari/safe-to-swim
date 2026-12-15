@@ -672,3 +672,4 @@ Norway has0 active catalogue sites in both production list kinds and database; c
 ## 2026-12-15 — German lake sources and Aartalsee camera
 
 15 first-time lake reviews. WSCA Aartalsee camera verified with two dated changing frames;explicit same-lake nearby-shore external link added using operator clubhouse map and approximate distance. Own embedding prohibited by operator terms;none added. HLNUG summer samples remain stale;DWD9CAP files parsed as a national probe,not lake warning assignments. No dynamic adapter,DB or schedule change.137tests,lint/build passed. [Evidence](runs/2026-12-15.json). Next country France; deferred sources dueJanuary14.
+Publication verified: `dab5007`, Vercel success; production AARTAL SEE card shows WSCA source link and ≈0.4km nearby-shore label. Cameras verified/integrated1/1;one location gained camera coverage.
