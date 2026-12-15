@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-15",
+  "status": "completed-research-pending-publication",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "cameraSourcesBrowserReviewed": 1,
+    "cameraSourcePagesBrowserReviewed": 2,
+    "newCamerasVerified": 1,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 0,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsNotApplicable": 15,
+    "newCamerasIntegratedInCode": 1
+  },
+  "providers": [
+    {
+      "sourceId": "de-hlnug-bathing",
+      "status": "candidate",
+      "probeUrl": "https://badeseen.hlnug.de/badegewaesser/lahn-dill-kreis/aartal-see",
+      "evidence": "Actual HTTP200123549characters HTML; sample dates through03.08.2026. Seasonal measured temperature and microbial/visual controls; historical values do not prove December safety. No adapter before normalized analytes,qualifiers,licence and shared-target refresh verified."
+    },
+    {
+      "sourceId": "de-dwd-cap",
+      "status": "candidate",
+      "documentation": "https://www.dwd.de/DE/leistungen/opendata/help/warnungen/dwd_warnings_products_overview_en_pdf.pdf",
+      "probeUrl": "https://opendata.dwd.de/weather/alerts/cap/COMMUNEUNION_DWD_STAT/Z_CAP_C_EDZW_LATEST_PVW_STATUS_PREMIUMDWD_COMMUNEUNION_EN.zip",
+      "evidence": "Actual directory GET200288497characters and ZIP GET20060437bytes;9CAP XML files parsed. First near-gale Alert sent2026-12-15T11:28:00+01:00;another frost alert12:38,expiresDec16 09:00+01. National read,not15lake warning assignment. Geographic matching,update/cancel semantics,reuse limits and event applicability still unresolved."
+    },
+    {
+      "sourceId": "de-regional-bathing-portals",
+      "status": "candidate",
+      "evidence": "Saxony profile exact DESN_PR_0016 for Albrechtshainer See. Official Osnabrück profile separates bathing Dubbelausee from adjacent Alfsee; do not share other-waterbody measurements/cameras. BW,NRW,SH,Hamburg,Bremen regional official pages discovered; not fresh measurement coverage. Breitenauer aggregator camera actually shows Neckarsulm market square, excluded. Allensbach Hegne travel recording not selected camping beach proof."
+    }
+  ],
+  "camera": {
+    "cameraId": "de-aartalsee-wsca",
+    "locationIds": [
+      "eea-DEHE_PR_0031"
+    ],
+    "operator": "WSCA Windsurfclub Aartalsee e.V.",
+    "sourcePage": "https://wsca.aartalsee.de/webcam/",
+    "municipalSource": "https://www.bischoffen.de/tourismus-freizeit/die-aartalsperre/webcam/",
+    "coordinates": {
+      "latitude": 50.6977113,
+      "longitude": 8.4798384,
+      "approximate": true,
+      "method": "Operator Anfahrt embedded georeferenced map center and visible Windsurfclub pin at same point on eastern shore; approximate clubhouse/camera building, not bathing sampling point.",
+      "source": "https://wsca.aartalsee.de/anfahrt/"
+    },
+    "coverage": "nearby-shore",
+    "fieldOfView": "Club lawn, shoreline path, windsock, opposite causeway and Bischoffen homes; Ahrdt left. Municipality Hohenahr explicitly describes these landmarks. Does not promise visibility of designated bathing beach.",
+    "fieldOfViewSource": "https://www.hohenahr.de/kultur-freizeit/tourismus/webcam-aartalsee/",
+    "checkedAt": "2026-12-15",
+    "frames": [
+      "2026-12-15 13:44:01 CET",
+      "2026-12-15 13:46:02 CET"
+    ],
+    "freshness": "Two actual full-frame browser screenshots: timestamp advances2minutes,cloud shape and windsock change. Capture clock one hour ahead of UTC,consistent with CET.",
+    "type": "updating-image; integrated external page link",
+    "embedding": "Operator imprint requires written permission for foreign frames; no image/iframe/stream embedded or copied into app. External operator source page only.",
+    "terms": "https://wsca.aartalsee.de/impressum/",
+    "nextReviewAt": "2027-01-14",
+    "status": "integrated-in-code-pending-deployment",
+    "distance": "Approximately0.4km; displayed ≈, nearby lake shore rather than beach view."
+  },
+  "locations": [
+    {
+      "locationId": "eea-DEHE_PR_0031",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "integrated",
+      "references": [
+        "https://badeseen.hlnug.de/badegewaesser/lahn-dill-kreis/aartal-see"
+      ],
+      "reason": "Verified refreshing same-lake nearby-shore camera assigned explicitly; no new dynamic water observations.",
+      "camera": {
+        "cameraId": "de-aartalsee-wsca",
+        "status": "integrated-in-code",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DEBW_PR_0244",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.achern.de/de/Rathaus/Aktuelles-Nachrichtenblatt/Aktuelles/Aktuell?id=5968&item=article&view=publish"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Achern Achernsee Webcam Camping",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DEHB_PR_9002",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.sportamt.bremen.de/sport-in-bremen/bademoeglichkeiten/badestellen/weitere-informationen-zu-den-badestellen-an-seen-2259"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Achterdieksee Webcam Bremen",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DEBW_PR_0101",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.obersulm.de/de/freizeit-tourismus/breitenauer-see"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Breitenauer See Webcam Obersulm",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DENW_PR_0001",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.aggerverband.de/service/freizeit-von-a-z"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Aggertalsperre Bruch Lantenbach Webcam Camping",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DENW_PR_0002",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.aggerverband.de/service/freizeit-von-a-z"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Aggertalsperre Bruch Lantenbach Webcam Camping",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DESH_PR_0224",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.kreis-rendsburg-eckernfoerde.de/fileadmin/badewasser/Profile/langfassung/0224_BWProfil.pdf"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Ahrensee Achterwehr Webcam Gemeinde",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DENW_PR_0003",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.alberssee.de/seite/infos"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Alberssee Webcam Lippstadt",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DEST_PR_0050",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Albertinesee Webcam Üllnitz",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DEBW_PR_0075",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.oberschwaben-tourismus.de/attraktionen/baggersee-alberweiler-7b7e80f2b2"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Alberweiler Baggersee Webcam Gemeinde",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DESN_PR_0016",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://apps.gesunde.sachsen.de/badegewaesser/download/Albrechtshainer_See.pdf"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Albrechtshainer See Webcam Camping",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DEBW_PR_0275",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.alfdorf.de/freizeit-erlebnis/sehenswuerdigkeiten/seen"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Alfdorf Eisenbachsee Webcam",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DENI_PR_TK25_3513_01",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.landkreis-osnabrueck.de/sites/default/files/2025-08/3513_01_57a6cd.pdf"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Alfsee Dubbelausee Webcam Betreiber",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DEBW_PR_0127",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.allensbach.de/de/buchen-service/ihr-zuhause-in-allensbach/campingplaetze"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Allensbach Campingplatz Webcam Bodensee",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    },
+    {
+      "locationId": "eea-DEHH_PR_5900_102616005",
+      "checkedAt": "2026-12-15",
+      "nextReviewAt": "2027-01-14",
+      "status": "candidate",
+      "references": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/wasser/badegewaesser/allermoehersee-nordspitze-174064"
+      ],
+      "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
+      "camera": {
+        "status": "not-found",
+        "searchTerms": "Allermöher See Webcam Hamburg Badesee",
+        "evidence": "Targeted local-language search; no verified operator camera identified. Other waterbodies/city webcams and travel recordings excluded.",
+        "nextReviewAt": "2027-01-14"
+      },
+      "shoreOrientation": "not-applicable: lake"
+    }
+  ],
+  "production": {
+    "detailIdentitiesVerified": 15,
+    "observationIdentitiesVerified": 15,
+    "listKindsVerified": [
+      "lake",
+      "coastal"
+    ],
+    "health": "Existing source_state read: UiRaS11:59,LHMT11:00,wind12:36,model canaries12:30 Dec15. Known seasonal temperature/storm and EA/quality errors persist; no new outage. No collector/contact invocation or new cron.",
+    "project": "Configured project independently read; corrected Brunnsviken exact point checked separately before publication."
+  },
+  "validation": {
+    "npmTest": "137passed",
+    "lint": "passed",
+    "build": "passed",
+    "ui": "Local Chrome desktop and390x844 mobile: AARTAL SEE lake card,nearby-shore label,verified source,date15Dec,operator external page and≈0.4km all visible;no embedded image/stream. Viewport reset."
+  },
+  "nextCountry": "France"
+}

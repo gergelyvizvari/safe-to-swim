@@ -148,3 +148,18 @@ test('Badhuys uses the reviewed pavilion position and excludes neighbouring beac
     assert.ok(!getWebcamsForLocation(altered).some(c=>c.id===camera.id))
   }
 })
+
+test('Aartalsee camera uses the operator clubhouse and excludes nearby other waters', () => {
+  const site = { id: 'eea-DEHE_PR_0031', waterType: 'lake', latitude: 50.6995, longitude: 8.4742 }
+  const camera = getWebcamForLocation(site)
+  assert.equal(camera.id, 'de-aartalsee-wsca')
+  assert.equal(camera.coverage, 'nearby-shore')
+  assert.equal(camera.approximateCoordinates, true)
+  assert.ok(camera.distance > 0.4 && camera.distance < 0.5)
+  assert.equal(camera.pageUrl, 'https://wsca.aartalsee.de/webcam/')
+  assert.equal(camera.streams, undefined)
+  assert.equal(camera.imageUrl, undefined)
+  assert.deepEqual(getWebcamsForLocation({ ...site, id: 'other-waterbody' }), [])
+  assert.deepEqual(getWebcamsForLocation({ ...site, waterType: 'coastal' }), [])
+  assert.deepEqual(getWebcamsForLocation({ ...site, id: undefined }), [])
+})

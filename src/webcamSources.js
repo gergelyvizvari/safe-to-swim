@@ -15,6 +15,16 @@ const BRIGHTON_STREAMS = [
 
 export const VERIFIED_WEBCAMS = [
   {
+    id: 'de-aartalsee-wsca', name: 'Aartalsee · Windsurfclub',
+    // Approximate clubhouse position from operator's Anfahrt map, not beach sampling point.
+    latitude: 50.6977113, longitude: 8.4798384, approximateCoordinates: true,
+    sourceName: 'WSCA Windsurfclub Aartalsee e.V.',
+    pageUrl: 'https://wsca.aartalsee.de/webcam/',
+    waterType: 'lake', coverage: 'nearby-shore',
+    locationIds: ['eea-DEHE_PR_0031'],
+    verification: 'verified', verifiedOn: '2026-12-15',
+  },
+  {
     id: 'nl-vlieland-badhuys', name: 'Vlieland · ’t Badhuys',
     // Pavilion position (OSM node5076225843 / operator address), not sampling point.
     latitude: 53.3042065, longitude: 5.0499134, approximateCoordinates: true,

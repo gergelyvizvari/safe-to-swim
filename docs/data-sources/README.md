@@ -668,3 +668,7 @@ Norway has0 active catalogue sites in both production list kinds and database; c
 ## 2026-12-14 — Swedish lakes and Brunnsviken coordinate correction
 
 15 first-time lake reviews;no new live observation or verified camera (0/0). Fixed Brunnsvikens strandbad from erroneous EEA coordinates about7km southwest to the exact-ID official HaV point59.3618,18.0485;updated authoritative location and linked weather model point,production API verified. Reviewed coordinates/provenance now survive catalogue reimport. StableID,2025Good classification and2bindings retained. SMHI station/warning JSON parsed;river temperatures and water-shortage notices are not lake bathing data.136tests,lint/build and real PostgreSQL idempotence/reimport preservation passed. [Evidence](runs/2026-12-14.json). Next country Germany; deferred sources dueJanuary13.
+
+## 2026-12-15 — German lake sources and Aartalsee camera
+
+15 first-time lake reviews. WSCA Aartalsee camera verified with two dated changing frames;explicit same-lake nearby-shore external link added using operator clubhouse map and approximate distance. Own embedding prohibited by operator terms;none added. HLNUG summer samples remain stale;DWD9CAP files parsed as a national probe,not lake warning assignments. No dynamic adapter,DB or schedule change.137tests,lint/build passed. [Evidence](runs/2026-12-15.json). Next country France; deferred sources dueJanuary14.
