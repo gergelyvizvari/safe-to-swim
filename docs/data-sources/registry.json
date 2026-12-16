@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lastRun": "2026-12-16",
-  "nextCountry": "Italy",
+  "nextCountry": "Spain",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -19676,6 +19676,186 @@
       "nextReviewAt": "2026-12-17",
       "evidence": "runs/2026-12-16.json",
       "scope": "Calzarellu lagoon-mouth versus outer bathing arc needs official profile evidence; available geometry is not missing."
+    },
+    {
+      "locationId": "eea-IT007008065001",
+      "name": "BAIA GARAVANO",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation unresolved: bay/harbour shoreline: competing shore directions within 60m. Needs official beach profile or map-reviewed chord."
+    },
+    {
+      "locationId": "eea-IT007008065008",
+      "name": "ZONA DISPENSARIO",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 194 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007008008009",
+      "name": "MADONNA DELLA RUOTA",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 114 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007008055004",
+      "name": "IMPERATRICE",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 136 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007008055010",
+      "name": "BUSSANA",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 109 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007008021001",
+      "name": "PENNELLO PONENTE AREGAI",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation unresolved: port/groyne geometry: competing shore directions. Needs official beach profile or map-reviewed chord."
+    },
+    {
+      "locationId": "eea-IT007008031002",
+      "name": "ZONA GARBELLA",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 157 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007008027006",
+      "name": "FOCE RIO LEVANTE HOTEL JASMINE",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 98 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007009006003",
+      "name": "CONCA VERDE",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation unresolved: point sits on a small hook/inlet; chord would span it. Needs official beach profile or map-reviewed chord."
+    },
+    {
+      "locationId": "eea-IT007009001001",
+      "name": "SORRISO DEI BIMBI",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 114 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007009002005",
+      "name": "REGIONE VADINO",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 151 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007009024003",
+      "name": "CANTIERE PATRONE",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation unresolved: small embayment with shipyard indentation: no single local shore direction. Needs official beach profile or map-reviewed chord."
+    },
+    {
+      "locationId": "eea-IT007009049004",
+      "name": "SANTA CORONA",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 137 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007009029010",
+      "name": "SPIAGGIA PIAGGIO",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 155 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-IT007009042005",
+      "name": "CHIARIVENTI",
+      "country": "Italy",
+      "waterType": "coastal",
+      "provider": "osm-coastline-liguria",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-12-16",
+      "evidence": "runs/2026-12-16-italy.json",
+      "scope": "Shore orientation 88 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
     }
   ]
 }

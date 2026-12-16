@@ -30,7 +30,7 @@ Hány helyszínnek van már adott adatfajtája. „Kutatva” = a napi kutatás 
 
 | Ország | Helyszín (tenger/tó) | Éves minősítés | Friss vízminőség | Vízhőmérséklet (mért) | Viharjelzés | Szél (mért) | Hullámmodell | Parttájolás | Webkamera | Napi szennyezési kockázat | Strandőr-infó | Lezárt (éves) | Kutatva |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Italy | 5455 (4782/673) | 5455 | 0 | 0 | 0 | 0 | 4782 | 30/4782 | 0 | 0 | 0 | 0 | 45 |
+| Italy | 5455 (4782/673) | 5455 | 0 | 0 | 0 | 0 | 4782 | 30/4782 | 0 | 0 | 0 | 0 | 60 |
 | France | 2660 (1816/844) | 2660 | 0 | 0 | 0 | 0 | 1816 | 69/1816 | 2 | 0 | 0 | 0 | 98 |
 | Germany | 2239 (346/1893) | 2239 | 0 | 0 | 0 | 0 | 346 | 45/346 | 3 | 0 | 0 | 0 | 90 |
 | Spain | 2034 (1925/109) | 2034 | 0 | 0 | 0 | 0 | 1925 | 44/1925 | 0 | 0 | 0 | 0 | 45 |
@@ -79,13 +79,13 @@ Az élő EEA-szolgáltatás nem volt elérhető, ezért a 2026-09-07-i EEA-pilla
 | Forrás | Állapot | Utolsó ellenőrzés | Mérés ideje |
 | --- | --- | --- | --- |
 | Environment Agency · quality | unavailable | 2026-12-16T16:51:40.336+00:00 | – |
-| Forum Virium Helsinki · UiRaS (CC BY 4.0) · temperature | available | 2026-12-16T19:25:10.201+00:00 | 2026-12-16T19:00:36.772Z |
-| HungaroMet · storm | unavailable | 2026-12-16T19:34:10.2+00:00 | – |
-| HungaroMet · temperature | unavailable | 2026-12-16T19:34:10.201+00:00 | – |
+| Forum Virium Helsinki · UiRaS (CC BY 4.0) · temperature | available | 2026-12-16T19:56:10.298+00:00 | 2026-12-16T19:25:21.100Z |
+| HungaroMet · storm | unavailable | 2026-12-16T20:00:10.267+00:00 | – |
+| HungaroMet · temperature | unavailable | 2026-12-16T20:00:10.267+00:00 | – |
 | HungaroMet · waveForecast | available | – | – |
-| HungaroMet · wind | available | 2026-12-16T19:34:10.201+00:00 | 2026-12-16T19:26:00Z |
+| HungaroMet · wind | available | 2026-12-16T20:00:10.267+00:00 | 2026-12-16T19:56:00Z |
 | HungaroMet · windForecast | available | – | – |
-| LHMT · Meteo LT (CC BY-SA 4.0) · temperature | available | 2026-12-16T18:53:16.308+00:00 | 2026-12-16T18:00:00.000Z |
+| LHMT · Meteo LT (CC BY-SA 4.0) · temperature | available | 2026-12-16T19:54:10.302+00:00 | 2026-12-16T19:00:00.000Z |
 | NNGYK · quality | unavailable | 2026-12-16T16:51:40.341+00:00 | – |
 
 ## Országonként

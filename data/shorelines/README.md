@@ -108,3 +108,14 @@ chords. Calzarellu remains unassigned: the catalogue point lies landward of a
 lagoon-mouth shore; the intended outer-sea bathing arc needs official profile
 or coordinate evidence. Review 2026-12-17. OSM responses 406/429 were access
 failures, not evidence of absent coast geometry.
+
+## Italy, Liguria (Imperia) — 2026-12-16
+
+`2026-12-16-italy-liguria-osm.json`: fifteen bounded OSM API map extracts
+(±0.004°, URLs in the snapshot), © OpenStreetMap contributors, ODbL-1.0. Eight
+length-weighted local normals and three reviewed ±60m chords (Madonna della Ruota,
+Bussana, Spiaggia Piaggio) were reviewed in north-up plots; water is on the right of
+the directed coastline. Baia Garavano, Pennello Ponente Aregai, Cantiere Patrone and
+Conca Verde stay unresolved (bays, port structures or a hook at the point); review
+2027-01-15. Values are estimates. The SQL import
+`supabase/imports/20261216_italy_liguria_shore_orientations.sql` is prepared, not applied.
