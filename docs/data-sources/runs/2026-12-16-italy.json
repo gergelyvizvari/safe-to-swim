@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-16",
+  "runId": "italy",
+  "status": "prepared-awaiting-pr",
+  "note": "Second run on 2026-12-16 (manual); first run (France/Corsica, 2026-12-16.json) is closed and unchanged.",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "locationsPrepared": 11,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "cameraSourcePagesBrowserReviewed": 0,
+    "newCamerasVerified": 0,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 0,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 11,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsPreparedInImport": 11,
+    "shoreOrientationsDeferred": 4,
+    "locationsWithNewCoverage": 0
+  },
+  "serverSignals": {
+    "webcamsChecked": 40,
+    "flagged": 0,
+    "note": "GET /api/webcams: all 40 reachable, none flagged; no camera changes."
+  },
+  "providers": [
+    {
+      "sourceId": "osm-coastline-liguria",
+      "status": "prepared",
+      "license": "ODbL-1.0",
+      "evidence": "15 bounded OSM API map extracts (HTTP 200), Liguria (Imperia province, IT007008/IT007009 bathing waters); URLs in snapshot. Coastline ways with land left / water right. Local north-up plots reviewed for all 15: 8 length-weighted normals, 3 reviewed 60m chords, 4 deferred.",
+      "snapshot": "data/shorelines/2026-12-16-italy-liguria-osm.json",
+      "import": "supabase/imports/20261216_italy_liguria_shore_orientations.sql"
+    }
+  ],
+  "shoreReview": {
+    "determined": [
+      {
+        "locationId": "eea-IT007008065008",
+        "seaBearing": 194
+      },
+      {
+        "locationId": "eea-IT007008008009",
+        "seaBearing": 114
+      },
+      {
+        "locationId": "eea-IT007008055004",
+        "seaBearing": 136
+      },
+      {
+        "locationId": "eea-IT007008055010",
+        "seaBearing": 109
+      },
+      {
+        "locationId": "eea-IT007008031002",
+        "seaBearing": 157
+      },
+      {
+        "locationId": "eea-IT007008027006",
+        "seaBearing": 98
+      },
+      {
+        "locationId": "eea-IT007009001001",
+        "seaBearing": 114
+      },
+      {
+        "locationId": "eea-IT007009002005",
+        "seaBearing": 151
+      },
+      {
+        "locationId": "eea-IT007009049004",
+        "seaBearing": 137
+      },
+      {
+        "locationId": "eea-IT007009029010",
+        "seaBearing": 155
+      },
+      {
+        "locationId": "eea-IT007009042005",
+        "seaBearing": 88
+      }
+    ],
+    "deferred": [
+      {
+        "locationId": "eea-IT007008065001",
+        "name": "BAIA GARAVANO",
+        "reason": "bay/harbour shoreline: competing shore directions within 60m",
+        "nextReviewAt": "2027-01-15"
+      },
+      {
+        "locationId": "eea-IT007008021001",
+        "name": "PENNELLO PONENTE AREGAI",
+        "reason": "port/groyne geometry: competing shore directions",
+        "nextReviewAt": "2027-01-15"
+      },
+      {
+        "locationId": "eea-IT007009006003",
+        "name": "CONCA VERDE",
+        "reason": "point sits on a small hook/inlet; chord would span it",
+        "nextReviewAt": "2027-01-15"
+      },
+      {
+        "locationId": "eea-IT007009024003",
+        "name": "CANTIERE PATRONE",
+        "reason": "small embayment with shipyard indentation: no single local shore direction",
+        "nextReviewAt": "2027-01-15"
+      }
+    ]
+  },
+  "notResearched": "Dynamic sources (water temperature, quality, closures, lifeguard, rip currents, storm warnings), cameras and Italian national portal (Portale Acque) were NOT researched in this run: time was spent on shoreline geometry. Next run should continue with Italy provider research (Portale Acque / regional ARPA closures, Liguria ARPAL).",
+  "verification": {
+    "verifyShoreOrientations": "652 reproduced",
+    "tests": "see PR"
+  },
+  "catalogueAudit": "docs/data-sources/audits/catalogue-audit-2026-12-16.md (Italy: 4752 of 4782 coastal sites without shore bearing, 0 with fresh water quality)",
+  "ownerActions": [
+    "Run supabase/imports/20261216_italy_liguria_shore_orientations.sql on the production database (idempotent, fills only missing bearings)."
+  ],
+  "nextCountry": "Spain",
+  "nextReviewAt": "2027-01-15"
+}
