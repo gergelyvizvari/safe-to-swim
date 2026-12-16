@@ -4,17 +4,22 @@ import { ActivityIndicator, Modal, Pressable, RefreshControl, ScrollView, StyleS
 import Svg, { Circle, Defs, Line, LinearGradient as SvgGradient, Path, Stop } from 'react-native-svg';
 
 import { locationDisplayName } from '../../../../shared/locationNames.js';
+import { observedWaterTemperature } from '../../../../shared/observedWaterTemperature.js';
 import { getSafety } from '../../../../shared/safety.js';
 import { findCalmestWindow } from '../../../../shared/swimOutlook.js';
+import { balatonMessages } from '../../../../shared/balatonMessages.js';
 import { classificationTone } from '../../../../shared/waterQuality.js';
 import { formatWindValue, windUnit } from '../../../../shared/windUnits.js';
 import { Card } from '@/components/Card';
 import { placeLine } from '@/lib/format';
 import { Icon, SAFETY_ICON } from '@/components/Icon';
+import { ObservationsCard } from '@/components/ObservationsCard';
 import { OceanHeader } from '@/components/OceanHeader';
 import { useAppState } from '@/lib/AppState';
 import { useConditions } from '@/lib/useConditions';
 import { useLocationRecord } from '@/lib/useLocation';
+import { useObservations } from '@/lib/useObservations';
+import { useWeatherAlerts } from '@/lib/useWeatherAlerts';
 import { colors, fonts, levelColor } from '@/theme';
 
 const fmt = (value: number | null | undefined, locale: string, digits = 1) =>
@@ -24,11 +29,16 @@ export default function NowScreen() {
   const { t, language, locale, locationId, isFavourite, toggleFavourite, windUnit: windPreference } = useAppState();
   const { location, error: locationError } = useLocationRecord(locationId);
   const { data, loading, refresh } = useConditions(location);
+  const observations = useObservations(location);
+  const weatherAlerts = useWeatherAlerts(location, language);
+  const refreshAll = () => { refresh(); if (observations.enabled) observations.refresh(); };
   const [sheet, setSheet] = useState<null | 'tide' | 'quality'>(null);
 
-  const safety: any = useMemo(() => (location && data ? getSafety(data.current, location, t, locale, { source: data.source, windUnit: windPreference ?? undefined }) : null), [location, data, t, locale, windPreference]);
-  const calm = useMemo(() => (location && data ? (findCalmestWindow as any)(data.forecast, location, { source: data.source }) : null), [location, data]);
+  const safety: any = useMemo(() => (location && data ? getSafety(data.current, location, t, locale, { source: data.source, observations, weatherAlerts, now: observations.now, windUnit: windPreference ?? undefined }) : null), [location, data, t, locale, windPreference, observations, weatherAlerts]);
+  const calm = useMemo(() => (location && data ? (findCalmestWindow as any)(data.forecast, location, { source: data.source, weatherAlerts }) : null), [location, data]);
 
+  const measured: any = location && data && !Number.isFinite(data.current.seaTemperature) ? observedWaterTemperature(location, observations, observations.now) : null;
+  const waterTemp = Number.isFinite(data?.current?.seaTemperature) ? data.current.seaTemperature : measured?.temperature;
   const tone = safety?.level ?? 'unknown';
   const tint = levelColor[tone] ?? colors.unknown;
   const classification = (location as any)?.classification ?? (location as any)?.waterQuality?.site?.classification;
@@ -41,7 +51,7 @@ export default function NowScreen() {
 
   return (
     <ScrollView style={styles.page} contentContainerStyle={{ paddingBottom: 120 }}
-      refreshControl={<RefreshControl refreshing={false} onRefresh={refresh} tintColor={colors.foam} />}>
+      refreshControl={<RefreshControl refreshing={false} onRefresh={refreshAll} tintColor={colors.foam} />}>
       <OceanHeader tint={tone === 'danger' ? colors.dangerDeep : undefined}>
         <View style={styles.topRow}>
           <Pressable style={styles.locationPill} onPress={() => router.navigate('/map')} accessibilityRole="button" accessibilityLabel={location?.name ?? ''}>
@@ -72,7 +82,7 @@ export default function NowScreen() {
             <Text style={styles.heroTitle}>{safety.title}</Text>
             {safety.heroDescription ?? safety.description ? <Text style={styles.heroText}>{safety.heroDescription || safety.description}</Text> : null}
             <View style={styles.grid}>
-              <Metric label={t('conditions.waterTemperature')} value={`${fmt(data.current.seaTemperature, locale)} °C`} />
+              <Metric label={measured ? balatonMessages(language).observedTemperature : t('conditions.waterTemperature')} value={`${fmt(waterTemp, locale)} °C`} />
               <Metric label={t('safety.wave')} value={isSea ? `${fmt(data.current.waveHeight, locale)} m` : '—'} warn={tone === 'danger' && (data.current.waveHeight ?? 0) >= 1} />
               <Metric label={t('safety.gusts')} value={`${formatWindValue(data.current.gusts, locale, windPreference ?? undefined)} ${unit}`} warn={tone === 'danger' && (data.current.gusts ?? 0) >= 25} />
               <Metric label={t('waterQuality.annualShort')} value={qualityLabel} />
@@ -108,6 +118,7 @@ export default function NowScreen() {
             <Row title={t('safety.gusts')} sub={`${formatWindValue(data.current.windSpeed, locale, windPreference ?? undefined)} / ${formatWindValue(data.current.gusts, locale, windPreference ?? undefined)} ${unit}`} dot={tint} onPress={() => router.navigate('/forecast')} />
             <Row title={t('waterQuality.shortTitle')} sub={qualityLabel} dot={colors.go} onPress={() => setSheet('quality')} last />
           </Card>
+          <ObservationsCard state={observations} language={language} locale={locale} windPreference={windPreference ?? undefined} />
           <Text style={styles.disclaimer}>{t('disclaimer.important')} {t('disclaimer.text')}</Text>
         </View>
       ) : null}
