@@ -1,0 +1,53 @@
+# Self-hosted stack for Coolify (Docker Compose build pack): database, PostgREST and the API.
+# Only the api service gets a public domain; db and postgrest stay on the internal network.
+# Required Coolify variables: POSTGRES_PASSWORD, AUTHENTICATOR_PASSWORD, PGRST_JWT_SECRET (32+ chars),
+# DATABASE_SERVICE_TOKEN (scripts/make-service-token.mjs), CRON_SECRET; optional RESEND_API_KEY, RESEND_FROM_EMAIL.
+services:
+  db:
+    build:
+      context: .
+      dockerfile: deploy/db/Dockerfile
+    environment:
+      POSTGRES_DB: safetoswim
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      AUTHENTICATOR_PASSWORD: ${AUTHENTICATOR_PASSWORD:?}
+    volumes:
+      - safetoswim-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d safetoswim"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  postgrest:
+    image: postgrest/postgrest:v12.2.3
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${AUTHENTICATOR_PASSWORD:?}@db:5432/safetoswim
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_JWT_SECRET: ${PGRST_JWT_SECRET:?}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      PORT: "8080"
+      DATABASE_REST_URL: http://postgrest:3000
+      DATABASE_SERVICE_TOKEN: ${DATABASE_SERVICE_TOKEN:?}
+      CRON_SECRET: ${CRON_SECRET:?}
+      SOURCE_CHECK_INTERVAL_SECONDS: "60"
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      RESEND_FROM_EMAIL: ${RESEND_FROM_EMAIL:-}
+    depends_on:
+      - postgrest
+    restart: unless-stopped
+
+volumes:
+  safetoswim-db:
