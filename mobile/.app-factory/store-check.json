@@ -1,0 +1,1496 @@
+{
+  "schema": "store-check/v1",
+  "app_name": "Safe to Swim",
+  "app_path": "/Users/greg/code/safeToSwim/mobile",
+  "evaluated_on": "2026-12-16",
+  "standing": "to_confirm",
+  "exit_code": 2,
+  "verdicts": [
+    {
+      "store": "apple_app_store",
+      "label": "App Store",
+      "problems": 0,
+      "to_confirm": 13,
+      "text": "No problems found · 13 to confirm"
+    },
+    {
+      "store": "google_play",
+      "label": "Google Play",
+      "problems": 0,
+      "to_confirm": 10,
+      "text": "No problems found · 10 to confirm"
+    },
+    {
+      "store": "any_store",
+      "label": "Law",
+      "problems": 0,
+      "to_confirm": 7,
+      "text": "No problems found · 7 to confirm"
+    }
+  ],
+  "facts_file": ".app-factory/store-facts.json",
+  "facts_file_state": "none",
+  "questions": [
+    {
+      "fact": "app.distribution_regions",
+      "question": "Where is the app offered?",
+      "why": "The law that applies depends on where people can download the app. See availability in App Store Connect and Play Console.",
+      "answer": {
+        "kind": "regions",
+        "options": [
+          {
+            "value": "EU",
+            "label": "European Union"
+          },
+          {
+            "value": "UK",
+            "label": "United Kingdom"
+          },
+          {
+            "value": "US",
+            "label": "United States (California included)"
+          }
+        ]
+      },
+      "group": "app",
+      "needed_by": [
+        "Law: Every region the app is offered in has reviewed legal rules",
+        "EU law: The privacy notice says how long personal data is kept (EU)",
+        "EU law: The privacy notice names every recipient the app's SDKs send data to (EU)",
+        "EU law: A child's consent is given or authorised by a parent (EU)",
+        "UK law: The privacy notice says how long personal data is kept (UK)",
+        "UK law: The privacy notice names every recipient the app's SDKs send data to (UK)",
+        "US law: Verifiable parental consent comes before collecting a child's data (US)",
+        "US law: An app directed to children links its notice of information practices (US)",
+        "California law: Consumers are told how long each category of personal information is kept (California)"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.privacy_policy_url",
+      "question": "What is the address of the app's privacy policy?",
+      "why": "Both stores require a privacy policy link on the store listing.",
+      "answer": {
+        "kind": "url"
+      },
+      "group": "privacy",
+      "needed_by": [
+        "App Store: A privacy policy link is in the store listing and in the app",
+        "Google Play: A privacy policy link is in the store listing and in the app"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.privacy_policy_in_app",
+      "question": "Can people open the privacy policy from inside the app?",
+      "why": "Both stores require the policy to be reachable in the app too.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "privacy",
+      "needed_by": [
+        "App Store: A privacy policy link is in the store listing and in the app",
+        "Google Play: A privacy policy link is in the store listing and in the app"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.account_creation",
+      "question": "Can people create an account in the app?",
+      "why": "An app that lets people create an account must also let them delete it.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "app",
+      "needed_by": [
+        "App Store: Apps that create accounts let users delete them in the app",
+        "Google Play: Apps that create accounts offer deletion in the app and on the web"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.tracking",
+      "question": "Does the app track people: link what it collects with other companies' data for ads, or share it with data brokers?",
+      "why": "Studio found no advertising or attribution SDK, but it cannot prove the app does not track. Tracking needs Apple's permission prompt.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "privacy",
+      "needed_by": [
+        "App Store: Tracking asks permission through App Tracking Transparency"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.disclosure_screens",
+      "question": "Before asking for a sensitive permission, does the app first explain in its own screen what it collects and why?",
+      "why": "Google Play wants that explanation and a clear yes before the system permission prompt for data people may not expect to be collected.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "privacy",
+      "needed_by": [
+        "Google Play: Unexpected data access is disclosed in the app before asking"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.requires_sign_in",
+      "question": "Do people have to sign in to use the app?",
+      "why": "Then App Review needs a demo account. Studio does not record its sign-in details here.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "app",
+      "needed_by": [
+        "App Store: Review notes include a demo account when sign-in is required"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.review_needs_demonstration",
+      "question": "Does the app have features App Review cannot try itself on a standard device: specific hardware or an accessory, a physical place or event, another person's device, a paid or external service, or a state that takes time to reach?",
+      "why": "App Review rejects what it cannot try (Guideline 2.1, Information Needed) and asks for a video of those features.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "app",
+      "needed_by": [
+        "App Store: Review notes include a demo video when App Review cannot try a feature itself"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "store.apple_age_rating_answered",
+      "question": "Have you answered the age rating questions in App Store Connect?",
+      "why": "Apple updated the age rating questions; an app without answers cannot be submitted.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "listing",
+      "needed_by": [
+        "App Store: The age rating questions are answered"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "store.apple_app_name",
+      "question": "What is the app's name on the App Store?",
+      "why": "Apple allows at most 30 characters.",
+      "answer": {
+        "kind": "text",
+        "max_length": 30,
+        "multiline": false
+      },
+      "group": "listing",
+      "needed_by": [
+        "App Store: The app name is at most 30 characters"
+      ],
+      "recorded": null,
+      "suggestion": {
+        "value": "Safe to Swim",
+        "from": "the app's name in app.json"
+      },
+      "store_answer": null
+    },
+    {
+      "fact": "store.apple_support_url",
+      "question": "Where can people get support for the app?",
+      "why": "Apple requires a support link on the listing.",
+      "answer": {
+        "kind": "url"
+      },
+      "group": "listing",
+      "needed_by": [
+        "App Store: A support URL with a way to contact the developer exists"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "store.play_title",
+      "question": "What is the app's name on Google Play?",
+      "why": "Google allows at most 30 characters.",
+      "answer": {
+        "kind": "text",
+        "max_length": 30,
+        "multiline": false
+      },
+      "group": "listing",
+      "needed_by": [
+        "Google Play: The title and full description fit Play's limits"
+      ],
+      "recorded": null,
+      "suggestion": {
+        "value": "Safe to Swim",
+        "from": "the app's name in app.json"
+      },
+      "store_answer": null
+    },
+    {
+      "fact": "store.play_full_description",
+      "question": "What is the full description on Google Play?",
+      "why": "Google allows at most 4000 characters.",
+      "answer": {
+        "kind": "text",
+        "max_length": 4000,
+        "multiline": true
+      },
+      "group": "listing",
+      "needed_by": [
+        "Google Play: The title and full description fit Play's limits"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "store.play_last_version_code",
+      "question": "Which version code did you last upload to Google Play?",
+      "why": "Every upload needs a higher version code. Enter 0 if nothing was uploaded yet.",
+      "answer": {
+        "kind": "whole_number"
+      },
+      "group": "listing",
+      "needed_by": [
+        "Google Play: Each release has a higher versionCode"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "store.play_account_type",
+      "question": "What kind of Google Play developer account do you have?",
+      "why": "A new personal account must run a 14-day closed test with 12 testers before it can publish.",
+      "answer": {
+        "kind": "choice",
+        "options": [
+          {
+            "value": "personal_new",
+            "label": "Personal, created after 13 November 2023"
+          },
+          {
+            "value": "personal_old",
+            "label": "Personal, created earlier"
+          },
+          {
+            "value": "organization",
+            "label": "Organisation"
+          }
+        ]
+      },
+      "group": "listing",
+      "needed_by": [
+        "Google Play: New personal accounts run a closed test before production"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.sells_digital_goods",
+      "question": "Does the app sell digital content, features or subscriptions?",
+      "why": "Digital goods must be sold through Apple's and Google's own billing.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "app",
+      "needed_by": [
+        "App Store: Digital content, features and subscriptions are sold with in-app purchase",
+        "Google Play: Digital content, features and subscriptions are sold with Google Play Billing"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    },
+    {
+      "fact": "app.sells_subscriptions",
+      "question": "Does the app sell subscriptions that renew automatically?",
+      "why": "The purchase screen must then tell people what they pay and how to cancel.",
+      "answer": {
+        "kind": "yes_no"
+      },
+      "group": "app",
+      "needed_by": [
+        "App Store: The subscription screen shows what people get, the price and how to restore",
+        "App Store: The App Store product page links the Terms of Use (EULA)",
+        "Google Play: Subscription terms are clear before purchase"
+      ],
+      "recorded": null,
+      "suggestion": null,
+      "store_answer": null
+    }
+  ],
+  "not_asked": [
+    {
+      "fact": "ios.required_reason_api_use",
+      "label": "Required-reason APIs used by the iOS code",
+      "kind": "release",
+      "reason": "Studio reads this from the native project or the build, which a release creates.",
+      "needed_by": [
+        "App Store: Required-reason APIs are declared in the privacy manifest"
+      ]
+    },
+    {
+      "fact": "ios.privacy_manifest",
+      "label": "The app's iOS privacy manifest",
+      "kind": "release",
+      "reason": "Studio reads this from the native project or the build, which a release creates.",
+      "needed_by": [
+        "App Store: Required-reason APIs are declared in the privacy manifest"
+      ]
+    },
+    {
+      "fact": "ios.dependencies",
+      "label": "The iOS libraries (pods) the app ships",
+      "kind": "release",
+      "reason": "Studio reads this from the native project or the build, which a release creates.",
+      "needed_by": [
+        "App Store: Listed third-party SDKs ship their privacy manifest and signature"
+      ]
+    },
+    {
+      "fact": "ios.sdk_privacy_manifests",
+      "label": "Privacy manifests of the iOS libraries",
+      "kind": "release",
+      "reason": "Studio reads this from the native project or the build, which a release creates.",
+      "needed_by": [
+        "App Store: Listed third-party SDKs ship their privacy manifest and signature"
+      ]
+    },
+    {
+      "fact": "store.apple_privacy_details",
+      "label": "App privacy answers in App Store Connect",
+      "kind": "listing",
+      "reason": "You fill this in on App Store Connect or Play Console; Studio does not ask for it here yet.",
+      "needed_by": [
+        "App Store: App privacy details match what the app and its SDKs collect"
+      ]
+    },
+    {
+      "fact": "build.ios_sdk_version",
+      "label": "The iOS SDK the app is built with",
+      "kind": "release",
+      "reason": "This comes from a build of the app; Studio checks it when it prepares a release.",
+      "needed_by": [
+        "App Store: Uploads are built with Xcode 26 and the iOS 26 SDK or later"
+      ]
+    },
+    {
+      "fact": "store.apple_screenshots",
+      "label": "App Store screenshots",
+      "kind": "listing",
+      "reason": "You fill this in on App Store Connect or Play Console; Studio does not ask for it here yet.",
+      "needed_by": [
+        "App Store: Required screenshots exist"
+      ]
+    },
+    {
+      "fact": "ios.app_icon",
+      "label": "The App Store icon (1024 × 1024, no transparency)",
+      "kind": "not_checked",
+      "reason": "Studio reads this from the app's code, but cannot read it yet.",
+      "needed_by": [
+        "App Store: The app has a 1024×1024 App Store icon without transparency"
+      ]
+    },
+    {
+      "fact": "build.android_artifact",
+      "label": "The Android App Bundle (.aab) of the release",
+      "kind": "release",
+      "reason": "This comes from a build of the app; Studio checks it when it prepares a release.",
+      "needed_by": [
+        "Google Play: Releases are Android App Bundles"
+      ]
+    },
+    {
+      "fact": "android.native_libraries",
+      "label": "16 KB page alignment of the app's native libraries",
+      "kind": "release",
+      "reason": "This comes from a build of the app; Studio checks it when it prepares a release.",
+      "needed_by": [
+        "Google Play: Native libraries support 16 KB memory pages"
+      ]
+    },
+    {
+      "fact": "store.play_data_safety",
+      "label": "The Data safety form in Play Console",
+      "kind": "listing",
+      "reason": "You fill this in on App Store Connect or Play Console; Studio does not ask for it here yet.",
+      "needed_by": [
+        "Google Play: The Data safety section matches what the app and its SDKs collect"
+      ]
+    },
+    {
+      "fact": "android.foreground_services",
+      "label": "<service> entries with android:foregroundServiceType in the merged AndroidManifest.xml",
+      "kind": "not_checked",
+      "reason": "Studio reads this from the app's code, but cannot read it yet.",
+      "needed_by": [
+        "Google Play: Foreground services declare their type and permission"
+      ]
+    },
+    {
+      "fact": "store.play_assets",
+      "label": "Play Store icon, feature graphic and screenshots",
+      "kind": "listing",
+      "reason": "You fill this in on App Store Connect or Play Console; Studio does not ask for it here yet.",
+      "needed_by": [
+        "Google Play: Required store listing assets exist"
+      ]
+    },
+    {
+      "fact": "store.play_short_description",
+      "label": "The Play Store short description",
+      "kind": "listing",
+      "reason": "You fill this in on App Store Connect or Play Console; Studio does not ask for it here yet.",
+      "needed_by": [
+        "Google Play: Required store listing assets exist"
+      ]
+    },
+    {
+      "fact": "android.version_code",
+      "label": "The Android version code of the build",
+      "kind": "release",
+      "reason": "Studio reads this from the native project or the build, which a release creates.",
+      "needed_by": [
+        "Google Play: Each release has a higher versionCode"
+      ]
+    }
+  ],
+  "summary": "30 blocking rules need facts Studio does not know yet; the app is not ready for the stores until they are recorded",
+  "report": {
+    "schema": "store-readiness-report/v1",
+    "evaluated_on": "2026-12-16",
+    "rule_sets": [
+      "apple 1.1.0",
+      "google 1.0.0",
+      "apple-iap 1.1.0",
+      "google-billing 1.0.0",
+      "apple-review 0.1.0",
+      "legal 1.0.0"
+    ],
+    "catalogue_version": "1.1.0",
+    "undecided": null,
+    "facts_changed_by_agent": false,
+    "failing": [],
+    "blocking": [
+      "apple.privacy-manifest-required-reasons",
+      "apple.third-party-sdk-manifests",
+      "apple.app-tracking-transparency",
+      "apple.account-deletion",
+      "apple.privacy-policy",
+      "apple.app-privacy-details",
+      "apple.build-sdk",
+      "apple.age-rating",
+      "apple.app-name-length",
+      "apple.review-demo-account",
+      "apple.support-url",
+      "google.app-bundle",
+      "google.privacy-policy",
+      "google.data-safety",
+      "google.account-deletion",
+      "google.foreground-service-types",
+      "google.prominent-disclosure",
+      "google.listing-assets",
+      "google.version-code",
+      "apple.iap-subscription-disclosure",
+      "apple.iap-subscription-eula-in-metadata",
+      "google.billing-digital-goods",
+      "google.subscription-disclosure",
+      "legal.regions-covered",
+      "legal.eu-retention-period",
+      "legal.eu-notice-recipients",
+      "legal.eu-child-consent",
+      "legal.uk-retention-period",
+      "legal.uk-notice-recipients",
+      "legal.us-ca-retention-period"
+    ],
+    "rules": [
+      {
+        "rule_id": "apple.usage-descriptions",
+        "title": "Every protected resource the app uses has a purpose string",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "pass",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "apple.privacy-manifest-required-reasons",
+        "title": "Required-reason APIs are declared in the privacy manifest",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "ios.required_reason_api_use",
+            "No iOS project yet; Studio reads its pods once Expo generates it (prebuild or a release build)."
+          ],
+          [
+            "ios.privacy_manifest",
+            "No iOS project to read; Expo writes the privacy manifest when it generates one."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/news/upcoming-requirements/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.third-party-sdk-manifests",
+        "title": "Listed third-party SDKs ship their privacy manifest and signature",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "ios.dependencies",
+            "No iOS project yet; Studio reads its pods once Expo generates it (prebuild or a release build)."
+          ],
+          [
+            "ios.sdk_privacy_manifests",
+            "No iOS project yet; Studio reads its pods once Expo generates it (prebuild or a release build)."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/support/third-party-SDK-requirements/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.app-tracking-transparency",
+        "title": "Tracking asks permission through App Tracking Transparency",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.tracking",
+            "No advertising or attribution SDK was found; confirm whether the app tracks users."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.account-deletion",
+        "title": "Apps that create accounts let users delete them in the app",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.account_creation",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.login-services",
+        "title": "Third-party sign-in comes with an equivalent privacy-friendly option",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "not_applicable",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.privacy-policy",
+        "title": "A privacy policy link is in the store listing and in the app",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.privacy_policy_url",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ],
+          [
+            "app.privacy_policy_in_app",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.app-privacy-details",
+        "title": "App privacy details match what the app and its SDKs collect",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.apple_privacy_details",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/app-privacy-details/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.third-party-ai-disclosure",
+        "title": "Personal data shared with third-party AI is disclosed and consented",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "not_applicable",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.build-sdk",
+        "title": "Uploads are built with Xcode 26 and the iOS 26 SDK or later",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "build.ios_sdk_version",
+            "Known only from a build; no build has been recorded."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/news/upcoming-requirements/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.minimum-deployment-target",
+        "title": "The app targets iOS 13 or later",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "pass",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://developer.apple.com/news/upcoming-requirements/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.age-rating",
+        "title": "The age rating questions are answered",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.apple_age_rating_answered",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/news/upcoming-requirements/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.app-name-length",
+        "title": "The app name is at most 30 characters",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.apple_app_name",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.screenshots",
+        "title": "Required screenshots exist",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "0.1.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.apple_screenshots",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ],
+          [
+            "ios.supports_tablet",
+            "Studio does not evaluate this check yet, so it cannot be shown as met."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.app-icon",
+        "title": "The app has a 1024×1024 App Store icon without transparency",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "0.1.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "ios.app_icon",
+            "Studio does not read this from the project files yet."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/design/human-interface-guidelines/app-icons",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.export-compliance",
+        "title": "Encryption use is declared",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "0.1.0",
+        "outcome": "pass",
+        "severity": "advisory",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://developer.apple.com/help/app-store-connect/manage-app-information/overview-of-export-compliance",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.no-placeholder-content",
+        "title": "No placeholder content ships",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "pass",
+        "severity": "advisory",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.review-demo-account",
+        "title": "Review notes include a demo account when sign-in is required",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.requires_sign_in",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.support-url",
+        "title": "A support URL with a way to contact the developer exists",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.apple_support_url",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.target-sdk",
+        "title": "The app targets Android 16 (API 36) or later",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "pass",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/11926878",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.app-bundle",
+        "title": "Releases are Android App Bundles",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "build.android_artifact",
+            "Known only from a build; no build has been recorded."
+          ]
+        ],
+        "source_url": "https://developer.android.com/guide/app-bundle",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.16kb-page-size",
+        "title": "Native libraries support 16 KB memory pages",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "advisory",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "android.native_libraries",
+            "Known only from a build; no build has been recorded."
+          ]
+        ],
+        "source_url": "https://developer.android.com/guide/practices/page-sizes",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.privacy-policy",
+        "title": "A privacy policy link is in the store listing and in the app",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.privacy_policy_url",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ],
+          [
+            "app.privacy_policy_in_app",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/10144311",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.data-safety",
+        "title": "The Data safety section matches what the app and its SDKs collect",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.play_data_safety",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/10787469",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.account-deletion",
+        "title": "Apps that create accounts offer deletion in the app and on the web",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.account_creation",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/13327111",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.restricted-permissions",
+        "title": "Restricted permissions are justified and declared",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "pass",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/9888170",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.foreground-service-types",
+        "title": "Foreground services declare their type and permission",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "android.foreground_services",
+            "Studio does not know whether the config plugin expo-location adds a foreground service (it does not run config plugins)."
+          ]
+        ],
+        "source_url": "https://developer.android.com/develop/background-work/services/fgs/service-types",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.prominent-disclosure",
+        "title": "Unexpected data access is disclosed in the app before asking",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.disclosure_screens",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/10144311",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.listing-assets",
+        "title": "Required store listing assets exist",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.play_assets",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ],
+          [
+            "store.play_short_description",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/9866151",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.listing-text-limits",
+        "title": "The title and full description fit Play's limits",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "0.1.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.play_full_description",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ],
+          [
+            "store.play_title",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/9866151",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.version-code",
+        "title": "Each release has a higher versionCode",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "android.version_code",
+            "EAS keeps the versionCode on Expo's servers (eas.json appVersionSource: remote), so app.json does not decide it; it is known from the built app. Record the built app's versionCode (or the store's) to settle it."
+          ],
+          [
+            "store.play_last_version_code",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://developer.android.com/studio/publish/versioning",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.personal-account-testing",
+        "title": "New personal accounts run a closed test before production",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "advisory",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "store.play_account_type",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/14151465",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.iap-digital-goods",
+        "title": "Digital content, features and subscriptions are sold with in-app purchase",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "0.1.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.sells_digital_goods",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.iap-restore-purchases",
+        "title": "Apps with in-app purchases let people restore them",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "0.1.0",
+        "outcome": "not_applicable",
+        "severity": "blocking",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://developer.apple.com/documentation/storekit/restoring-purchased-products",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.iap-subscription-disclosure",
+        "title": "The subscription screen shows what people get, the price and how to restore",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.sells_subscriptions",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/subscriptions/",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.iap-subscription-eula-in-metadata",
+        "title": "The App Store product page links the Terms of Use (EULA)",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.sells_subscriptions",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/subscriptions/",
+        "source_retrieved": "2026-12-15"
+      },
+      {
+        "rule_id": "google.billing-digital-goods",
+        "title": "Digital content, features and subscriptions are sold with Google Play Billing",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.sells_digital_goods",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/9858738",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.subscription-disclosure",
+        "title": "Subscription terms are clear before purchase",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.sells_subscriptions",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/9900533",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "google.subscription-eligibility-discounts",
+        "title": "Eligibility-based subscription discounts explain who qualifies and what happens after",
+        "store": "google_play",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "not_applicable",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [],
+        "source_url": "https://support.google.com/googleplay/android-developer/answer/18204939",
+        "source_retrieved": "2026-12-03"
+      },
+      {
+        "rule_id": "apple.review-demo-video",
+        "title": "Review notes include a demo video when App Review cannot try a feature itself",
+        "store": "apple_app_store",
+        "jurisdiction": null,
+        "rule_version": "0.1.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.review_needs_demonstration",
+            "Waiting for your answer."
+          ]
+        ],
+        "source_url": "https://developer.apple.com/app-store/review/guidelines/",
+        "source_retrieved": "2026-12-08"
+      },
+      {
+        "rule_id": "legal.regions-covered",
+        "title": "Every region the app is offered in has reviewed legal rules",
+        "store": "any_store",
+        "jurisdiction": null,
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://github.com/gergelyvizvari/app-factory/blob/main/docs/COMPLIANCE_ENGINE.md",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "legal.eu-retention-period",
+        "title": "The privacy notice says how long personal data is kept (EU)",
+        "store": "any_store",
+        "jurisdiction": "EU",
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://www.legislation.gov.uk/eur/2016/679/article/13/adopted",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "legal.eu-notice-recipients",
+        "title": "The privacy notice names every recipient the app's SDKs send data to (EU)",
+        "store": "any_store",
+        "jurisdiction": "EU",
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://www.legislation.gov.uk/eur/2016/679/article/13/adopted",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "legal.eu-child-consent",
+        "title": "A child's consent is given or authorised by a parent (EU)",
+        "store": "any_store",
+        "jurisdiction": "EU",
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://www.legislation.gov.uk/eur/2016/679/article/8/adopted",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "legal.uk-retention-period",
+        "title": "The privacy notice says how long personal data is kept (UK)",
+        "store": "any_store",
+        "jurisdiction": "UK",
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "legal.uk-notice-recipients",
+        "title": "The privacy notice names every recipient the app's SDKs send data to (UK)",
+        "store": "any_store",
+        "jurisdiction": "UK",
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "legal.us-coppa-parental-consent",
+        "title": "Verifiable parental consent comes before collecting a child's data (US)",
+        "store": "any_store",
+        "jurisdiction": "US",
+        "rule_version": "0.1.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xml/CFR-2024-title16-vol1-part312.xml",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "legal.us-coppa-notice",
+        "title": "An app directed to children links its notice of information practices (US)",
+        "store": "any_store",
+        "jurisdiction": "US",
+        "rule_version": "0.1.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": false,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xml/CFR-2024-title16-vol1-part312.xml",
+        "source_retrieved": "2026-12-04"
+      },
+      {
+        "rule_id": "legal.us-ca-retention-period",
+        "title": "Consumers are told how long each category of personal information is kept (California)",
+        "store": "any_store",
+        "jurisdiction": "US-CA",
+        "rule_version": "1.0.0",
+        "outcome": "unknown",
+        "severity": "blocking",
+        "enforced": true,
+        "findings": [],
+        "notes": [],
+        "unknown_facts": [
+          [
+            "app.distribution_regions",
+            "Set in App Store Connect or Play Console; Studio cannot read it there yet."
+          ]
+        ],
+        "source_url": "https://cppa.ca.gov/regulations/pdf/ccpa_statute.pdf",
+        "source_retrieved": "2026-12-04"
+      }
+    ],
+    "proposed_tasks": []
+  },
+  "store_review_passed": false
+}
