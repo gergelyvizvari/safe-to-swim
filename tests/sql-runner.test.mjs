@@ -49,8 +49,9 @@ test('a failing file stops the run and is not recorded', async () => {
   assert.deepEqual(client.ran, [])
 })
 
-test('the baseline covers every SQL file in the repository today', async () => {
+test('every baseline entry is a SQL file in the repository', async () => {
+  // New SQL files must stay out of the baseline so that the runner applies them on deploy.
   const files = await listSqlFiles()
-  assert.ok(files.length >= 50)
-  assert.deepEqual(files.filter(f => !SQL_BASELINE.includes(f)), [])
+  assert.ok(SQL_BASELINE.length >= 50)
+  assert.deepEqual(SQL_BASELINE.filter(f => !files.includes(f)), [])
 })
