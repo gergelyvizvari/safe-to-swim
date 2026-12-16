@@ -11,6 +11,8 @@ const API_ROUTES = {
   '/api/catalogue': './api/catalogue.js',
   '/api/observations': './api/observations.js',
   '/api/source-checks': './api/source-checks.js',
+  '/api/webcam-checks': './api/webcam-checks.js',
+  '/api/webcams': './api/webcams.js',
 }
 
 function localApi() {

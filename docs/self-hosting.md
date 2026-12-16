@@ -6,7 +6,7 @@ The API and the catalogue database run as one Docker Compose stack (`docker-comp
 | --- | --- | --- |
 | `db` | PostgreSQL 16 + PostGIS, schema from `supabase/migrations` (built by `deploy/db/Dockerfile`) | no |
 | `postgrest` | PostgREST, the same REST interface the code used on Supabase | no |
-| `api` | `server/index.js`: the `api/` handlers, `/health`, gzip, and the source checks every 60 s (replaces pg_cron) | yes, port 8080 |
+| `api` | `server/index.js`: the `api/` handlers, `/health`, gzip, the source checks every 60 s (replaces pg_cron) and the webcam page checks every 10 min | yes, port 8080 |
 
 ## Coolify setup
 
@@ -18,6 +18,26 @@ The API and the catalogue database run as one Docker Compose stack (`docker-comp
 
 The init scripts run only when the `db` volume is empty. They create the Supabase-style roles
 (`anon`, `authenticated`, `service_role`, `authenticator`) and put PostGIS/unaccent in the `extensions` schema.
+
+## Applying a new migration to the running database
+
+Init scripts only run on an empty volume, so a migration added later is applied once by hand.
+Every migration in `supabase/migrations/` is written to be safe to rerun. In Coolify, open a terminal
+on the `db` container and run, for example:
+
+```bash
+psql -U postgres -d safetoswim -f - < supabase/migrations/202612160001_webcam_state.sql
+```
+
+(or paste the file's contents into `psql -U postgres -d safetoswim`). The same goes for data imports in
+`supabase/imports/` that the daily research PRs prepare.
+
+## Webcam checks
+
+`WEBCAM_CHECK_INTERVAL_SECONDS` (600 in the compose file) runs `/api/webcam-checks`: each tick fetches the
+source page and any embed players of at most 10 cameras from `shared/webcamSources.js` that were not checked
+for 20 hours, and stores the result in `webcam_state`. `GET /api/webcams` returns it; a camera is `flagged`
+after 3 failed days in a row or a 404/410. A reachable page does not prove a live picture.
 
 ## Copying the data from Supabase
 
