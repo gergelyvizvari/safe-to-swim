@@ -635,5 +635,26 @@
     "remove": "Quitar {name} de favoritos",
     "empty": "Aún no hay favoritos. Guarda un lugar de baño con su botón de estrella.",
     "saveFailed": "No se pudieron guardar los favoritos en este navegador. Los cambios se conservan solo durante esta sesión."
+  },
+  "suggestPlace": {
+    "trigger": "¿Falta un lugar? Sugiérelo",
+    "title": "Sugerir un lugar que falta",
+    "intro": "Solo mostramos zonas de baño oficiales. Cuéntanos cuál falta y lo comprobaremos.",
+    "place": "Nombre del lugar",
+    "locality": "Localidad o zona",
+    "waterType": "Tipo de agua",
+    "types": {
+      "coastal": "Mar",
+      "lake": "Lago",
+      "river": "Río",
+      "other": "Otro"
+    },
+    "note": "¿Algo más? (opcional)",
+    "email": "Tu correo (opcional)",
+    "hint": "Añade tu correo si quieres respuesta.",
+    "send": "Enviar sugerencia",
+    "success": "¡Gracias! Comprobaremos si es una zona de baño oficial.",
+    "invalid": "Indica el nombre del lugar y la localidad (al menos 2 caracteres cada uno).",
+    "privacy": "Tu sugerencia se envía a Gergely mediante Resend."
   }
 }

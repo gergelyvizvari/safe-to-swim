@@ -635,5 +635,26 @@
     "remove": "{name} aus de Favoritten ewechhuelen",
     "empty": "Nach keng Favoritten. Späicher eng Buedplaz mam Stäreknäppchen.",
     "saveFailed": "D’Favoritte konnten an dësem Browser net gespäichert ginn. Ännerunge bleiwen nëmme fir dës Sëtzung erhalen."
+  },
+  "suggestPlace": {
+    "trigger": "Feelt eng Plaz? Proposéier se",
+    "title": "Eng feelend Plaz proposéieren",
+    "intro": "Mir weisen nëmmen offiziell Schwammplazen. Sot eis, wéi eng feelt, a mir kucken no.",
+    "place": "Numm vun der Plaz",
+    "locality": "Uertschaft oder Géigend",
+    "waterType": "Zort Waasser",
+    "types": {
+      "coastal": "Mier",
+      "lake": "Séi",
+      "river": "Floss",
+      "other": "Anescht"
+    },
+    "note": "Nach eppes? (fakultativ)",
+    "email": "Är E-Mail (fakultativ)",
+    "hint": "Gitt Är E-Mail un, wann Dir eng Äntwert wëllt.",
+    "send": "Propos schécken",
+    "success": "Merci! Mir kucken no, ob et eng offiziell Schwammplaz ass.",
+    "invalid": "Gitt den Numm vun der Plaz an d'Uertschaft un (all mindestens 2 Zeechen).",
+    "privacy": "Äre Propos gëtt iwwer Resend un de Gergely weidergeleet."
   }
 }

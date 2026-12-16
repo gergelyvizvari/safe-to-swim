@@ -635,5 +635,26 @@
     "remove": "Elimina {name} dels preferits",
     "empty": "Encara no hi ha preferits. Desa un lloc de bany amb el botó d’estrella.",
     "saveFailed": "No s’han pogut desar els preferits en aquest navegador. Els canvis només es conserven durant aquesta sessió."
+  },
+  "suggestPlace": {
+    "trigger": "Falta un lloc? Suggereix-lo",
+    "title": "Suggereix un lloc que falta",
+    "intro": "Només mostrem zones de bany oficials. Digues-nos quina falta i ho comprovarem.",
+    "place": "Nom del lloc",
+    "locality": "Població o zona",
+    "waterType": "Tipus d'aigua",
+    "types": {
+      "coastal": "Mar",
+      "lake": "Llac",
+      "river": "Riu",
+      "other": "Altres"
+    },
+    "note": "Alguna cosa més? (opcional)",
+    "email": "El teu correu (opcional)",
+    "hint": "Afegeix el correu si vols resposta.",
+    "send": "Envia el suggeriment",
+    "success": "Gràcies! Comprovarem si és una zona de bany oficial.",
+    "invalid": "Indica el nom del lloc i la població (com a mínim 2 caràcters cadascun).",
+    "privacy": "El teu suggeriment s'envia a Gergely a través de Resend."
   }
 }

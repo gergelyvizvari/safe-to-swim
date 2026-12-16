@@ -635,5 +635,26 @@
     "remove": "Remover {name} dos favoritos",
     "empty": "Ainda não há favoritos. Guarda uma zona balnear com o botão de estrela.",
     "saveFailed": "Não foi possível guardar os favoritos neste navegador. As alterações mantêm-se apenas nesta sessão."
+  },
+  "suggestPlace": {
+    "trigger": "Falta um local? Sugira-o",
+    "title": "Sugerir um local em falta",
+    "intro": "Só mostramos zonas balneares oficiais. Diga-nos qual falta e iremos verificar.",
+    "place": "Nome do local",
+    "locality": "Localidade ou zona",
+    "waterType": "Tipo de água",
+    "types": {
+      "coastal": "Mar",
+      "lake": "Lago",
+      "river": "Rio",
+      "other": "Outro"
+    },
+    "note": "Mais alguma coisa? (opcional)",
+    "email": "O seu e-mail (opcional)",
+    "hint": "Indique o seu e-mail se quiser resposta.",
+    "send": "Enviar sugestão",
+    "success": "Obrigado! Vamos verificar se é uma zona balnear oficial.",
+    "invalid": "Indique o nome do local e a localidade (pelo menos 2 caracteres cada).",
+    "privacy": "A sua sugestão é enviada ao Gergely através do Resend."
   }
 }

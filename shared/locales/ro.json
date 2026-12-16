@@ -635,5 +635,26 @@
     "remove": "Elimină {name} din favorite",
     "empty": "Nu ai încă favorite. Salvează un loc de scăldat cu butonul stea.",
     "saveFailed": "Favoritele nu au putut fi salvate în acest browser. Modificările se păstrează doar pentru această sesiune."
+  },
+  "suggestPlace": {
+    "trigger": "Lipsește un loc? Propune-l",
+    "title": "Propune un loc care lipsește",
+    "intro": "Afișăm doar zone de îmbăiere oficiale. Spune-ne care lipsește și vom verifica.",
+    "place": "Numele locului",
+    "locality": "Localitate sau zonă",
+    "waterType": "Tipul apei",
+    "types": {
+      "coastal": "Mare",
+      "lake": "Lac",
+      "river": "Râu",
+      "other": "Altul"
+    },
+    "note": "Altceva? (opțional)",
+    "email": "E-mailul tău (opțional)",
+    "hint": "Adaugă e-mailul dacă vrei un răspuns.",
+    "send": "Trimite propunerea",
+    "success": "Mulțumim! Vom verifica dacă este o zonă de îmbăiere oficială.",
+    "invalid": "Introdu numele locului și localitatea (cel puțin 2 caractere fiecare).",
+    "privacy": "Propunerea ta este trimisă lui Gergely prin Resend."
   }
 }

@@ -635,5 +635,26 @@
     "remove": "{name} aus Favoriten entfernen",
     "empty": "Noch keine Favoriten. Speichere eine Badestelle mit der Stern-Schaltfläche.",
     "saveFailed": "Die Favoriten konnten in diesem Browser nicht gespeichert werden. Änderungen bleiben nur für diese Sitzung erhalten."
+  },
+  "suggestPlace": {
+    "trigger": "Fehlt ein Ort? Schlag ihn vor",
+    "title": "Fehlenden Ort vorschlagen",
+    "intro": "Wir zeigen nur offizielle Badestellen. Nenne uns eine fehlende, wir prüfen sie.",
+    "place": "Name des Ortes",
+    "locality": "Ort oder Gegend",
+    "waterType": "Art des Gewässers",
+    "types": {
+      "coastal": "Meer",
+      "lake": "See",
+      "river": "Fluss",
+      "other": "Sonstiges"
+    },
+    "note": "Noch etwas? (optional)",
+    "email": "Deine E-Mail (optional)",
+    "hint": "Gib deine E-Mail an, wenn du eine Antwort möchtest.",
+    "send": "Vorschlag senden",
+    "success": "Danke! Wir prüfen, ob es eine offizielle Badestelle ist.",
+    "invalid": "Gib den Namen und den Ort ein (je mindestens 2 Zeichen).",
+    "privacy": "Dein Vorschlag wird über Resend an Gergely weitergeleitet."
   }
 }

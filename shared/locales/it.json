@@ -635,5 +635,26 @@
     "remove": "Rimuovi {name} dai preferiti",
     "empty": "Nessun preferito. Salva un luogo di balneazione con il pulsante a stella.",
     "saveFailed": "Impossibile salvare i preferiti in questo browser. Le modifiche restano solo per questa sessione."
+  },
+  "suggestPlace": {
+    "trigger": "Manca un luogo? Suggeriscilo",
+    "title": "Suggerisci un luogo mancante",
+    "intro": "Mostriamo solo acque di balneazione ufficiali. Segnalaci quella che manca e la verificheremo.",
+    "place": "Nome del luogo",
+    "locality": "Località o zona",
+    "waterType": "Tipo di acqua",
+    "types": {
+      "coastal": "Mare",
+      "lake": "Lago",
+      "river": "Fiume",
+      "other": "Altro"
+    },
+    "note": "Altro da aggiungere? (facoltativo)",
+    "email": "La tua email (facoltativa)",
+    "hint": "Lascia l'email se vuoi una risposta.",
+    "send": "Invia suggerimento",
+    "success": "Grazie! Verificheremo se è un'area di balneazione ufficiale.",
+    "invalid": "Inserisci il nome del luogo e la località (almeno 2 caratteri ciascuno).",
+    "privacy": "Il tuo suggerimento viene inoltrato a Gergely tramite Resend."
   }
 }

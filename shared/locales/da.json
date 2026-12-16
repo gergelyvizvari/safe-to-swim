@@ -635,5 +635,26 @@
     "remove": "Fjern {name} fra favoritter",
     "empty": "Ingen favoritter endnu. Gem et badested med stjerneknappen.",
     "saveFailed": "Favoritterne kunne ikke gemmes i denne browser. Ændringerne bevares kun i denne session."
+  },
+  "suggestPlace": {
+    "trigger": "Mangler et sted? Foreslå det",
+    "title": "Foreslå et manglende sted",
+    "intro": "Vi viser kun officielle badesteder. Fortæl os, hvilket der mangler, så tjekker vi det.",
+    "place": "Stedets navn",
+    "locality": "By eller område",
+    "waterType": "Type vand",
+    "types": {
+      "coastal": "Hav",
+      "lake": "Sø",
+      "river": "Å/flod",
+      "other": "Andet"
+    },
+    "note": "Andet? (valgfrit)",
+    "email": "Din e-mail (valgfri)",
+    "hint": "Skriv din e-mail, hvis du vil have svar.",
+    "send": "Send forslag",
+    "success": "Tak! Vi tjekker, om det er et officielt badested.",
+    "invalid": "Skriv stedets navn og byen (mindst 2 tegn hver).",
+    "privacy": "Dit forslag sendes videre til Gergely via Resend."
   }
 }

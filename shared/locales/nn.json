@@ -635,5 +635,26 @@
     "remove": "Fjern {name} frå favorittar",
     "empty": "Ingen favorittar enno. Lagre ein badeplass med stjerneknappen.",
     "saveFailed": "Favorittane kunne ikkje lagrast i denne nettlesaren. Endringar blir berre tekne vare på i denne økta."
+  },
+  "suggestPlace": {
+    "trigger": "Manglar ein stad? Føreslå han",
+    "title": "Føreslå ein stad som manglar",
+    "intro": "Vi viser berre offisielle badeplassar. Fortel oss kva for ein som manglar, så sjekkar vi han.",
+    "place": "Namn på staden",
+    "locality": "By eller område",
+    "waterType": "Type vatn",
+    "types": {
+      "coastal": "Hav",
+      "lake": "Innsjø",
+      "river": "Elv",
+      "other": "Anna"
+    },
+    "note": "Noko meir? (valfritt)",
+    "email": "E-posten din (valfritt)",
+    "hint": "Legg inn e-post om du vil ha svar.",
+    "send": "Send forslag",
+    "success": "Takk! Vi sjekkar om det er ein offisiell badeplass.",
+    "invalid": "Skriv inn namnet på staden og byen (minst 2 teikn kvar).",
+    "privacy": "Forslaget ditt vert sendt vidare til Gergely via Resend."
   }
 }

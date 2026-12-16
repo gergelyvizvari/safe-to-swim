@@ -635,5 +635,26 @@
     "remove": "Fjarlægja {name} úr uppáhaldi",
     "empty": "Engir uppáhaldsstaðir enn. Vistaðu baðstað með stjörnuhnappinum.",
     "saveFailed": "Ekki tókst að vista uppáhaldsstaði í þessum vafra. Breytingar varðveitast aðeins í þessari lotu."
+  },
+  "suggestPlace": {
+    "trigger": "Vantar stað? Stingdu upp á honum",
+    "title": "Stinga upp á stað sem vantar",
+    "intro": "Við sýnum aðeins opinbera baðstaði. Segðu okkur hvaða stað vantar og við athugum hann.",
+    "place": "Heiti staðarins",
+    "locality": "Bær eða svæði",
+    "waterType": "Tegund vatns",
+    "types": {
+      "coastal": "Sjór",
+      "lake": "Stöðuvatn",
+      "river": "Á",
+      "other": "Annað"
+    },
+    "note": "Eitthvað fleira? (valfrjálst)",
+    "email": "Netfangið þitt (valfrjálst)",
+    "hint": "Skráðu netfang ef þú vilt fá svar.",
+    "send": "Senda tillögu",
+    "success": "Takk! Við athugum hvort þetta sé opinber baðstaður.",
+    "invalid": "Sláðu inn heiti staðarins og bæinn (minnst 2 stafir hvort).",
+    "privacy": "Tillagan þín er send til Gergely í gegnum Resend."
   }
 }

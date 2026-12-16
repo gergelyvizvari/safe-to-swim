@@ -635,5 +635,26 @@
     "remove": "Poista {name} suosikeista",
     "empty": "Ei vielä suosikkeja. Tallenna uimapaikka tähtipainikkeella.",
     "saveFailed": "Suosikkeja ei voitu tallentaa tähän selaimeen. Muutokset säilyvät vain tämän istunnon ajan."
+  },
+  "suggestPlace": {
+    "trigger": "Puuttuuko paikka? Ehdota sitä",
+    "title": "Ehdota puuttuvaa paikkaa",
+    "intro": "Näytämme vain virallisia uimarantoja. Kerro, mikä puuttuu, niin tarkistamme sen.",
+    "place": "Paikan nimi",
+    "locality": "Kunta tai alue",
+    "waterType": "Vesistön tyyppi",
+    "types": {
+      "coastal": "Meri",
+      "lake": "Järvi",
+      "river": "Joki",
+      "other": "Muu"
+    },
+    "note": "Jotain muuta? (valinnainen)",
+    "email": "Sähköpostisi (valinnainen)",
+    "hint": "Lisää sähköpostisi, jos haluat vastauksen.",
+    "send": "Lähetä ehdotus",
+    "success": "Kiitos! Tarkistamme, onko kyseessä virallinen uimaranta.",
+    "invalid": "Anna paikan nimi ja kunta (kumpikin vähintään 2 merkkiä).",
+    "privacy": "Ehdotuksesi välitetään Gergelylle Resendin kautta."
   }
 }

@@ -635,5 +635,26 @@
     "remove": "{name} verwijderen uit favorieten",
     "empty": "Nog geen favorieten. Bewaar een zwemlocatie met de sterknop.",
     "saveFailed": "De favorieten konden niet in deze browser worden opgeslagen. Wijzigingen blijven alleen tijdens deze sessie bewaard."
+  },
+  "suggestPlace": {
+    "trigger": "Mis je een plek? Stel hem voor",
+    "title": "Ontbrekende plek voorstellen",
+    "intro": "We tonen alleen officiële zwemlocaties. Laat ons weten welke ontbreekt, dan controleren we het.",
+    "place": "Naam van de plek",
+    "locality": "Plaats of gebied",
+    "waterType": "Soort water",
+    "types": {
+      "coastal": "Zee",
+      "lake": "Meer",
+      "river": "Rivier",
+      "other": "Anders"
+    },
+    "note": "Nog iets? (optioneel)",
+    "email": "Je e-mail (optioneel)",
+    "hint": "Vul je e-mail in als je een antwoord wilt.",
+    "send": "Voorstel versturen",
+    "success": "Bedankt! We controleren of het een officiële zwemlocatie is.",
+    "invalid": "Vul de naam van de plek en de plaats in (elk minstens 2 tekens).",
+    "privacy": "Je voorstel wordt via Resend doorgestuurd naar Gergely."
   }
 }
