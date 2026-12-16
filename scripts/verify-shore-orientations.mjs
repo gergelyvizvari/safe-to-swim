@@ -1,11 +1,21 @@
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
+import { estimateLandMaskSeaBearing, estimateReviewedShoreChord } from './lib/land-mask-shore.mjs'
 import { estimateSeaBearing, normalizeBearing } from './lib/shore-orientation.mjs'
 const dataset = JSON.parse(await readFile(new URL('../public/data/shore-orientations.json', import.meta.url)))
 
 for (const site of dataset.locations) {
   const provenance = site.shoreOrientation
   const snapshot = JSON.parse(await readFile(new URL(`../data/shorelines/${provenance.snapshotFile}`, import.meta.url)))
+  if(provenance.sourceId==='fr-shom-ign-limtm') {
+    const local=snapshot.sites.find(x=>x.locationId===site.locationId)
+    const result=provenance.method==='manually-reviewed-local-land-boundary-chord'
+      ? estimateReviewedShoreChord(site,local) : estimateLandMaskSeaBearing(site,local)
+    assert.equal(result.seaBearing,site.seaBearing,site.locationId)
+    assert.deepEqual(result.waterProbe,provenance.waterProbe)
+    assert.deepEqual(result.landProbe,provenance.landProbe)
+    continue
+  }
   for (const version of provenance.wayVersions) assert.equal(snapshot.elements.find(w => w.id === version.id)?.version, version.version)
   let bearing
   if (provenance.reviewedVertexIndices || provenance.reviewedVertices) {
@@ -25,4 +35,4 @@ for (const site of dataset.locations) {
   }
   assert.equal(bearing, site.seaBearing, site.locationId)
 }
-console.log(`Reproduced ${dataset.locations.length} shoreline bearings against versioned directed coastlines.`)
+console.log(`Reproduced ${dataset.locations.length} shoreline bearings against versioned coastlines and land masks.`)

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-15",
-  "nextCountry": "France",
+  "lastRun": "2026-12-16",
+  "nextCountry": "Italy",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -19511,6 +19511,171 @@
       "nextReviewAt": "2027-01-14",
       "reason": "Initial local source screening; no verified fresh beach-specific observation integration. Official provider/identity and reuse validation still required.",
       "researchRun": "runs/2026-12-15.json"
+    },
+    {
+      "locationId": "eea-FRM012A008M02A210",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A008M02A211",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A130M02A201",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM022B020M02B305",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM022B049M02B357",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A212M02A017",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A247M02A330",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A139M02A335",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A189M02A275",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM022B093M02B300",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A279M02A010",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A098M02A243",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A041M02A304",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM012A139M02A340",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2027-01-15",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Local shore orientation applied; dynamic source/camera research deferred."
+    },
+    {
+      "locationId": "eea-FRM022B251M02B025",
+      "country": "France",
+      "waterType": "coastal",
+      "provider": "fr-shom-ign-limtm",
+      "status": "candidate",
+      "checkedAt": "2026-12-16",
+      "nextReviewAt": "2026-12-17",
+      "evidence": "runs/2026-12-16.json",
+      "scope": "Calzarellu lagoon-mouth versus outer bathing arc needs official profile evidence; available geometry is not missing."
     }
   ]
 }

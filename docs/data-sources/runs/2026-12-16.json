@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-16",
+  "status": "completed; publication pending",
+  "catalogueOrigin": "https://safe-to-swim.vercel.app",
+  "databaseProject": "zpqhqdndaloivnyzoigb",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "locationsPrepared": 14,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "cameraSourcePagesBrowserReviewed": 2,
+    "newCamerasVerified": 0,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 0,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 14,
+    "shoreOrientationsApplied": 14,
+    "shoreOrientationsDeferred": 1,
+    "locationsWithNewCoverage": 14
+  },
+  "providers": [
+    {
+      "sourceId": "fr-shom-ign-limtm",
+      "status": "integrated",
+      "documentation": "https://www.data.gouv.fr/datasets/limite-terre-mer-1",
+      "license": "Licence Ouverte / Etalab-2.0",
+      "attribution": "Shom-IGN, 2021",
+      "evidence": "GetCapabilities XML and actual WFS line/polygon GeoJSON reads succeeded: 16147 line features,7910 polygon features. 1–5m source geometry; local estimated bearings use nine weighted normals and five separately reviewed 120m continuous land-boundary chords. Both water/land probes checked against polygon mask. No OSM direction assumption used for unordered GeoJSON. Versioned local snapshot retains provider gids and request/digest evidence.",
+      "snapshot": "data/shorelines/2026-12-16-corsica-shom.json"
+    },
+    {
+      "sourceId": "fr-baignades-sante",
+      "status": "candidate",
+      "probes": [
+        {
+          "id": "morelli",
+          "url": "https://baignades.sante.gouv.fr/baignades/consultSite.do?annee=2026&dptddass=02A&isite=02A002704&plv=02A00083195&site=02A002704",
+          "status": 200,
+          "bytes": 72896,
+          "dates": [
+            "15/06/2026",
+            "21/09/2026",
+            "02/09/2026",
+            "26/05/2026",
+            "16/06/2026",
+            "01/07/2026",
+            "15/07/2026",
+            "05/08/2026",
+            "17/08/2026"
+          ]
+        },
+        {
+          "id": "stagnoli",
+          "url": "https://baignades.sante.gouv.fr/baignades/consultSite.do?annee=2026&dptddass=02A&isite=02A002008&plv=02A00083067&site=02A002008",
+          "status": 200,
+          "bytes": 75410,
+          "dates": [
+            "15/06/2026",
+            "21/09/2026",
+            "24/08/2026",
+            "27/05/2026",
+            "22/06/2026",
+            "30/06/2026",
+            "06/07/2026",
+            "10/07/2026",
+            "22/07/2026",
+            "27/07/2026",
+            "04/08/2026",
+            "10/08/2026",
+            "18/08/2026",
+            "01/09/2026"
+          ]
+        }
+      ],
+      "evidence": "Two actual national Ministry profile reads. Seasonal sampling dates in May–September, not December safety. Exact EEA-to-Ministry station IDs, analyte normalization,licence and refresh semantics need review before an adapter. Date lists also contain season boundaries, so maximum page date is not a sample date."
+    },
+    {
+      "sourceId": "open-meteo-weather-and-marine",
+      "status": "existing",
+      "evidence": "All15 production details have weather/marine model target bindings. Actual existing application weather+marine URLs read for all15 with timestamp2026-12-16T11:15Z and units checked; finite wind/wave values normalized. Returned model grid points differ from beach coordinates. These are model values,not measured beach observations; observation API envelopes are empty. Existing direct forecast path retained.",
+      "probes": [
+        {
+          "locationId": "eea-FRM012A008M02A210",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.87354,
+              "longitude": 8.820653
+            },
+            {
+              "latitude": 41.875,
+              "longitude": 8.7083435
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A008M02A211",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.87354,
+              "longitude": 8.820653
+            },
+            {
+              "latitude": 41.875,
+              "longitude": 8.7083435
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A130M02A201",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.87354,
+              "longitude": 8.820653
+            },
+            {
+              "latitude": 41.875,
+              "longitude": 8.7083435
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM022B020M02B305",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 42.60602,
+              "longitude": 8.888078
+            },
+            {
+              "latitude": 42.708336,
+              "longitude": 8.791672
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM022B049M02B357",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 42.479668,
+              "longitude": 8.688081
+            },
+            {
+              "latitude": 42.458336,
+              "longitude": 8.7083435
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A212M02A017",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 42.155724,
+              "longitude": 8.632847
+            },
+            {
+              "latitude": 42.208336,
+              "longitude": 8.541672
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A247M02A330",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.593666,
+              "longitude": 9.305693
+            },
+            {
+              "latitude": 41.625,
+              "longitude": 9.375015
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A139M02A335",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.593666,
+              "longitude": 9.305693
+            },
+            {
+              "latitude": 41.625,
+              "longitude": 9.375015
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A189M02A275",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.70345,
+              "longitude": 8.910271
+            },
+            {
+              "latitude": 41.708336,
+              "longitude": 8.791672
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM022B093M02B300",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 42.625294,
+              "longitude": 8.9548025
+            },
+            {
+              "latitude": 42.708336,
+              "longitude": 8.791672
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A279M02A010",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 42.317738,
+              "longitude": 8.660348
+            },
+            {
+              "latitude": 42.291664,
+              "longitude": 8.7083435
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A098M02A243",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.738583,
+              "longitude": 8.741122
+            },
+            {
+              "latitude": 41.708336,
+              "longitude": 8.7083435
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A041M02A304",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.381958,
+              "longitude": 9.153026
+            },
+            {
+              "latitude": 41.375,
+              "longitude": 9.2083435
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM012A139M02A340",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.593666,
+              "longitude": 9.305693
+            },
+            {
+              "latitude": 41.625,
+              "longitude": 9.375015
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        },
+        {
+          "locationId": "eea-FRM022B251M02B025",
+          "weatherTime": 1797419700,
+          "marineTime": 1797419700,
+          "modelPoints": [
+            {
+              "latitude": 41.994038,
+              "longitude": 9.437777
+            },
+            {
+              "latitude": 41.958336,
+              "longitude": 9.4583435
+            }
+          ],
+          "finiteWindAndWaves": true,
+          "weatherWindUnit": "mp/h",
+          "waveHeightUnit": "m"
+        }
+      ]
+    },
+    {
+      "sourceId": "fr-meteofrance-vigilance",
+      "status": "access-pending",
+      "documentation": "https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/1447788546/",
+      "evidence": "Official API guide requires Authorization Bearer token. No account or subscription created; no existing configured Meteo-France token identified. Department-level bulletin cannot be assigned as a beach storm observation without geographic/event normalization.",
+      "probe": {
+        "url": "https://public-api.meteofrance.fr/public/DPVigilance/v1/vignettenationale-J/encours",
+        "status": 401,
+        "bytes": 234
+      }
+    },
+    {
+      "sourceId": "fr-ars-algae",
+      "status": "candidate",
+      "documentation": "https://www.baignades.sante.gouv.fr/baignades/editorial/fr/sante/algues.html",
+      "evidence": "Ministry distinguishes freshwater cyanobacteria monitoring from marine blooms. No verified fresh machine-readable alert matched to these15coastal sites. Inland Corsican cyanotoxin reports not substituted for sea beaches. Current state remains unknown.",
+      "probe": {
+        "url": "https://www.corse.ars.sante.fr/eaux-de-baignades",
+        "status": 200,
+        "bytes": 138011,
+        "scope": "Human-readable information page,not parsed current beach alert API."
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "cameraId": "fr-propriano-cci-port",
+      "operator": "CCI de Corse",
+      "sourcePage": "https://propriano-port.cci.corsica/webcam/",
+      "candidateLocationIds": [
+        "eea-FRM012A189M02A275"
+      ],
+      "locationIds": [],
+      "coordinates": null,
+      "fieldOfViewEvidence": "Port de commerce label; no successful frames to establish Baracci visibility or current mount. Same gulf/proximity insufficient.",
+      "checkedAt": "2026-12-16",
+      "type": "link",
+      "freshness": "unavailable",
+      "embedding": "not enabled",
+      "status": "failed",
+      "evidence": "Actual Chrome page nested player reports Unable to play media. No frames or live verification.",
+      "nextReviewAt": "2027-01-15"
+    },
+    {
+      "cameraId": "fr-porto-vecchio-tourisme-port",
+      "operator": "Office de tourisme de Porto-Vecchio",
+      "sourcePage": "https://www.portovecchio-tourisme.corsica/webcam-de-porto-vecchio/",
+      "candidateLocationIds": [
+        "eea-FRM012A247M02A330",
+        "eea-FRM012A139M02A335",
+        "eea-FRM012A139M02A340"
+      ],
+      "locationIds": [],
+      "coordinates": null,
+      "fieldOfViewEvidence": "Tourism port-camera candidate,not Stagnoli/Cala Rossa beach evidence.",
+      "checkedAt": "2026-12-16",
+      "type": "link",
+      "freshness": "unknown",
+      "embedding": "not enabled",
+      "status": "access-pending",
+      "evidence": "Actual Chrome returned Cloudflare security verification page; no bypass,player or frame claim.",
+      "nextReviewAt": "2027-01-15"
+    }
+  ],
+  "cameraSearch": {
+    "method": "Per-site French searches using original beach names and local municipality/tourism/camping/port names; strongest primary port sources opened in Chrome.",
+    "sites": [
+      {
+        "locationId": "eea-FRM012A008M02A210",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "AGOSTA Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A008M02A211",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "AGOSTA SUD Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A130M02A201",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "ANSE MORELLI Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM022B020M02B305",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "AREGNO PLAGE Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM022B049M02B357",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "ARGENTELLA Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A212M02A017",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "ARONE Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A247M02A330",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "BAIE DE STAGNOLI Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A139M02A335",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "BAIE DE STAGNOLI EST Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A189M02A275",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "BARACCI Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM022B093M02B300",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "BODRI Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A279M02A010",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "BUSSAGLIA Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A098M02A243",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "CALA D'ORZO Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A041M02A304",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "CALA DI CIAPILI Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM012A139M02A340",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "CALA ROSSA Corse webcam plage direct tourisme mairie camping"
+      },
+      {
+        "locationId": "eea-FRM022B251M02B025",
+        "result": "No verified exact beach camera integration. Cala Rossa Favignana Italian results excluded; previous travel videos and aggregator claims not live evidence.",
+        "searchTopic": "CALZARELLU Corse webcam plage direct tourisme mairie camping"
+      }
+    ]
+  },
+  "shoreReview": {
+    "method": "North-up local Shom polygon plots reviewed for all15; red sample point versus continuous beach arc,water/land side and nearby rocks checked.",
+    "deferred": [
+      {
+        "locationId": "eea-FRM022B251M02B025",
+        "reason": "Calzarellu point is landward of lagoon-mouth bank with outer Mediterranean beach on other side of spit. Nearest bank normal58degrees cannot be assumed to represent sea-facing bathing arc; need official bathing profile/coordinate evidence. Geometry is available; assignment ambiguity,not missing geometry.",
+        "nextReviewAt": "2026-12-17"
+      }
+    ]
+  },
+  "verification": {
+    "productionDetailsAndObservations": 15,
+    "listSchemas": [
+      "lake",
+      "coastal"
+    ],
+    "productionAppliedAndWindAssessment": [
+      {
+        "locationId": "eea-FRM012A008M02A210",
+        "seaBearing": 273,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A008M02A211",
+        "seaBearing": 286,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A130M02A201",
+        "seaBearing": 358,
+        "windDirection": "alongshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM022B020M02B305",
+        "seaBearing": 317,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM022B049M02B357",
+        "seaBearing": 266,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A212M02A017",
+        "seaBearing": 208,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A247M02A330",
+        "seaBearing": 73,
+        "windDirection": "alongshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A139M02A335",
+        "seaBearing": 221,
+        "windDirection": "alongshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A189M02A275",
+        "seaBearing": 261,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM022B093M02B300",
+        "seaBearing": 326,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A279M02A010",
+        "seaBearing": 236,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A098M02A243",
+        "seaBearing": 239,
+        "windDirection": "alongshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A041M02A304",
+        "seaBearing": 196,
+        "windDirection": "onshore",
+        "missingFields": []
+      },
+      {
+        "locationId": "eea-FRM012A139M02A340",
+        "seaBearing": 200,
+        "windDirection": "alongshore",
+        "missingFields": []
+      }
+    ],
+    "tests": 143,
+    "lint": "pass",
+    "build": "pass",
+    "reproducibleBearings": 641,
+    "postgres": "Generic preservation/coordinate/type guards and actual14-row transaction rerun passed. Custom metadata retained; second run changes no rows.",
+    "database": "14 missing active coastal rows before;0missing after; bindings hash b08a99613811a42428ec10baf839ee9b and classifications hash9d11da465de597845d5dcf3d9e89c977 unchanged. RLS enabled; anon/authenticated cannot UPDATE locations.",
+    "browser": "Production desktop AGOSTA displays From W · Blowing onshore · Below wind warning thresholds; no missing orientation note. Model time11:15,0.4m wave,17.1C model temperature. Current water quality still explicitly unconfirmed."
+  },
+  "collectionHealth": {
+    "cron": "Exactly one active safe-to-swim-source-checks, every minute. No new job or source-checks call.",
+    "state": "Weather/marine/wind/LHMT/UiRaS checks continue advancing today. Existing persistent failed temperature/storm/quality/annual sources unchanged; no new outage inferred. HTTP model health is only a sample-point probe,not catalogue-wide coverage."
+  },
+  "nextCountry": "Italy",
+  "nextReviewAt": "2027-01-15"
+}

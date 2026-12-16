@@ -89,3 +89,22 @@ coastline ways reconstructed from referenced nodes. Six local normals and nine
 reviewed chords; water on right verified independently in each north-up plot.
 Fästningsbadet uses way739696608 vertices10→11 on the north side of its pier,
 not the opposite22→23 side. All fifteen are applied to the configured database.
+
+## Corsica — 2026-12-16
+
+`2026-12-16-corsica-shom.json` contains Shom-IGN, 2021 Limite terre-mer
+WFS geometry under [Licence Ouverte / Etalab 2.0](https://www.data.gouv.fr/datasets/limite-terre-mer-1).
+It is separate from the ODbL snapshots above. Actual GetCapabilities and bounded
+line/polygon GeoJSON reads succeeded; request URLs and response SHA256 digests
+are in the snapshot. Original provider gids are retained. Source coastline
+resolution is 1–5m; local bearings are estimates, not navigation instructions.
+Line segments within 300m are retained; land rings are clipped to a 500m box.
+Clipping creates artificial edges only at the outer box, away from every
+reviewed local 60m arc and both 30m land/water probes. Local north-up polygon
+plots were reviewed for all 15 points. Nine weighted normals and five explicitly
+reviewed continuous-boundary chords are reproduced by the shared verifier.
+Detached rocks and neighbouring shore segments are not averaged into reviewed
+chords. Calzarellu remains unassigned: the catalogue point lies landward of a
+lagoon-mouth shore; the intended outer-sea bathing arc needs official profile
+or coordinate evidence. Review 2026-12-17. OSM responses 406/429 were access
+failures, not evidence of absent coast geometry.
