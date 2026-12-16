@@ -1,4 +1,5 @@
 import { locationSearchNames } from './locationNames.js'
+import { resolveLocationId } from './locationAliases.js'
 
 export const FAVOURITES_STORAGE_KEY = 'safe-to-swim-favourites'
 
@@ -12,7 +13,8 @@ export function favouriteRecord(location) {
 export function normalizeFavourites(value) {
   if (!Array.isArray(value)) return []
   const seen = new Set()
-  return value.map(favouriteRecord).filter(item => {
+  // Favourites saved under a retired duplicate id point at the merged official record.
+  return value.map(item => item && typeof item === 'object' ? favouriteRecord({ ...item, id: resolveLocationId(item.id) }) : null).filter(item => {
     if (!item || seen.has(item.id)) return false
     seen.add(item.id)
     return true
