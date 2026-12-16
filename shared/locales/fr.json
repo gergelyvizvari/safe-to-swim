@@ -643,5 +643,26 @@
     "remove": "Retirer {name} des favoris",
     "empty": "Aucun favori. Enregistrez un lieu de baignade avec son bouton étoile.",
     "saveFailed": "Impossible d’enregistrer les favoris dans ce navigateur. Les changements sont conservés uniquement pour cette session."
+  },
+  "suggestPlace": {
+    "trigger": "Un lieu manque ? Proposez-le",
+    "title": "Proposer un lieu manquant",
+    "intro": "Nous ne listons que les sites de baignade officiels. Signalez-en un qui manque, nous vérifierons.",
+    "place": "Nom du lieu",
+    "locality": "Ville ou secteur",
+    "waterType": "Type d'eau",
+    "types": {
+      "coastal": "Mer",
+      "lake": "Lac",
+      "river": "Rivière",
+      "other": "Autre"
+    },
+    "note": "Autre chose ? (facultatif)",
+    "email": "Votre e-mail (facultatif)",
+    "hint": "Indiquez votre e-mail si vous souhaitez une réponse.",
+    "send": "Envoyer la suggestion",
+    "success": "Merci ! Nous vérifierons s'il s'agit d'un site de baignade officiel.",
+    "invalid": "Indiquez le nom du lieu et la ville (au moins 2 caractères chacun).",
+    "privacy": "Votre suggestion est transmise à Gergely via Resend."
   }
 }

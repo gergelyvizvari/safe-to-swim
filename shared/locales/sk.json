@@ -643,5 +643,26 @@
     "remove": "Odstrániť {name} z obľúbených",
     "empty": "Zatiaľ nemáte obľúbené miesta. Uložte kúpalisko tlačidlom s hviezdičkou.",
     "saveFailed": "Obľúbené sa nepodarilo uložiť v tomto prehliadači. Zmeny zostanú zachované iba v tejto relácii."
+  },
+  "suggestPlace": {
+    "trigger": "Chýba miesto? Navrhnite ho",
+    "title": "Navrhnúť chýbajúce miesto",
+    "intro": "Zobrazujeme len oficiálne kúpaliská. Napíšte nám, ktoré chýba, a overíme ho.",
+    "place": "Názov miesta",
+    "locality": "Obec alebo oblasť",
+    "waterType": "Typ vody",
+    "types": {
+      "coastal": "More",
+      "lake": "Jazero",
+      "river": "Rieka",
+      "other": "Iné"
+    },
+    "note": "Ešte niečo? (nepovinné)",
+    "email": "Váš e-mail (nepovinné)",
+    "hint": "Uveďte e-mail, ak chcete odpoveď.",
+    "send": "Odoslať návrh",
+    "success": "Ďakujeme! Overíme, či ide o oficiálne kúpalisko.",
+    "invalid": "Zadajte názov miesta a obec (každé aspoň 2 znaky).",
+    "privacy": "Váš návrh bude odoslaný Gergelymu cez Resend."
   }
 }

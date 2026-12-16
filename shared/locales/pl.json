@@ -643,5 +643,26 @@
     "remove": "Usuń {name} z ulubionych",
     "empty": "Nie masz jeszcze ulubionych miejsc. Zapisz kąpielisko przyciskiem z gwiazdką.",
     "saveFailed": "Nie udało się zapisać ulubionych w tej przeglądarce. Zmiany pozostają tylko w tej sesji."
+  },
+  "suggestPlace": {
+    "trigger": "Brakuje miejsca? Zaproponuj je",
+    "title": "Zaproponuj brakujące miejsce",
+    "intro": "Pokazujemy tylko oficjalne kąpieliska. Napisz, którego brakuje, a sprawdzimy to.",
+    "place": "Nazwa miejsca",
+    "locality": "Miejscowość lub okolica",
+    "waterType": "Rodzaj wody",
+    "types": {
+      "coastal": "Morze",
+      "lake": "Jezioro",
+      "river": "Rzeka",
+      "other": "Inne"
+    },
+    "note": "Coś jeszcze? (opcjonalnie)",
+    "email": "Twój e-mail (opcjonalnie)",
+    "hint": "Podaj e-mail, jeśli chcesz otrzymać odpowiedź.",
+    "send": "Wyślij propozycję",
+    "success": "Dziękujemy! Sprawdzimy, czy to oficjalne kąpielisko.",
+    "invalid": "Podaj nazwę miejsca i miejscowość (co najmniej 2 znaki każde).",
+    "privacy": "Twoja propozycja zostanie przekazana Gergelyowi przez Resend."
   }
 }

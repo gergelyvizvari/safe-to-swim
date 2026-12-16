@@ -643,5 +643,26 @@
     "remove": "{name} konumunu favorilerden kaldır",
     "empty": "Henüz favori yok. Yıldız düğmesiyle bir yüzme yeri kaydet.",
     "saveFailed": "Favoriler bu tarayıcıda kaydedilemedi. Değişiklikler yalnızca bu oturum boyunca korunur."
+  },
+  "suggestPlace": {
+    "trigger": "Bir yer mi eksik? Öner",
+    "title": "Eksik bir yer öner",
+    "intro": "Yalnızca resmî yüzme alanlarını gösteriyoruz. Eksik olanı bize bildirin, kontrol edelim.",
+    "place": "Yerin adı",
+    "locality": "Şehir veya bölge",
+    "waterType": "Su türü",
+    "types": {
+      "coastal": "Deniz",
+      "lake": "Göl",
+      "river": "Nehir",
+      "other": "Diğer"
+    },
+    "note": "Başka bir şey? (isteğe bağlı)",
+    "email": "E-postanız (isteğe bağlı)",
+    "hint": "Yanıt almak isterseniz e-postanızı ekleyin.",
+    "send": "Öneriyi gönder",
+    "success": "Teşekkürler! Resmî bir yüzme alanı olup olmadığını kontrol edeceğiz.",
+    "invalid": "Yerin adını ve şehri girin (her biri en az 2 karakter).",
+    "privacy": "Öneriniz Resend aracılığıyla Gergely'ye iletilir."
   }
 }

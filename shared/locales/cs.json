@@ -643,5 +643,26 @@
     "remove": "Odebrat {name} z oblíbených",
     "empty": "Zatím nemáte oblíbená místa. Uložte koupaliště tlačítkem s hvězdičkou.",
     "saveFailed": "Oblíbené se nepodařilo uložit v tomto prohlížeči. Změny zůstanou zachovány pouze v této relaci."
+  },
+  "suggestPlace": {
+    "trigger": "Chybí místo? Navrhněte ho",
+    "title": "Navrhnout chybějící místo",
+    "intro": "Zobrazujeme jen oficiální koupací místa. Napište nám, které chybí, a ověříme ho.",
+    "place": "Název místa",
+    "locality": "Obec nebo oblast",
+    "waterType": "Typ vody",
+    "types": {
+      "coastal": "Moře",
+      "lake": "Jezero",
+      "river": "Řeka",
+      "other": "Jiné"
+    },
+    "note": "Ještě něco? (nepovinné)",
+    "email": "Váš e-mail (nepovinné)",
+    "hint": "Uveďte e-mail, pokud chcete odpověď.",
+    "send": "Odeslat návrh",
+    "success": "Děkujeme! Ověříme, zda jde o oficiální koupací místo.",
+    "invalid": "Zadejte název místa a obec (každé alespoň 2 znaky).",
+    "privacy": "Váš návrh bude předán Gergelymu přes Resend."
   }
 }

@@ -643,5 +643,26 @@
     "remove": "{name} məkanını sevimlilərdən sil",
     "empty": "Hələ sevimli məkan yoxdur. Ulduz düyməsi ilə çimmə yerini yadda saxla.",
     "saveFailed": "Sevimlilər bu brauzerdə saxlanıla bilmədi. Dəyişikliklər yalnız bu sessiya ərzində qalır."
+  },
+  "suggestPlace": {
+    "trigger": "Bir yer çatışmır? Təklif edin",
+    "title": "Çatışmayan yeri təklif et",
+    "intro": "Yalnız rəsmi çimərlik yerlərini göstəririk. Hansının çatışmadığını bildirin, yoxlayacağıq.",
+    "place": "Yerin adı",
+    "locality": "Şəhər və ya ərazi",
+    "waterType": "Suyun növü",
+    "types": {
+      "coastal": "Dəniz",
+      "lake": "Göl",
+      "river": "Çay",
+      "other": "Digər"
+    },
+    "note": "Başqa nəsə? (istəyə bağlı)",
+    "email": "E-poçtunuz (istəyə bağlı)",
+    "hint": "Cavab istəyirsinizsə, e-poçtunuzu əlavə edin.",
+    "send": "Təklifi göndər",
+    "success": "Təşəkkürlər! Bunun rəsmi çimərlik yeri olub-olmadığını yoxlayacağıq.",
+    "invalid": "Yerin adını və şəhəri daxil edin (hər biri ən azı 2 simvol).",
+    "privacy": "Təklifiniz Resend vasitəsilə Gergelyə göndərilir."
   }
 }

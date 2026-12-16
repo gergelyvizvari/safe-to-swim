@@ -643,5 +643,26 @@
     "remove": "Bain {name} de na ceanáin",
     "empty": "Níl aon cheanáin fós. Sábháil láthair snámha leis an gcnaipe réalta.",
     "saveFailed": "Níorbh fhéidir na ceanáin a stóráil sa bhrabhsálaí seo. Ní choinnítear na hathruithe ach don seisiún seo."
+  },
+  "suggestPlace": {
+    "trigger": "Áit in easnamh? Mol í",
+    "title": "Mol áit atá in easnamh",
+    "intro": "Ní thaispeánaimid ach láithreacha snámha oifigiúla. Inis dúinn cén ceann atá in easnamh agus seiceálfaimid é.",
+    "place": "Ainm na háite",
+    "locality": "Baile nó ceantar",
+    "waterType": "Cineál uisce",
+    "types": {
+      "coastal": "Farraige",
+      "lake": "Loch",
+      "river": "Abhainn",
+      "other": "Eile"
+    },
+    "note": "Aon rud eile? (roghnach)",
+    "email": "Do ríomhphost (roghnach)",
+    "hint": "Cuir do ríomhphost isteach más mian leat freagra.",
+    "send": "Seol an moladh",
+    "success": "Go raibh maith agat! Seiceálfaimid an láthair snámha oifigiúil í.",
+    "invalid": "Cuir isteach ainm na háite agus an baile (2 charachtar ar a laghad an ceann).",
+    "privacy": "Seoltar do mholadh ar aghaidh chuig Gergely trí Resend."
   }
 }

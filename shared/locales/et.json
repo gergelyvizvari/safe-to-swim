@@ -643,5 +643,26 @@
     "remove": "Eemalda {name} lemmikutest",
     "empty": "Lemmikuid veel pole. Salvesta supluskoht tähenupuga.",
     "saveFailed": "Lemmikuid ei saanud sellesse brauserisse salvestada. Muudatused säilivad ainult selle seansi jooksul."
+  },
+  "suggestPlace": {
+    "trigger": "Koht on puudu? Soovita seda",
+    "title": "Soovita puuduvat kohta",
+    "intro": "Näitame ainult ametlikke supluskohti. Anna teada, mis on puudu, ja me kontrollime.",
+    "place": "Koha nimi",
+    "locality": "Asula või piirkond",
+    "waterType": "Veekogu tüüp",
+    "types": {
+      "coastal": "Meri",
+      "lake": "Järv",
+      "river": "Jõgi",
+      "other": "Muu"
+    },
+    "note": "Midagi veel? (valikuline)",
+    "email": "Sinu e-post (valikuline)",
+    "hint": "Lisa e-post, kui soovid vastust.",
+    "send": "Saada soovitus",
+    "success": "Aitäh! Kontrollime, kas see on ametlik supluskoht.",
+    "invalid": "Sisesta koha nimi ja asula (kumbki vähemalt 2 märki).",
+    "privacy": "Sinu soovitus edastatakse Gergelyle Resendi kaudu."
   }
 }

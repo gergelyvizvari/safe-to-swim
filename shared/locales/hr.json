@@ -643,5 +643,26 @@
     "remove": "Ukloni {name} iz favorita",
     "empty": "Još nema favorita. Spremi kupalište gumbom sa zvjezdicom.",
     "saveFailed": "Favoriti se nisu mogli spremiti u ovom pregledniku. Promjene ostaju samo tijekom ove sesije."
+  },
+  "suggestPlace": {
+    "trigger": "Nedostaje mjesto? Predložite ga",
+    "title": "Predloži mjesto koje nedostaje",
+    "intro": "Prikazujemo samo službena kupališta. Javite nam koje nedostaje i provjerit ćemo.",
+    "place": "Naziv mjesta",
+    "locality": "Grad ili područje",
+    "waterType": "Vrsta vode",
+    "types": {
+      "coastal": "More",
+      "lake": "Jezero",
+      "river": "Rijeka",
+      "other": "Ostalo"
+    },
+    "note": "Još nešto? (neobavezno)",
+    "email": "Vaš e-mail (neobavezno)",
+    "hint": "Upišite e-mail ako želite odgovor.",
+    "send": "Pošalji prijedlog",
+    "success": "Hvala! Provjerit ćemo je li to službeno kupalište.",
+    "invalid": "Upišite naziv mjesta i grad (svako barem 2 znaka).",
+    "privacy": "Vaš prijedlog prosljeđuje se Gergelyju putem Resenda."
   }
 }

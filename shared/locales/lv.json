@@ -643,5 +643,26 @@
     "remove": "Noņemt {name} no izlases",
     "empty": "Izlasē vēl nav vietu. Saglabā peldvietu ar zvaigznītes pogu.",
     "saveFailed": "Izlasi neizdevās saglabāt šajā pārlūkā. Izmaiņas saglabāsies tikai šajā sesijā."
+  },
+  "suggestPlace": {
+    "trigger": "Trūkst vietas? Iesaki to",
+    "title": "Ieteikt trūkstošu vietu",
+    "intro": "Mēs rādām tikai oficiālas peldvietas. Pastāsti, kuras trūkst, un mēs pārbaudīsim.",
+    "place": "Vietas nosaukums",
+    "locality": "Apdzīvota vieta vai apkaime",
+    "waterType": "Ūdens veids",
+    "types": {
+      "coastal": "Jūra",
+      "lake": "Ezers",
+      "river": "Upe",
+      "other": "Cits"
+    },
+    "note": "Vēl kaut kas? (neobligāti)",
+    "email": "Tavs e-pasts (neobligāti)",
+    "hint": "Pievieno e-pastu, ja vēlies atbildi.",
+    "send": "Sūtīt ieteikumu",
+    "success": "Paldies! Pārbaudīsim, vai tā ir oficiāla peldvieta.",
+    "invalid": "Ievadi vietas nosaukumu un apdzīvoto vietu (katrā vismaz 2 rakstzīmes).",
+    "privacy": "Tavs ieteikums tiek pārsūtīts Gergelijam ar Resend starpniecību."
   }
 }

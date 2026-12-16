@@ -643,5 +643,26 @@
     "remove": "Remove {name} from favourites",
     "empty": "No favourites yet. Save a bathing site with its star button.",
     "saveFailed": "Your favourites could not be saved in this browser. Changes are kept only for this session."
+  },
+  "suggestPlace": {
+    "trigger": "Missing a place? Suggest it",
+    "title": "Suggest a missing place",
+    "intro": "We only list official bathing sites. Tell us about one we're missing and we'll check it.",
+    "place": "Name of the place",
+    "locality": "Town or area",
+    "waterType": "Type of water",
+    "types": {
+      "coastal": "Sea",
+      "lake": "Lake",
+      "river": "River",
+      "other": "Other"
+    },
+    "note": "Anything else? (optional)",
+    "email": "Your email (optional)",
+    "hint": "Add your email if you'd like to hear back.",
+    "send": "Send suggestion",
+    "success": "Thank you! We'll check whether it's an official bathing site.",
+    "invalid": "Enter the place name and the town (at least 2 characters each).",
+    "privacy": "Your suggestion is forwarded to Gergely via Resend."
   }
 }

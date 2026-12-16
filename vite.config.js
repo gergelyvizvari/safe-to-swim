@@ -7,6 +7,7 @@ import react from '@vitejs/plugin-react'
 const API_ROUTES = {
   '/api/weather-alerts': './api/weather-alerts.js',
   '/api/contact': './api/contact.js',
+  '/api/suggest-place': './api/suggest-place.js',
   '/api/balaton': './api/balaton.js',
   '/api/catalogue': './api/catalogue.js',
   '/api/observations': './api/observations.js',

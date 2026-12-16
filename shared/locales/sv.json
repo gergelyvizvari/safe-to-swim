@@ -643,5 +643,26 @@
     "remove": "Ta bort {name} från favoriter",
     "empty": "Inga favoriter ännu. Spara en badplats med stjärnknappen.",
     "saveFailed": "Favoriterna kunde inte sparas i den här webbläsaren. Ändringarna behålls bara under den här sessionen."
+  },
+  "suggestPlace": {
+    "trigger": "Saknas en plats? Föreslå den",
+    "title": "Föreslå en plats som saknas",
+    "intro": "Vi visar bara officiella badplatser. Berätta vilken som saknas så kontrollerar vi den.",
+    "place": "Platsens namn",
+    "locality": "Ort eller område",
+    "waterType": "Typ av vatten",
+    "types": {
+      "coastal": "Hav",
+      "lake": "Sjö",
+      "river": "Älv/å",
+      "other": "Annat"
+    },
+    "note": "Något mer? (valfritt)",
+    "email": "Din e-post (valfritt)",
+    "hint": "Ange din e-post om du vill ha svar.",
+    "send": "Skicka förslag",
+    "success": "Tack! Vi kontrollerar om det är en officiell badplats.",
+    "invalid": "Ange platsens namn och orten (minst 2 tecken vardera).",
+    "privacy": "Ditt förslag skickas vidare till Gergely via Resend."
   }
 }

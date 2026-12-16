@@ -643,5 +643,26 @@
     "remove": "Pašalinti {name} iš mėgstamiausių",
     "empty": "Mėgstamiausių vietų dar nėra. Išsaugok maudyklą žvaigždutės mygtuku.",
     "saveFailed": "Šioje naršyklėje nepavyko išsaugoti mėgstamiausių vietų. Pakeitimai išliks tik šio seanso metu."
+  },
+  "suggestPlace": {
+    "trigger": "Trūksta vietos? Pasiūlykite",
+    "title": "Pasiūlyti trūkstamą vietą",
+    "intro": "Rodome tik oficialias maudyklas. Praneškite, kurios trūksta, ir patikrinsime.",
+    "place": "Vietos pavadinimas",
+    "locality": "Miestas ar vietovė",
+    "waterType": "Vandens tipas",
+    "types": {
+      "coastal": "Jūra",
+      "lake": "Ežeras",
+      "river": "Upė",
+      "other": "Kita"
+    },
+    "note": "Dar kas nors? (neprivaloma)",
+    "email": "Jūsų el. paštas (neprivaloma)",
+    "hint": "Nurodykite el. paštą, jei norite atsakymo.",
+    "send": "Siųsti pasiūlymą",
+    "success": "Ačiū! Patikrinsime, ar tai oficiali maudykla.",
+    "invalid": "Įveskite vietos pavadinimą ir miestą (kiekvienas bent 2 simboliai).",
+    "privacy": "Jūsų pasiūlymas per Resend persiunčiamas Gergely."
   }
 }

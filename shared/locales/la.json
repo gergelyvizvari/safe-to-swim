@@ -643,5 +643,26 @@
     "remove": "Remove {name} e locis dilectis",
     "empty": "Nulla loca dilecta adhuc. Locum natandi per bullam stellae serva.",
     "saveFailed": "Loca dilecta in hoc navigatro servari non potuerunt. Mutationes tantum per hanc sessionem manent."
+  },
+  "suggestPlace": {
+    "trigger": "Locusne deest? Propone",
+    "title": "Locum deficientem propone",
+    "intro": "Loca natandi publica tantum ostendimus. Dic nobis quod desit, et inspiciemus.",
+    "place": "Nomen loci",
+    "locality": "Oppidum vel regio",
+    "waterType": "Genus aquae",
+    "types": {
+      "coastal": "Mare",
+      "lake": "Lacus",
+      "river": "Flumen",
+      "other": "Aliud"
+    },
+    "note": "Aliudne? (ad libitum)",
+    "email": "Inscriptio electronica tua (ad libitum)",
+    "hint": "Adde inscriptionem si responsum vis.",
+    "send": "Propositum mitte",
+    "success": "Gratias! Inspiciemus num locus natandi publicus sit.",
+    "invalid": "Nomen loci et oppidum inscribe (singula saltem 2 litteris).",
+    "privacy": "Propositum tuum per Resend ad Gergely mittitur."
   }
 }
