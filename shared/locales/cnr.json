@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Škotska",
       "ni": "Sjeverna Irska"
+    },
+    "notDesignatedTitle": "{name} nije određeno kupalište.",
+    "notDesignated": {
+      "protected": "Riječ je o zaštićenom prirodnom području bez praćenja kvaliteta vode i bez spasilaca. Kupanje se ne preporučuje; izaberite obližnje zvanično kupalište."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Svježi vremenski podaci nisu dostupni.",
     "futureWarnings": "Trenutna službena upozorenja i uzorci ne utvrđuju uslove u ovo buduće vrijeme.",
     "warningsLoading": "Službena opažanja još se učitavaju.",
-    "warningsUnknown": "Za ovo kupalište nije potvrđena aktualna pokrivenost upozorenjima na oluju."
+    "warningsUnknown": "Za ovo kupalište nije potvrđena aktualna pokrivenost upozorenjima na oluju.",
+    "riverLabel": "Kupanje u rijeci · podaci i ograničenja",
+    "riverFlow": "Struja, vodostaj i plutajući predmeti nijesu procijenjeni. Plivajte samo unutar označenog područja za kupanje."
   },
   "timeline": {
     "eyebrow": "Uslovi po satima",
@@ -536,7 +542,9 @@
     "title": "Provjeri uslove na jezeru na licu mjesta.",
     "description": "Prije ulaska provjeri lokalne uslove. Službena jezerska opažanja prikazuju se zasebno s izvorom i datumom; ne predstavljaju preporuku za plivanje.",
     "forecast": "Vremenska prognoza",
-    "air": "Temperatura zraka"
+    "air": "Temperatura zraka",
+    "river": "Rijeka",
+    "riverLabel": "Riječno kupalište"
   },
   "balaton": {
     "title": "Balaton · službena opažanja",
@@ -635,6 +643,27 @@
     "remove": "Ukloni {name} iz favorita",
     "empty": "Još nema favorita. Sačuvaj kupalište dugmetom sa zvjezdicom.",
     "saveFailed": "Favoriti se nisu mogli sačuvati u ovom pregledaču. Promjene ostaju samo tokom ove sesije."
+  },
+  "suggestPlace": {
+    "trigger": "Nedostaje mjesto? Predložite ga",
+    "title": "Predloži mjesto koje nedostaje",
+    "intro": "Prikazujemo samo zvanična kupališta. Javite nam koje nedostaje i provjerićemo.",
+    "place": "Naziv mjesta",
+    "locality": "Grad ili područje",
+    "waterType": "Vrsta vode",
+    "types": {
+      "coastal": "More",
+      "lake": "Jezero",
+      "river": "Rijeka",
+      "other": "Ostalo"
+    },
+    "note": "Još nešto? (neobavezno)",
+    "email": "Vaš e-mail (neobavezno)",
+    "hint": "Upišite e-mail ako želite odgovor.",
+    "send": "Pošalji prijedlog",
+    "success": "Hvala! Provjerićemo da li je to zvanično kupalište.",
+    "invalid": "Upišite naziv mjesta i grad (svako najmanje 2 znaka).",
+    "privacy": "Vaš prijedlog se prosljeđuje Gergelyju putem Resenda."
   },
   "app": {
     "forecastTab": "Prognoza",

@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skottland",
       "ni": "Nord-Irland"
+    },
+    "notDesignatedTitle": "{name} er ikkje ein utpeikt badeplass.",
+    "notDesignated": {
+      "protected": "Det er eit verna naturområde utan kontroll av vasskvaliteten og utan livvakter. Bading vert frårådd; vel ein offisiell badeplass i nærleiken."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Oppdaterte vêrdata er utilgjengelege.",
     "futureWarnings": "Noverande offisielle varsel og prøver slår ikkje fast forholda på dette framtidige tidspunktet.",
     "warningsLoading": "Offisielle observasjonar blir framleis lasta.",
-    "warningsUnknown": "Ingen oppdatert stormvarseldekning er stadfesta for dette badeområdet."
+    "warningsUnknown": "Ingen oppdatert stormvarseldekning er stadfesta for dette badeområdet.",
+    "riverLabel": "Bading i elv · data og avgrensingar",
+    "riverFlow": "Straum, vasstand og drivgods vert ikkje vurderte. Sym berre innanfor det merkte badeområdet."
   },
   "timeline": {
     "eyebrow": "Forhold time for time",
@@ -536,7 +542,9 @@
     "title": "Sjekk innsjøforholda på staden.",
     "description": "Sjekk lokale forhold før du går uti. Offisielle innsjøobservasjoner blir viste separat med kjelde og dato; dei gir ingen badetilråding.",
     "forecast": "Vêrvarsel",
-    "air": "Lufttemperatur"
+    "air": "Lufttemperatur",
+    "river": "Elv",
+    "riverLabel": "Badeplass i elv"
   },
   "balaton": {
     "title": "Balaton · offisielle observasjonar",
@@ -635,6 +643,27 @@
     "remove": "Fjern {name} frå favorittar",
     "empty": "Ingen favorittar enno. Lagre ein badeplass med stjerneknappen.",
     "saveFailed": "Favorittane kunne ikkje lagrast i denne nettlesaren. Endringar blir berre tekne vare på i denne økta."
+  },
+  "suggestPlace": {
+    "trigger": "Manglar ein stad? Føreslå han",
+    "title": "Føreslå ein stad som manglar",
+    "intro": "Vi viser berre offisielle badeplassar. Fortel oss kva for ein som manglar, så sjekkar vi han.",
+    "place": "Namn på staden",
+    "locality": "By eller område",
+    "waterType": "Type vatn",
+    "types": {
+      "coastal": "Hav",
+      "lake": "Innsjø",
+      "river": "Elv",
+      "other": "Anna"
+    },
+    "note": "Noko meir? (valfritt)",
+    "email": "E-posten din (valfritt)",
+    "hint": "Legg inn e-post om du vil ha svar.",
+    "send": "Send forslag",
+    "success": "Takk! Vi sjekkar om det er ein offisiell badeplass.",
+    "invalid": "Skriv inn namnet på staden og byen (minst 2 teikn kvar).",
+    "privacy": "Forslaget ditt vert sendt vidare til Gergely via Resend."
   },
   "app": {
     "forecastTab": "Prognose",

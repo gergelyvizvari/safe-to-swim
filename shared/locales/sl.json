@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Škotska",
       "ni": "Severna Irska"
+    },
+    "notDesignatedTitle": "{name} ni določeno kopališče.",
+    "notDesignated": {
+      "protected": "Gre za zavarovano naravno območje brez nadzora kakovosti vode in brez reševalcev. Kopanje ni priporočljivo; izberite bližnje uradno kopališče."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Sveži vremenski podatki niso na voljo.",
     "futureWarnings": "Aktualna uradna opozorila in vzorci ne določajo razmer v tem prihodnjem času.",
     "warningsLoading": "Uradna opazovanja se še nalagajo.",
-    "warningsUnknown": "Za to kopalno območje ni potrjena aktualna pokritost z nevihtnimi opozorili."
+    "warningsUnknown": "Za to kopalno območje ni potrjena aktualna pokritost z nevihtnimi opozorili.",
+    "riverLabel": "Kopanje v reki · podatki in omejitve",
+    "riverFlow": "Tok, vodostaj in plavajoči predmeti niso ocenjeni. Plavajte le znotraj označenega kopalnega območja."
   },
   "timeline": {
     "eyebrow": "Razmere po urah",
@@ -536,7 +542,9 @@
     "title": "Preveri jezerske razmere na kraju samem.",
     "description": "Pred vstopom preveri lokalne razmere. Uradna opazovanja jezera so prikazana ločeno z virom in datumom; ne dajejo priporočila za plavanje.",
     "forecast": "Vremenska napoved",
-    "air": "Temperatura zraka"
+    "air": "Temperatura zraka",
+    "river": "Reka",
+    "riverLabel": "Rečno kopališče"
   },
   "balaton": {
     "title": "Balaton · uradna opazovanja",
@@ -635,6 +643,27 @@
     "remove": "Odstrani {name} iz priljubljenih",
     "empty": "Še ni priljubljenih mest. Kopališče shrani z gumbom z zvezdico.",
     "saveFailed": "Priljubljenih mest ni bilo mogoče shraniti v tem brskalniku. Spremembe se ohranijo samo v tej seji."
+  },
+  "suggestPlace": {
+    "trigger": "Manjka kraj? Predlagajte ga",
+    "title": "Predlagaj manjkajoči kraj",
+    "intro": "Prikazujemo samo uradna kopališča. Sporočite nam, katero manjka, in preverili bomo.",
+    "place": "Ime kraja",
+    "locality": "Kraj ali območje",
+    "waterType": "Vrsta vode",
+    "types": {
+      "coastal": "Morje",
+      "lake": "Jezero",
+      "river": "Reka",
+      "other": "Drugo"
+    },
+    "note": "Še kaj? (neobvezno)",
+    "email": "Vaš e-naslov (neobvezno)",
+    "hint": "Vpišite e-naslov, če želite odgovor.",
+    "send": "Pošlji predlog",
+    "success": "Hvala! Preverili bomo, ali je to uradno kopališče.",
+    "invalid": "Vpišite ime kraja in naselje (vsaj 2 znaka vsako).",
+    "privacy": "Vaš predlog bo prek storitve Resend posredovan Gergelyju."
   },
   "app": {
     "forecastTab": "Napoved",

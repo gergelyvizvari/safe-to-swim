@@ -15,6 +15,8 @@ import { loadMapCatalogue, filterMapLocations } from './mapCatalogue.js'
 import { catalogueRequest } from './catalogueClient.js'
 import { catalogueMessages } from '../shared/catalogueMessages.js'
 import { SafetyIcon } from './safetyIcons.jsx'
+import NotDesignatedNotice from './NotDesignatedNotice.jsx'
+import { visibleNonBathingWaters } from './nonBathingMap.js'
 
 const EUROPE_BOUNDS = L.latLngBounds([27, -32], [71.5, 45])
 
@@ -31,6 +33,25 @@ function markerIcon(location, active) {
     iconSize: [active ? 24 : 18, active ? 24 : 18],
     iconAnchor: [active ? 12 : 9, active ? 12 : 9],
   })
+}
+
+// Known waters that are not designated bathing sites get their own warning pin,
+// never a quality colour, so they cannot be mistaken for a checked beach.
+const nonBathingIcon = active => L.divIcon({
+  className: `location-picker-map-marker not-designated ${active ? 'is-active' : ''}`,
+  html: '<span>!</span>',
+  iconSize: [active ? 26 : 22, active ? 26 : 22],
+  iconAnchor: [active ? 13 : 11, active ? 13 : 11],
+})
+
+function NotDesignatedCard({ water, t }) {
+  const host = URL.canParse(water.source) ? new URL(water.source).hostname.replace(/^www\./, '') : ''
+  return (
+    <div className="location-map-selection location-map-not-designated" role="status" aria-live="polite">
+      <NotDesignatedNotice notices={[water]} t={t} />
+      {host && <a href={water.source} target="_blank" rel="noreferrer">{t('webcam.source', { name: host })}</a>}
+    </div>
+  )
 }
 
 function clusterIcon(count) {
@@ -96,6 +117,10 @@ export default function LocationPickerMap({ query = '', waterType = 'all', count
   const [expandedLocationIds, setExpandedLocationIds] = useState([])
   const [index, setIndex] = useState({ items: [], loading: true, error: false })
   const [preview, setPreview] = useState(null)
+  const [activeWaterId, setActiveWaterId] = useState(null)
+  const waters = useMemo(() => visibleNonBathingWaters(query, country, waterType), [query, country, waterType])
+  // null: nothing chosen yet, so a search naming one water opens its card; '' after a beach was chosen.
+  const activeWater = activeWaterId === null ? (query.trim() && waters.length === 1 ? waters[0] : null) : waters.find(water => water.id === activeWaterId) ?? null
   const locations = useMemo(() => filterMapLocations(index.items, query, country, waterType), [index.items, query, country, waterType])
   const activeLocation = preview?.id === activeLocationId && locations.some(item => item.id === activeLocationId) ? preview : null
   const visibleActiveLocationId = activeLocationId
@@ -169,6 +194,7 @@ export default function LocationPickerMap({ query = '', waterType = 'all', count
           })
             .bindTooltip(() => { const label = document.createElement('span'); label.textContent = locationDisplayName(location, locale); return label }, { direction: 'top', sticky: true })
             .on('click', () => {
+              setActiveWaterId('')
               setActiveLocationId(location.id)
               map.panTo([location.latitude, location.longitude])
             })
@@ -197,6 +223,22 @@ export default function LocationPickerMap({ query = '', waterType = 'all', count
           .addTo(markerLayer)
       })
 
+      for (const water of waters) {
+        L.marker([water.latitude, water.longitude], {
+          icon: nonBathingIcon(water.id === activeWater?.id),
+          keyboard: true,
+          title: water.name,
+          alt: water.name,
+          zIndexOffset: 500,
+        })
+          .bindTooltip(() => { const label = document.createElement('span'); label.textContent = t('explorer.notDesignatedTitle', { name: water.name }); return label }, { direction: 'top', sticky: true })
+          .on('click', () => {
+            setActiveWaterId(water.id)
+            setActiveLocationId(null)
+            map.panTo([water.latitude, water.longitude])
+          })
+          .addTo(markerLayer)
+      }
     }
 
     renderMarkers()
@@ -205,18 +247,19 @@ export default function LocationPickerMap({ query = '', waterType = 'all', count
       map.off('moveend', renderMarkers)
       markerLayer.remove()
     }
-  }, [expandedLocationIds, locations, t, locale, visibleActiveLocationId])
+  }, [expandedLocationIds, locations, t, locale, visibleActiveLocationId, waters, activeWater])
 
   useEffect(() => {
-    if (!locations.length) return
+    const points = [...locations, ...(query.trim() ? waters : [])]
+    if (!points.length) return
     const target = query || country || waterType !== 'all'
-      ? L.latLngBounds(locations.map(item => [item.latitude, item.longitude])) : EUROPE_BOUNDS
+      ? L.latLngBounds(points.map(item => [item.latitude, item.longitude])) : EUROPE_BOUNDS
     const map = mapRef.current
     const fit = () => map?.fitBounds(target, { padding: [32, 32], maxZoom: 12, animate: false })
     fit()
     map?.on('resize', fit)
     return () => { map?.off('resize', fit) }
-  }, [locations, query, waterType, country])
+  }, [locations, waters, query, waterType, country])
 
   const resetMap = () => {
     setExpandedLocationIds([])
@@ -230,7 +273,7 @@ export default function LocationPickerMap({ query = '', waterType = 'all', count
         <LocateFixed size={15} />{t('locationPicker.resetMap')}
       </button>
       {(result.loading || result.error) && <p className="catalogue-map-status" role="status">{result.loading ? copy.loading : copy.error}</p>}
-      {activeLocation ? (
+      {activeWater ? <NotDesignatedCard water={activeWater} t={t} /> : activeLocation ? (
         <MapSelectionCard
           key={activeLocation.id}
           location={activeLocation}

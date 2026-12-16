@@ -65,6 +65,10 @@
       "wales": "País de Gales",
       "scotland": "Escócia",
       "ni": "Irlanda do Norte"
+    },
+    "notDesignatedTitle": "{name} não é uma zona balnear designada.",
+    "notDesignated": {
+      "protected": "É uma área natural protegida sem controlo da qualidade da água nem nadadores-salvadores. Não se recomenda nadar; escolha uma zona balnear oficial próxima."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Os dados meteorológicos atuais estão indisponíveis.",
     "futureWarnings": "Os avisos e amostras oficiais atuais não estabelecem as condições nesta hora futura.",
     "warningsLoading": "As observações oficiais ainda estão a carregar.",
-    "warningsUnknown": "Não está confirmada uma cobertura atual de avisos de tempestade para esta zona balnear."
+    "warningsUnknown": "Não está confirmada uma cobertura atual de avisos de tempestade para esta zona balnear.",
+    "riverLabel": "Natação no rio · dados e limites",
+    "riverFlow": "A corrente, o nível da água e os detritos flutuantes não são avaliados. Nade apenas dentro da zona balnear sinalizada."
   },
   "timeline": {
     "eyebrow": "Condições hora a hora",
@@ -536,7 +542,9 @@
     "title": "Verifica as condições do lago no local.",
     "description": "Verifica as condições locais antes de entrares. As observações oficiais do lago são apresentadas separadamente com fonte e data; não constituem uma recomendação para nadar.",
     "forecast": "Previsão meteorológica",
-    "air": "Temperatura do ar"
+    "air": "Temperatura do ar",
+    "river": "Rio",
+    "riverLabel": "Zona balnear fluvial"
   },
   "balaton": {
     "title": "Balaton · observações oficiais",
@@ -635,6 +643,27 @@
     "remove": "Remover {name} dos favoritos",
     "empty": "Ainda não há favoritos. Guarda uma zona balnear com o botão de estrela.",
     "saveFailed": "Não foi possível guardar os favoritos neste navegador. As alterações mantêm-se apenas nesta sessão."
+  },
+  "suggestPlace": {
+    "trigger": "Falta um local? Sugira-o",
+    "title": "Sugerir um local em falta",
+    "intro": "Só mostramos zonas balneares oficiais. Diga-nos qual falta e iremos verificar.",
+    "place": "Nome do local",
+    "locality": "Localidade ou zona",
+    "waterType": "Tipo de água",
+    "types": {
+      "coastal": "Mar",
+      "lake": "Lago",
+      "river": "Rio",
+      "other": "Outro"
+    },
+    "note": "Mais alguma coisa? (opcional)",
+    "email": "O seu e-mail (opcional)",
+    "hint": "Indique o seu e-mail se quiser resposta.",
+    "send": "Enviar sugestão",
+    "success": "Obrigado! Vamos verificar se é uma zona balnear oficial.",
+    "invalid": "Indique o nome do local e a localidade (pelo menos 2 caracteres cada).",
+    "privacy": "A sua sugestão é enviada ao Gergely através do Resend."
   },
   "app": {
     "forecastTab": "Previsão",

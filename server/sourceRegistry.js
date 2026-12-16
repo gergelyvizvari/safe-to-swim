@@ -1,3 +1,4 @@
+import { isInlandWater } from '../shared/waterTypes.js'
 import { METEO_LT_URL, METEO_LT_SITE } from './meteoLt.js'
 import { UIRAS_URL, UIRAS_SITES } from './uiras.js'
 import { EA_SAMPLES_URL } from './eaSamples.js'
@@ -25,13 +26,13 @@ export function initialBindings(location) {
       target: { id: `${sourceId}:${externalId}`, source_id: sourceId, external_id: externalId, label, coverage_type: coverage, config, source } })
   }
   add('weather', 'open-meteo-weather', location.id, location.name, 'model_point', { latitude: location.latitude, longitude: location.longitude })
-  if (location.marineModelSupported !== false && location.waterType !== 'lake') add('marine', 'open-meteo-marine', location.id, location.name, 'model_point', { latitude: location.latitude, longitude: location.longitude })
+  if (location.marineModelSupported !== false && !isInlandWater(location)) add('marine', 'open-meteo-marine', location.id, location.name, 'model_point', { latitude: location.latitude, longitude: location.longitude })
   if (location.source) add('annual_quality', location.source, location.id, location.name, 'site')
   const meteoSite = METEO_LT_SITE
   if (location.id === meteoSite.locationId && location.waterType === 'coastal' && Math.abs(location.latitude - meteoSite.locationLatitude) < 0.00001 && Math.abs(location.longitude - meteoSite.locationLongitude) < 0.00001) add('temperature', 'lhmt-palangos', meteoSite.stationId, meteoSite.name, 'station', meteoSite)
   const uirasSite = UIRAS_SITES.find(s => s.locationId === location.id && location.waterType === s.waterType && Math.abs(s.locationLatitude - location.latitude) < 0.00001 && Math.abs(s.locationLongitude - location.longitude) < 0.00001)
   if (uirasSite) add('temperature', 'fvh-uiras', uirasSite.sensorId, uirasSite.name, 'station', uirasSite)
-  const eaSite = EA_BRIGHTON_SITES.find(site => site.locationId === location.id && location.waterType !== 'lake' && Math.abs(site.latitude - location.latitude) < 0.00001 && Math.abs(site.longitude - location.longitude) < 0.00001)
+  const eaSite = EA_BRIGHTON_SITES.find(site => site.locationId === location.id && !isInlandWater(location) && Math.abs(site.latitude - location.latitude) < 0.00001 && Math.abs(site.longitude - location.longitude) < 0.00001)
   if (eaSite) add('quality', 'ea-brighton-samples', eaSite.externalId, location.name, 'site', eaSite)
   if (isBalaton(location)) {
     for (const type of ['temperature','wind','storm','windForecast','waveForecast']) add(type, `official-${type}`, 'balaton', 'Balaton', 'water_body')

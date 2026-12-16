@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skotland",
       "ni": "Nordirland"
+    },
+    "notDesignatedTitle": "{name} er ikke et udpeget badested.",
+    "notDesignated": {
+      "protected": "Det er et beskyttet naturområde uden kontrol af vandkvaliteten og uden livreddere. Badning frarådes; vælg et officielt badested i nærheden."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Aktuelle vejrdata er utilgængelige.",
     "futureWarnings": "Aktuelle officielle advarsler og prøver fastslår ikke forholdene på dette fremtidige tidspunkt.",
     "warningsLoading": "Officielle observationer indlæses stadig.",
-    "warningsUnknown": "Ingen aktuel dækning af stormadvarsler er bekræftet for badeområdet."
+    "warningsUnknown": "Ingen aktuel dækning af stormadvarsler er bekræftet for badeområdet.",
+    "riverLabel": "Svømning i flod · data og begrænsninger",
+    "riverFlow": "Strøm, vandstand og drivgods vurderes ikke. Svøm kun inden for det afmærkede badeområde."
   },
   "timeline": {
     "eyebrow": "Forhold time for time",
@@ -536,7 +542,9 @@
     "title": "Tjek søens forhold på stedet.",
     "description": "Tjek lokale forhold, før du går i. Officielle søobservationer vises særskilt med kilde og dato; de giver ikke en badeanbefaling.",
     "forecast": "Vejrprognose",
-    "air": "Lufttemperatur"
+    "air": "Lufttemperatur",
+    "river": "Flod",
+    "riverLabel": "Badested ved flod"
   },
   "balaton": {
     "title": "Balaton · officielle observationer",
@@ -635,6 +643,27 @@
     "remove": "Fjern {name} fra favoritter",
     "empty": "Ingen favoritter endnu. Gem et badested med stjerneknappen.",
     "saveFailed": "Favoritterne kunne ikke gemmes i denne browser. Ændringerne bevares kun i denne session."
+  },
+  "suggestPlace": {
+    "trigger": "Mangler et sted? Foreslå det",
+    "title": "Foreslå et manglende sted",
+    "intro": "Vi viser kun officielle badesteder. Fortæl os, hvilket der mangler, så tjekker vi det.",
+    "place": "Stedets navn",
+    "locality": "By eller område",
+    "waterType": "Type vand",
+    "types": {
+      "coastal": "Hav",
+      "lake": "Sø",
+      "river": "Å/flod",
+      "other": "Andet"
+    },
+    "note": "Andet? (valgfrit)",
+    "email": "Din e-mail (valgfri)",
+    "hint": "Skriv din e-mail, hvis du vil have svar.",
+    "send": "Send forslag",
+    "success": "Tak! Vi tjekker, om det er et officielt badested.",
+    "invalid": "Skriv stedets navn og byen (mindst 2 tegn hver).",
+    "privacy": "Dit forslag sendes videre til Gergely via Resend."
   },
   "app": {
     "forecastTab": "Prognose",

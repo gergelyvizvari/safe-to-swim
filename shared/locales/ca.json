@@ -65,6 +65,10 @@
       "wales": "Gal·les",
       "scotland": "Escòcia",
       "ni": "Irlanda del Nord"
+    },
+    "notDesignatedTitle": "{name} no és una zona de bany designada.",
+    "notDesignated": {
+      "protected": "És un espai natural protegit sense control de la qualitat de l’aigua ni socorristes. No es recomana banyar-s’hi; tria una zona de bany oficial propera."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "No hi ha dades meteorològiques actuals.",
     "futureWarnings": "Els avisos i les mostres oficials actuals no determinen les condicions d'aquesta hora futura.",
     "warningsLoading": "Les observacions oficials encara s'estan carregant.",
-    "warningsUnknown": "No es confirma cobertura actual d'avisos de tempesta per a aquesta zona de bany."
+    "warningsUnknown": "No es confirma cobertura actual d'avisos de tempesta per a aquesta zona de bany.",
+    "riverLabel": "Bany al riu · dades i límits",
+    "riverFlow": "No s’avaluen el corrent, el nivell de l’aigua ni els objectes flotants. Neda només dins la zona de bany senyalitzada."
   },
   "timeline": {
     "eyebrow": "Condicions hora a hora",
@@ -536,7 +542,9 @@
     "title": "Comprova les condicions del llac al lloc.",
     "description": "Comprova les condicions locals abans d'entrar. Les observacions oficials del llac es mostren separadament amb font i data; no ofereixen una recomanació de bany.",
     "forecast": "Previsió meteorològica",
-    "air": "Temperatura de l'aire"
+    "air": "Temperatura de l'aire",
+    "river": "Riu",
+    "riverLabel": "Zona de bany fluvial"
   },
   "balaton": {
     "title": "Balaton · observacions oficials",
@@ -635,6 +643,27 @@
     "remove": "Elimina {name} dels preferits",
     "empty": "Encara no hi ha preferits. Desa un lloc de bany amb el botó d’estrella.",
     "saveFailed": "No s’han pogut desar els preferits en aquest navegador. Els canvis només es conserven durant aquesta sessió."
+  },
+  "suggestPlace": {
+    "trigger": "Falta un lloc? Suggereix-lo",
+    "title": "Suggereix un lloc que falta",
+    "intro": "Només mostrem zones de bany oficials. Digues-nos quina falta i ho comprovarem.",
+    "place": "Nom del lloc",
+    "locality": "Població o zona",
+    "waterType": "Tipus d'aigua",
+    "types": {
+      "coastal": "Mar",
+      "lake": "Llac",
+      "river": "Riu",
+      "other": "Altres"
+    },
+    "note": "Alguna cosa més? (opcional)",
+    "email": "El teu correu (opcional)",
+    "hint": "Afegeix el correu si vols resposta.",
+    "send": "Envia el suggeriment",
+    "success": "Gràcies! Comprovarem si és una zona de bany oficial.",
+    "invalid": "Indica el nom del lloc i la població (com a mínim 2 caràcters cadascun).",
+    "privacy": "El teu suggeriment s'envia a Gergely a través de Resend."
   },
   "app": {
     "forecastTab": "Previsió",

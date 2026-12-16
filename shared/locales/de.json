@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Schottland",
       "ni": "Nordirland"
+    },
+    "notDesignatedTitle": "{name} ist keine ausgewiesene Badestelle.",
+    "notDesignated": {
+      "protected": "Es ist ein Naturschutzgebiet ohne Wasserqualitätskontrolle und Badeaufsicht. Vom Baden wird abgeraten; wähle eine offizielle Badestelle in der Nähe."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Aktuelle Wetterdaten sind nicht verfügbar.",
     "futureWarnings": "Aktuelle offizielle Warnungen und Proben bestätigen die Bedingungen zu diesem zukünftigen Zeitpunkt nicht.",
     "warningsLoading": "Offizielle Beobachtungsdaten werden noch geladen.",
-    "warningsUnknown": "Für diesen Badebereich ist keine aktuelle Sturmwarnabdeckung bestätigt."
+    "warningsUnknown": "Für diesen Badebereich ist keine aktuelle Sturmwarnabdeckung bestätigt.",
+    "riverLabel": "Schwimmen im Fluss · Daten und Grenzen",
+    "riverFlow": "Strömung, Wasserstand und Treibgut werden nicht bewertet. Schwimme nur im markierten Badebereich."
   },
   "timeline": {
     "eyebrow": "Stündliche Bedingungen",
@@ -536,7 +542,9 @@
     "title": "Prüfe die Bedingungen am See vor Ort.",
     "description": "Prüfe vor dem Einstieg die örtlichen Bedingungen. Verfügbare offizielle Beobachtungen am See werden separat mit Quelle und Datum angezeigt; sie stellen keine Schwimmempfehlung dar.",
     "forecast": "Wettervorhersage",
-    "air": "Lufttemperatur"
+    "air": "Lufttemperatur",
+    "river": "Fluss",
+    "riverLabel": "Badestelle am Fluss"
   },
   "balaton": {
     "title": "Balaton · offizielle Beobachtungen",
@@ -635,6 +643,27 @@
     "remove": "{name} aus Favoriten entfernen",
     "empty": "Noch keine Favoriten. Speichere eine Badestelle mit der Stern-Schaltfläche.",
     "saveFailed": "Die Favoriten konnten in diesem Browser nicht gespeichert werden. Änderungen bleiben nur für diese Sitzung erhalten."
+  },
+  "suggestPlace": {
+    "trigger": "Fehlt ein Ort? Schlag ihn vor",
+    "title": "Fehlenden Ort vorschlagen",
+    "intro": "Wir zeigen nur offizielle Badestellen. Nenne uns eine fehlende, wir prüfen sie.",
+    "place": "Name des Ortes",
+    "locality": "Ort oder Gegend",
+    "waterType": "Art des Gewässers",
+    "types": {
+      "coastal": "Meer",
+      "lake": "See",
+      "river": "Fluss",
+      "other": "Sonstiges"
+    },
+    "note": "Noch etwas? (optional)",
+    "email": "Deine E-Mail (optional)",
+    "hint": "Gib deine E-Mail an, wenn du eine Antwort möchtest.",
+    "send": "Vorschlag senden",
+    "success": "Danke! Wir prüfen, ob es eine offizielle Badestelle ist.",
+    "invalid": "Gib den Namen und den Ort ein (je mindestens 2 Zeichen).",
+    "privacy": "Dein Vorschlag wird über Resend an Gergely weitergeleitet."
   },
   "app": {
     "forecastTab": "Vorhersage",

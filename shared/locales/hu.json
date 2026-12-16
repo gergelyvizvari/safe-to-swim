@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skócia",
       "ni": "Észak-Írország"
+    },
+    "notDesignatedTitle": "{name}: nem kijelölt fürdőhely.",
+    "notDesignated": {
+      "protected": "Védett természeti terület, ahol nincs vízminőség-ellenőrzés és vízimentő. A fürdés nem ajánlott; válassz egy közeli hivatalos fürdőhelyet."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Nincs friss időjárási adat.",
     "futureWarnings": "A jelenlegi hivatalos jelzések és vízminták nem igazolják ennek a későbbi időpontnak az állapotát.",
     "warningsLoading": "A hivatalos megfigyelések még töltődnek.",
-    "warningsUnknown": "Ehhez a fürdőhelyhez nincs megerősített, friss viharjelzési lefedettség."
+    "warningsUnknown": "Ehhez a fürdőhelyhez nincs megerősített, friss viharjelzési lefedettség.",
+    "riverLabel": "Folyami fürdés · adatok és korlátok",
+    "riverFlow": "A sodrást, a vízállást és az uszadékot nem értékeljük. Csak a kijelölt fürdőterületen ússz."
   },
   "timeline": {
     "eyebrow": "Körülmények óráról órára",
@@ -536,7 +542,9 @@
     "title": "Ellenőrizd a tó állapotát a helyszínen.",
     "description": "Vízbe lépés előtt ellenőrizd a helyi körülményeket. Az elérhető hivatalos tavi méréseket külön, forrással és dátummal mutatjuk; ezek nem jelentenek úszási ajánlást.",
     "forecast": "Időjárás-előrejelzés",
-    "air": "Levegő hőmérséklete"
+    "air": "Levegő hőmérséklete",
+    "river": "Folyó",
+    "riverLabel": "Folyami fürdőhely"
   },
   "balaton": {
     "title": "Balaton · hivatalos mérések",
@@ -635,6 +643,27 @@
     "remove": "{name} eltávolítása a kedvencekből",
     "empty": "Még nincs kedvenc fürdőhelyed. A csillaggombbal menthetsz el egy helyet.",
     "saveFailed": "A kedvenceket nem sikerült menteni ebben a böngészőben. A változások csak ebben a munkamenetben maradnak meg."
+  },
+  "suggestPlace": {
+    "trigger": "Hiányzik egy hely? Javasold",
+    "title": "Hiányzó hely javaslása",
+    "intro": "Csak hivatalos fürdőhelyeket mutatunk. Írd meg, melyik hiányzik, és utánanézünk.",
+    "place": "A hely neve",
+    "locality": "Település vagy környék",
+    "waterType": "A víz típusa",
+    "types": {
+      "coastal": "Tenger",
+      "lake": "Tó",
+      "river": "Folyó",
+      "other": "Egyéb"
+    },
+    "note": "Megjegyzés (nem kötelező)",
+    "email": "E-mail-címed (nem kötelező)",
+    "hint": "Add meg az e-mail-címedet, ha választ szeretnél.",
+    "send": "Javaslat küldése",
+    "success": "Köszönjük! Megnézzük, hivatalos fürdőhely-e.",
+    "invalid": "Add meg a hely nevét és a települést (legalább 2-2 karakter).",
+    "privacy": "A javaslatodat a Resenden keresztül továbbítjuk Gergelynek."
   },
   "app": {
     "forecastTab": "Előrejelzés",

@@ -1,7 +1,10 @@
+import { findNonBathingWaters } from '../shared/nonBathingWaters.js'
+import { WATER_TYPES, isInlandWater } from '../shared/waterTypes.js'
 import { locationSearchScore } from '../shared/locationSearch.js'
 import { hasDatabase, database, rpc } from './supabase.js'
 import { initialBindings, publicBindings } from './sourceRegistry.js'
 import { distanceToCoastalLocation } from '../shared/locationUtils.js'
+import { resolveLocationId } from '../shared/locationAliases.js'
 
 const localCatalogue = () => import('../shared/coastalLocations.js')
 
@@ -13,7 +16,7 @@ export function parseSearch(params) {
     return value
   }
   const kind = params.get('kind') ?? 'all'
-  if (!['all','coastal','lake'].includes(kind)) throw new Error('Invalid query')
+  if (kind !== 'all' && !WATER_TYPES.includes(kind)) throw new Error('Invalid query')
   const query = (params.get('q') ?? '').trim()
   if (query.length > 200) throw new Error('Invalid query')
   const result = { query, kind, country: params.get('country') ?? '',
@@ -26,6 +29,8 @@ export function parseSearch(params) {
   if ((result.near_lat === null) !== (result.near_lon === null)) throw new Error('Invalid query')
   return result
 }
+
+const noticesFor = query => findNonBathingWaters(query).map(({ id, name, nation, latitude, longitude, reason, source }) => ({ id, name, nation, latitude, longitude, reason, source }))
 
 export async function searchCatalogue(options) {
   if (hasDatabase() && !options.query) return rpc('search_locations', options)
@@ -41,10 +46,11 @@ export async function searchCatalogue(options) {
   items.sort((a,b) => options.near_lat !== null
     ? distanceToCoastalLocation(options.near_lat,options.near_lon,a) - distanceToCoastalLocation(options.near_lat,options.near_lon,b)
     : scores.get(a.id) - scores.get(b.id) || Number(featured.has(b.id)) - Number(featured.has(a.id)) || a.name.localeCompare(b.name) || a.id.localeCompare(b.id))
-  return { total: items.length, items: items.slice(options.page_offset, options.page_offset + options.page_size), nations: [...new Set(catalogue.map(l => l.nation))].sort() }
+  return { total: items.length, items: items.slice(options.page_offset, options.page_offset + options.page_size), nations: [...new Set(catalogue.map(l => l.nation))].sort(), notices: noticesFor(options.query) }
 }
 
-export async function getLocation(id) {
+export async function getLocation(requestedId) {
+  const id = resolveLocationId(requestedId)
   if (hasDatabase()) {
     // Independent lookups run in parallel: three sequential round trips made detail loads take ~1.4 s.
     const [rows, bindings, classifications] = await Promise.all([
@@ -57,7 +63,7 @@ export async function getLocation(id) {
     const annual = classifications[0]
     return { ...row.metadata, id: row.id, name: row.name, area: row.area, nation: row.nation, latitude: row.latitude, longitude: row.longitude, waterType: row.water_type,
       ...(annual ? { classification: annual.classification, classificationYear: annual.year, source: annual.source_id } : {}),
-      marineModelSupported: row.water_type !== 'lake' && bindings.some(b => b.data_type === 'marine' && b.target.source.adapter === 'open_meteo_marine'), sources: publicBindings(bindings) }
+      marineModelSupported: !isInlandWater({ waterType: row.water_type }) && bindings.some(b => b.data_type === 'marine' && b.target.source.adapter === 'open_meteo_marine'), sources: publicBindings(bindings) }
   }
   const { COASTAL_LOCATIONS } = await localCatalogue()
   const location = COASTAL_LOCATIONS.find(l => l.id === id)

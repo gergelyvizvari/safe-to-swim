@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skozja",
       "ni": "Irlanda ta' Fuq"
+    },
+    "notDesignatedTitle": "{name} mhuwiex sit tal-għawm magħżul.",
+    "notDesignated": {
+      "protected": "Hija żona naturali protetta mingħajr monitoraġġ tal-kwalità tal-ilma u mingħajr bagnini. L-għawm mhuwiex rakkomandat; agħżel sit tal-għawm uffiċjali fil-qrib."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Data ġdida tat-temp mhix disponibbli.",
     "futureWarnings": "Twissijiet u kampjuni uffiċjali attwali ma jistabbilixxux kundizzjonijiet f'dan il-ħin futur.",
     "warningsLoading": "L-osservazzjonijiet uffiċjali għadhom qed jitgħabbew.",
-    "warningsUnknown": "Ebda kopertura attwali ta' twissijiet ta' maltemp ma ġiet ikkonfermata għal din iż-żona tal-għawm."
+    "warningsUnknown": "Ebda kopertura attwali ta' twissijiet ta' maltemp ma ġiet ikkonfermata għal din iż-żona tal-għawm.",
+    "riverLabel": "Għawm fix-xmara · evidenza u limiti",
+    "riverFlow": "Il-kurrent, il-livell tal-ilma u l-oġġetti f’wiċċ l-ilma ma jiġux evalwati. Għum biss ġewwa ż-żona tal-għawm immarkata."
   },
   "timeline": {
     "eyebrow": "Kundizzjonijiet siegħa b'siegħa",
@@ -536,7 +542,9 @@
     "title": "Iċċekkja l-kundizzjonijiet tal-lag fuq il-post.",
     "description": "Iċċekkja l-kundizzjonijiet lokali qabel tidħol. L-osservazzjonijiet uffiċjali tal-lag jintwerew separatament bis-sors u d-data; ma jipprovdux rakkomandazzjoni għall-għawm.",
     "forecast": "Tbassir tat-temp",
-    "air": "Temperatura tal-arja"
+    "air": "Temperatura tal-arja",
+    "river": "Xmara",
+    "riverLabel": "Sit tal-għawm fix-xmara"
   },
   "balaton": {
     "title": "Balaton · osservazzjonijiet uffiċjali",
@@ -635,6 +643,27 @@
     "remove": "Neħħi {name} mill-favoriti",
     "empty": "Għad m’hemmx favoriti. Issejvja post għall-għawm bil-buttuna tal-istilla.",
     "saveFailed": "Il-favoriti ma setgħux jiġu ssejvjati f’dan il-brawżer. Il-bidliet jinżammu biss għal din is-sessjoni."
+  },
+  "suggestPlace": {
+    "trigger": "Hemm post nieqes? Issuġġerih",
+    "title": "Issuġġerixxi post nieqes",
+    "intro": "Nuru biss żoni uffiċjali tal-għawm. Għidilna liema waħda nieqsa u nivverifikawha.",
+    "place": "Isem il-post",
+    "locality": "Lokalità jew żona",
+    "waterType": "Tip ta' ilma",
+    "types": {
+      "coastal": "Baħar",
+      "lake": "Lag",
+      "river": "Xmara",
+      "other": "Oħra"
+    },
+    "note": "Xi ħaġa oħra? (mhux obbligatorju)",
+    "email": "L-email tiegħek (mhux obbligatorja)",
+    "hint": "Żid l-email tiegħek jekk trid tweġiba.",
+    "send": "Ibgħat is-suġġeriment",
+    "success": "Grazzi! Se nivverifikaw jekk hix żona uffiċjali tal-għawm.",
+    "invalid": "Daħħal l-isem tal-post u l-lokalità (mill-inqas 2 karattri kull wieħed).",
+    "privacy": "Is-suġġeriment tiegħek jintbagħat lil Gergely permezz ta' Resend."
   },
   "app": {
     "forecastTab": "Tbassir",

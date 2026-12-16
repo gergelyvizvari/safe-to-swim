@@ -1,119 +1,35 @@
+import { isInlandWater } from './waterTypes.js'
 import { withShoreOrientation } from './shoreOrientations.js'
 import { EUROPEAN_BATHING_WATERS } from './europeanBathingWaters.generated.js'
 import { OFFICIAL_BATHING_WATERS } from './bathingWaters.generated.js'
+import { getLocationNameRecord } from './locationNames.js'
+import { DEFAULT_LOCATION_ID, resolveLocationId } from './locationAliases.js'
 
-export const FEATURED_LOCATIONS = [
-  {
-    id: 'brighton',
-    name: 'Brighton Beach',
-    area: 'East Sussex',
-    nation: 'England',
-    latitude: 50.8159,
-    longitude: -0.1287,
-    seaBearing: 180,
-    hasDetailedMap: true,
-    rnliUrl: 'https://rnli.org/find-my-nearest/lifeguarded-beaches/brighton-beach',
-  },
-  {
-    id: 'bournemouth',
-    name: 'Bournemouth Beach',
-    area: 'Dorset',
-    nation: 'England',
-    latitude: 50.7158683,
-    longitude: -1.8748905,
-    seaBearing: 180,
-  },
-  {
-    id: 'fistral',
-    name: 'Fistral Beach',
-    area: 'Cornwall',
-    nation: 'England',
-    latitude: 50.4182891,
-    longitude: -5.1003122,
-    seaBearing: 285,
-  },
-  {
-    id: 'blackpool',
-    name: 'Blackpool Beach',
-    area: 'Lancashire',
-    nation: 'England',
-    latitude: 53.8109345,
-    longitude: -3.0574227,
-    seaBearing: 280,
-  },
-  {
-    id: 'scarborough-south',
-    name: 'Scarborough South Bay',
-    area: 'North Yorkshire',
-    nation: 'England',
-    latitude: 54.2787,
-    longitude: -0.3942,
-    seaBearing: 120,
-  },
-  {
-    id: 'whitley-bay',
-    name: 'Whitley Bay',
-    area: 'Tyne and Wear',
-    nation: 'England',
-    latitude: 55.0503922,
-    longitude: -1.4482486,
-    seaBearing: 90,
-  },
-  {
-    id: 'llandudno-north',
-    name: 'Llandudno North Shore',
-    area: 'Conwy',
-    nation: 'Wales',
-    latitude: 53.3259593,
-    longitude: -3.8274791,
-    seaBearing: 15,
-  },
-  {
-    id: 'tenby-north',
-    name: 'Tenby North Beach',
-    area: 'Pembrokeshire',
-    nation: 'Wales',
-    latitude: 51.6758859,
-    longitude: -4.7013816,
-    seaBearing: 45,
-  },
-  {
-    id: 'st-andrews-west',
-    name: 'St Andrews West Sands',
-    area: 'Fife',
-    nation: 'Scotland',
-    latitude: 56.3473407,
-    longitude: -2.8050703,
-    seaBearing: 45,
-  },
-  {
-    id: 'portobello',
-    name: 'Portobello Beach',
-    area: 'Edinburgh',
-    nation: 'Scotland',
-    latitude: 55.9558065,
-    longitude: -3.1100734,
-    seaBearing: 30,
-  },
-  {
-    id: 'aberdeen',
-    name: 'Aberdeen Beach',
-    area: 'Aberdeen',
-    nation: 'Scotland',
-    latitude: 57.1586697,
-    longitude: -2.0780436,
-    seaBearing: 90,
-  },
-  {
-    id: 'portrush-east',
-    name: 'Portrush East Strand',
-    area: 'County Antrim',
-    nation: 'Northern Ireland',
-    latitude: 55.2065203,
-    longitude: -6.6133153,
-    seaBearing: 15,
-  },
-]
+// Curated extras for the featured beaches, keyed by official id. The names the
+// beaches used to have here stay searchable as aliases.
+const FEATURED_EXTRAS = {
+  'ea-ukj2100-14950': { legacyName: 'Brighton Beach', hasDetailedMap: true, rnliUrl: 'https://rnli.org/find-my-nearest/lifeguarded-beaches/brighton-beach' },
+  'ea-ukk2101-19100': { legacyName: 'Bournemouth Beach' },
+  'ea-ukk3106-32200': { legacyName: 'Fistral Beach' },
+  'ea-ukd4200-42300': { legacyName: 'Blackpool Beach' },
+  'ea-uke2206-07400': { legacyName: 'Scarborough South Bay' },
+  'ea-ukc2203-04800': { legacyName: 'Whitley Bay' },
+  'nrw-ukl1301-40300': { legacyName: 'Llandudno North Shore' },
+  'nrw-ukl1403-38100': { legacyName: 'Tenby North Beach' },
+  'sepa-9316': { legacyName: 'St Andrews West Sands' },
+  'sepa-4593': { legacyName: 'Portobello Beach' },
+  'sepa-233616': { legacyName: 'Aberdeen Beach' },
+  'daera-30047': { legacyName: 'Portrush East Strand' },
+}
+
+function withFeaturedExtras(location) {
+  const extras = FEATURED_EXTRAS[location.id]
+  if (!extras) return location
+  const { legacyName, ...rest } = extras
+  const record = getLocationNameRecord(location)
+  const aliases = record?.aliases ?? []
+  return { ...location, ...rest, nameRecord: { ...(record ?? { nativeLanguage: 'en', names: {} }), aliases: aliases.includes(legacyName) || legacyName === location.name ? aliases : [...aliases, legacyName] } }
+}
 
 const INLAND_BATHING_WATER_IDS = new Set([
   'sepa-200305', // Dores, Loch Ness
@@ -127,15 +43,18 @@ export const OFFICIAL_LOCATIONS = OFFICIAL_BATHING_WATERS.map((location) => ({
   // SEPA lists this Loch Ness bathing site only as Dores.
   name: location.id === 'sepa-200305' ? 'Loch Ness – Dores' : location.name,
   waterType: INLAND_BATHING_WATER_IDS.has(location.id) ? 'lake' : (location.waterType ?? 'coastal'),
-  marineModelSupported: location.waterType !== 'lake' && !INLAND_BATHING_WATER_IDS.has(location.id),
+  marineModelSupported: !isInlandWater(location) && !INLAND_BATHING_WATER_IDS.has(location.id),
 }))
 
-export const COASTAL_LOCATIONS = [...FEATURED_LOCATIONS, ...OFFICIAL_LOCATIONS, ...EUROPEAN_BATHING_WATERS].map(location => withShoreOrientation(location))
+export const COASTAL_LOCATIONS = [...OFFICIAL_LOCATIONS, ...EUROPEAN_BATHING_WATERS].map(location => withShoreOrientation(withFeaturedExtras(location)))
 
-export const DEFAULT_LOCATION = COASTAL_LOCATIONS[0]
+export const FEATURED_LOCATIONS = Object.keys(FEATURED_EXTRAS).map(id => COASTAL_LOCATIONS.find(location => location.id === id))
+
+export const DEFAULT_LOCATION = COASTAL_LOCATIONS.find(location => location.id === DEFAULT_LOCATION_ID)
 
 export function findCoastalLocation(locationId) {
-  return COASTAL_LOCATIONS.find((location) => location.id === locationId) ?? DEFAULT_LOCATION
+  const id = resolveLocationId(locationId)
+  return COASTAL_LOCATIONS.find((location) => location.id === id) ?? DEFAULT_LOCATION
 }
 
 export function findNearestCoastalLocation(latitude, longitude) {

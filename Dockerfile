@@ -8,6 +8,8 @@ COPY api ./api
 COPY server ./server
 COPY shared ./shared
 COPY public/data ./public/data
+COPY supabase/migrations ./supabase/migrations
+COPY supabase/imports ./supabase/imports
 # One-off migration helper: copies the catalogue from Supabase into this stack's database.
 COPY scripts/copy-database.mjs ./scripts/copy-database.mjs
 ENV PORT=8080

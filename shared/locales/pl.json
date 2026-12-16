@@ -65,6 +65,10 @@
       "wales": "Walia",
       "scotland": "Szkocja",
       "ni": "Irlandia Północna"
+    },
+    "notDesignatedTitle": "{name} nie jest wyznaczonym kąpieliskiem.",
+    "notDesignated": {
+      "protected": "To chroniony obszar przyrodniczy bez kontroli jakości wody i ratowników. Kąpiel nie jest zalecana; wybierz pobliskie oficjalne kąpielisko."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Aktualne dane pogodowe są niedostępne.",
     "futureWarnings": "Aktualne oficjalne ostrzeżenia i próbki nie ustalają warunków w tym przyszłym czasie.",
     "warningsLoading": "Oficjalne obserwacje nadal się wczytują.",
-    "warningsUnknown": "Nie potwierdzono aktualnego zasięgu ostrzeżeń burzowych dla tego kąpieliska."
+    "warningsUnknown": "Nie potwierdzono aktualnego zasięgu ostrzeżeń burzowych dla tego kąpieliska.",
+    "riverLabel": "Pływanie w rzece · dane i ograniczenia",
+    "riverFlow": "Nurt, poziom wody i pływające przedmioty nie są oceniane. Pływaj tylko w oznaczonej strefie kąpieliska."
   },
   "timeline": {
     "eyebrow": "Warunki godzina po godzinie",
@@ -536,7 +542,9 @@
     "title": "Sprawdź warunki jeziora na miejscu.",
     "description": "Przed wejściem sprawdź lokalne warunki. Oficjalne obserwacje jeziora są pokazywane oddzielnie ze źródłem i datą; nie stanowią zalecenia kąpieli.",
     "forecast": "Prognoza pogody",
-    "air": "Temperatura powietrza"
+    "air": "Temperatura powietrza",
+    "river": "Rzeka",
+    "riverLabel": "Kąpielisko rzeczne"
   },
   "balaton": {
     "title": "Balaton · oficjalne obserwacje",
@@ -635,6 +643,27 @@
     "remove": "Usuń {name} z ulubionych",
     "empty": "Nie masz jeszcze ulubionych miejsc. Zapisz kąpielisko przyciskiem z gwiazdką.",
     "saveFailed": "Nie udało się zapisać ulubionych w tej przeglądarce. Zmiany pozostają tylko w tej sesji."
+  },
+  "suggestPlace": {
+    "trigger": "Brakuje miejsca? Zaproponuj je",
+    "title": "Zaproponuj brakujące miejsce",
+    "intro": "Pokazujemy tylko oficjalne kąpieliska. Napisz, którego brakuje, a sprawdzimy to.",
+    "place": "Nazwa miejsca",
+    "locality": "Miejscowość lub okolica",
+    "waterType": "Rodzaj wody",
+    "types": {
+      "coastal": "Morze",
+      "lake": "Jezioro",
+      "river": "Rzeka",
+      "other": "Inne"
+    },
+    "note": "Coś jeszcze? (opcjonalnie)",
+    "email": "Twój e-mail (opcjonalnie)",
+    "hint": "Podaj e-mail, jeśli chcesz otrzymać odpowiedź.",
+    "send": "Wyślij propozycję",
+    "success": "Dziękujemy! Sprawdzimy, czy to oficjalne kąpielisko.",
+    "invalid": "Podaj nazwę miejsca i miejscowość (co najmniej 2 znaki każde).",
+    "privacy": "Twoja propozycja zostanie przekazana Gergelyowi przez Resend."
   },
   "app": {
     "forecastTab": "Prognoza",

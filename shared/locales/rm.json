@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Scozia",
       "ni": "Irlanda dal Nord"
+    },
+    "notDesignatedTitle": "{name} n’è betg in lieu da bogn designà.",
+    "notDesignated": {
+      "protected": "I sa tracta d’in territori natiral protegì senza controlla da la qualitad da l’aua e senza salvaders. I na vegn betg recumandà da far bogn; tscherna in lieu da bogn uffizial en la vischinanza."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Datas novas da l'aura n'èn betg disponiblas.",
     "futureWarnings": "Avertiments e provas uffizials actuals na determineschan betg las cundiziuns a quest temp futur.",
     "warningsLoading": "Observaziuns uffizialas vegnan anc chargiadas.",
-    "warningsUnknown": "Nagina cuverta actuala d'avertiments da tempesta è confermada per questa zona da far bogn."
+    "warningsUnknown": "Nagina cuverta actuala d'avertiments da tempesta è confermada per questa zona da far bogn.",
+    "riverLabel": "Nudar en il flum · datas e limitas",
+    "riverFlow": "Il current, il nivel da l’aua ed ils objects che nodan na vegnan betg valitads. Nuda mo entaifer la zona da bogn marcada."
   },
   "timeline": {
     "eyebrow": "Cundiziuns per ura",
@@ -536,7 +542,9 @@
     "title": "Controllescha las cundiziuns dal lai al lieu.",
     "description": "Controllescha las cundiziuns localas avant d'entrar. Observaziuns uffizialas dal lai vegnan mussadas separadamain cun funtauna e data; ellas na dattan nagina recumandaziun da nudar.",
     "forecast": "Prognosa da l'aura",
-    "air": "Temperatura da l'ajer"
+    "air": "Temperatura da l'ajer",
+    "river": "Flum",
+    "riverLabel": "Lieu da bogn al flum"
   },
   "balaton": {
     "title": "Balaton · observaziuns uffizialas",
@@ -635,6 +643,27 @@
     "remove": "Allontanar {name} dals favurits",
     "empty": "Anc nagins favurits. Memorisescha in lieu da far bogn cun il buttun da staila.",
     "saveFailed": "Ils favurits n’han betg pudì vegnir memorisads en quest navigatur. Las midadas restan mo per questa sessiun."
+  },
+  "suggestPlace": {
+    "trigger": "Manca in lieu? Propona el",
+    "title": "Proponer in lieu che manca",
+    "intro": "Nus mussain mo lieus da bogn uffizials. Di a nus tge che manca e nus controllain.",
+    "place": "Num dal lieu",
+    "locality": "Lieu u regiun",
+    "waterType": "Tip d'aua",
+    "types": {
+      "coastal": "Mar",
+      "lake": "Lai",
+      "river": "Flum",
+      "other": "Auter"
+    },
+    "note": "Insatge auter? (facultativ)",
+    "email": "Tia e-mail (facultativ)",
+    "hint": "Inditgescha tia e-mail sche ti vuls ina resposta.",
+    "send": "Trametter la proposta",
+    "success": "Grazia! Nus controllain sch'i sa tracta d'in lieu da bogn uffizial.",
+    "invalid": "Endatescha il num dal lieu e la vischnanca (mintgamai almain 2 caracters).",
+    "privacy": "Tia proposta vegn tramessa a Gergely via Resend."
   },
   "app": {
     "forecastTab": "Prognosa",

@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Šotimaa",
       "ni": "Põhja-Iirimaa"
+    },
+    "notDesignatedTitle": "{name} ei ole määratud supluskoht.",
+    "notDesignated": {
+      "protected": "See on kaitstud loodusala, kus vee kvaliteeti ei jälgita ja vetelpäästjaid pole. Ujumine ei ole soovitatav; vali lähedal asuv ametlik supluskoht."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Värsked ilmaandmed pole saadaval.",
     "futureWarnings": "Praegused ametlikud hoiatused ja proovid ei kinnita olusid sel tulevasel ajal.",
     "warningsLoading": "Ametlikke vaatlusi alles laaditakse.",
-    "warningsUnknown": "Selle suplusala jaoks pole kinnitatud värsket tormihoiatuste katvust."
+    "warningsUnknown": "Selle suplusala jaoks pole kinnitatud värsket tormihoiatuste katvust.",
+    "riverLabel": "Ujumine jões · andmed ja piirangud",
+    "riverFlow": "Hoovust, veetaset ja ujuvaid esemeid ei hinnata. Uju ainult tähistatud supluspiirkonnas."
   },
   "timeline": {
     "eyebrow": "Olud tundide kaupa",
@@ -536,7 +542,9 @@
     "title": "Kontrolli järveolusid kohapeal.",
     "description": "Enne vette minekut kontrolli kohalikke olusid. Ametlikud järvevaatlused kuvatakse eraldi koos allika ja kuupäevaga; need ei anna ujumissoovitust.",
     "forecast": "Ilmaprognoos",
-    "air": "Õhutemperatuur"
+    "air": "Õhutemperatuur",
+    "river": "Jõgi",
+    "riverLabel": "Jõe supluskoht"
   },
   "balaton": {
     "title": "Balaton · ametlikud vaatlused",
@@ -635,6 +643,27 @@
     "remove": "Eemalda {name} lemmikutest",
     "empty": "Lemmikuid veel pole. Salvesta supluskoht tähenupuga.",
     "saveFailed": "Lemmikuid ei saanud sellesse brauserisse salvestada. Muudatused säilivad ainult selle seansi jooksul."
+  },
+  "suggestPlace": {
+    "trigger": "Koht on puudu? Soovita seda",
+    "title": "Soovita puuduvat kohta",
+    "intro": "Näitame ainult ametlikke supluskohti. Anna teada, mis on puudu, ja me kontrollime.",
+    "place": "Koha nimi",
+    "locality": "Asula või piirkond",
+    "waterType": "Veekogu tüüp",
+    "types": {
+      "coastal": "Meri",
+      "lake": "Järv",
+      "river": "Jõgi",
+      "other": "Muu"
+    },
+    "note": "Midagi veel? (valikuline)",
+    "email": "Sinu e-post (valikuline)",
+    "hint": "Lisa e-post, kui soovid vastust.",
+    "send": "Saada soovitus",
+    "success": "Aitäh! Kontrollime, kas see on ametlik supluskoht.",
+    "invalid": "Sisesta koha nimi ja asula (kumbki vähemalt 2 märki).",
+    "privacy": "Sinu soovitus edastatakse Gergelyle Resendi kaudu."
   },
   "app": {
     "forecastTab": "Prognoos",

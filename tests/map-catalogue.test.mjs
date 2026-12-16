@@ -8,7 +8,7 @@ test('map index includes the complete catalogue, with no search-page truncation'
   assert.ok(items.length > 21000)
   assert.equal(new Set(items.map(item => item.id)).size, items.length)
   assert.ok(items.every(item => Number.isFinite(item.latitude) && Number.isFinite(item.longitude)))
-  assert.ok(items.some(item => item.id === 'brighton'))
+  assert.ok(items.some(item => item.id === 'ea-ukj2100-14950'))
   assert.equal(await getMapCatalogue(), items)
 })
 

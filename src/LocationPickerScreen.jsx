@@ -1,9 +1,12 @@
+import NotDesignatedNotice from './NotDesignatedNotice.jsx'
+import { WATER_TYPES } from '../shared/waterTypes.js'
 import FavouriteButton from './FavouriteButton.jsx'
 import { useFavourites } from './FavouritesContext.js'
 import { filterFavourites } from '../shared/favourites.js'
 import { locationDisplayName } from '../shared/locationNames.js'
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
-import { Check, List, LocateFixed, Map, Star, Search, Waves, X } from 'lucide-react'
+import { Check, List, LocateFixed, Map, MapPinPlus, Star, Search, Waves, X } from 'lucide-react'
+import { SuggestPlaceForm } from './SuggestPlaceForm.jsx'
 import { useCatalogue } from './useCatalogue.js'
 import { catalogueMessages } from '../shared/catalogueMessages.js'
 
@@ -45,6 +48,10 @@ export function LocationPickerScreen({ location, userPosition, onClose, onSelect
   const dialogRef = useRef(null)
   const [country, setCountry] = useState('')
   const [offset, setOffset] = useState(0)
+  const [suggesting, setSuggesting] = useState(false)
+  // While the suggestion form is open it owns Escape and the focus trap.
+  const suggestingRef = useRef(false)
+  useEffect(() => { suggestingRef.current = suggesting }, [suggesting])
   const normalizedSearch = search.trim()
   const copy = catalogueMessages(locale.split('-')[0])
   const result = useCatalogue({ q: search, kind: waterType, country, offset, limit: MAX_SEARCH_RESULTS })
@@ -61,6 +68,7 @@ export function LocationPickerScreen({ location, userPosition, onClose, onSelect
     searchRef.current?.focus()
 
     const handleKeyDown = (event) => {
+      if (suggestingRef.current) return
       if (event.key === 'Escape') {
         event.preventDefault()
         onCloseRef.current()
@@ -119,7 +127,7 @@ export function LocationPickerScreen({ location, userPosition, onClose, onSelect
         </div>
 
         <div className="nation-filters" role="group" aria-label={t('lake.filter')}>
-          {['all', 'coastal', 'lake'].map((type) => <button key={type} type="button" className={waterType === type ? 'is-active' : ''} aria-pressed={waterType === type} onClick={() => { setWaterType(type); setOffset(0) }}>{t(`lake.${type}`)}</button>)}
+          {['all', ...WATER_TYPES].map((type) => <button key={type} type="button" className={waterType === type ? 'is-active' : ''} aria-pressed={waterType === type} onClick={() => { setWaterType(type); setOffset(0) }}>{t(`lake.${type}`)}</button>)}
         </div>
         <div className="location-search-controls">
         <label className="catalogue-country"><span className="sr-only">{copy.country}</span><select value={country} onChange={event => { setCountry(event.target.value); setOffset(0) }}><option value="">{copy.country}</option>{nations.map(nation => <option key={nation} value={nation}>{nation}</option>)}</select></label>
@@ -175,6 +183,7 @@ export function LocationPickerScreen({ location, userPosition, onClose, onSelect
               <div className="location-list-heading">
                 <h2 id="location-results-title">{t('locationPicker.results', { count: result.total })}</h2>
               </div>
+              {!result.loading && <NotDesignatedNotice notices={result.notices} t={t} />}
               {result.loading ? <p role="status">{copy.loading}</p> : result.error ? <p role="alert">{copy.error}</p> : visibleResults.length ? (
                 <div className="location-card-grid">
                   {visibleResults.map((item) => (
@@ -186,6 +195,7 @@ export function LocationPickerScreen({ location, userPosition, onClose, onSelect
                 {offset > 0 && <button type="button" onClick={() => setOffset(value => Math.max(0, value - MAX_SEARCH_RESULTS))}>{copy.previous}</button>}
                 {offset + MAX_SEARCH_RESULTS < result.total && <button type="button" onClick={() => setOffset(value => value + MAX_SEARCH_RESULTS)}>{copy.more}</button>}
               </div>
+              <button className="suggest-place-trigger" type="button" onClick={() => setSuggesting(true)}><MapPinPlus size={17} />{t('suggestPlace.trigger')}</button>
             </section>
           ) : (
             <>
@@ -205,10 +215,12 @@ export function LocationPickerScreen({ location, userPosition, onClose, onSelect
                   ))}
                 </div>
               </section>
+              <button className="suggest-place-trigger" type="button" onClick={() => setSuggesting(true)}><MapPinPlus size={17} />{t('suggestPlace.trigger')}</button>
             </>
           )}
         </div>
       </div>
+      {suggesting && <SuggestPlaceForm initialPlace={normalizedSearch} language={locale.split('-')[0]} onClose={() => setSuggesting(false)} t={t} />}
     </div>
   )
 }

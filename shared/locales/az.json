@@ -65,6 +65,10 @@
       "wales": "Uels",
       "scotland": "Şotlandiya",
       "ni": "Şimali İrlandiya"
+    },
+    "notDesignatedTitle": "{name} təyin edilmiş çimərlik yeri deyil.",
+    "notDesignated": {
+      "protected": "Bu, suyun keyfiyyətinə nəzarət və xilasedicilər olmayan qorunan təbii ərazidir. Orada çimmək tövsiyə edilmir; yaxınlıqdakı rəsmi çimərlik yerini seçin."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Yeni hava məlumatları əlçatan deyil.",
     "futureWarnings": "Cari rəsmi xəbərdarlıqlar və nümunələr bu gələcək vaxtın şəraitini müəyyən etmir.",
     "warningsLoading": "Rəsmi müşahidələr hələ yüklənir.",
-    "warningsUnknown": "Bu çimmə yeri üçün cari fırtına xəbərdarlığı əhatəsi təsdiqlənməyib."
+    "warningsUnknown": "Bu çimmə yeri üçün cari fırtına xəbərdarlığı əhatəsi təsdiqlənməyib.",
+    "riverLabel": "Çayda üzmə · məlumatlar və məhdudiyyətlər",
+    "riverFlow": "Axın, su səviyyəsi və üzən əşyalar qiymətləndirilmir. Yalnız işarələnmiş çimərlik zonasında üzün."
   },
   "timeline": {
     "eyebrow": "Saatbasaat şərait",
@@ -536,7 +542,9 @@
     "title": "Göl şəraitini yerində yoxla.",
     "description": "Girməzdən əvvəl yerli şəraiti yoxla. Rəsmi göl müşahidələri mənbə və tarixlə ayrıca göstərilir; üzmə tövsiyəsi vermir.",
     "forecast": "Hava proqnozu",
-    "air": "Havanın temperaturu"
+    "air": "Havanın temperaturu",
+    "river": "Çay",
+    "riverLabel": "Çayda çimərlik yeri"
   },
   "balaton": {
     "title": "Balaton · rəsmi müşahidələr",
@@ -635,6 +643,27 @@
     "remove": "{name} məkanını sevimlilərdən sil",
     "empty": "Hələ sevimli məkan yoxdur. Ulduz düyməsi ilə çimmə yerini yadda saxla.",
     "saveFailed": "Sevimlilər bu brauzerdə saxlanıla bilmədi. Dəyişikliklər yalnız bu sessiya ərzində qalır."
+  },
+  "suggestPlace": {
+    "trigger": "Bir yer çatışmır? Təklif edin",
+    "title": "Çatışmayan yeri təklif et",
+    "intro": "Yalnız rəsmi çimərlik yerlərini göstəririk. Hansının çatışmadığını bildirin, yoxlayacağıq.",
+    "place": "Yerin adı",
+    "locality": "Şəhər və ya ərazi",
+    "waterType": "Suyun növü",
+    "types": {
+      "coastal": "Dəniz",
+      "lake": "Göl",
+      "river": "Çay",
+      "other": "Digər"
+    },
+    "note": "Başqa nəsə? (istəyə bağlı)",
+    "email": "E-poçtunuz (istəyə bağlı)",
+    "hint": "Cavab istəyirsinizsə, e-poçtunuzu əlavə edin.",
+    "send": "Təklifi göndər",
+    "success": "Təşəkkürlər! Bunun rəsmi çimərlik yeri olub-olmadığını yoxlayacağıq.",
+    "invalid": "Yerin adını və şəhəri daxil edin (hər biri ən azı 2 simvol).",
+    "privacy": "Təklifiniz Resend vasitəsilə Gergelyə göndərilir."
   },
   "app": {
     "forecastTab": "Proqnoz",

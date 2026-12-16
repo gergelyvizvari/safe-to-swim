@@ -65,6 +65,10 @@
       "wales": "Galles",
       "scotland": "Scozia",
       "ni": "Irlanda del Nord"
+    },
+    "notDesignatedTitle": "{name} non è un sito di balneazione designato.",
+    "notDesignated": {
+      "protected": "È un’area naturale protetta senza controllo della qualità dell’acqua né bagnini. La balneazione è sconsigliata; scegli un sito di balneazione ufficiale vicino."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Dati meteo recenti non disponibili.",
     "futureWarnings": "Avvisi e campioni attuali non confermano le condizioni per questa ora futura.",
     "warningsLoading": "Caricamento delle osservazioni ufficiali.",
-    "warningsUnknown": "Nessuna copertura recente degli avvisi è confermata per questa zona di balneazione."
+    "warningsUnknown": "Nessuna copertura recente degli avvisi è confermata per questa zona di balneazione.",
+    "riverLabel": "Nuoto in fiume · dati e limiti",
+    "riverFlow": "Corrente, livello dell’acqua e detriti galleggianti non vengono valutati. Nuota solo nell’area di balneazione delimitata."
   },
   "timeline": {
     "eyebrow": "Condizioni ora per ora",
@@ -536,7 +542,9 @@
     "title": "Controlla le condizioni del lago sul posto.",
     "description": "Controlla le condizioni locali prima di entrare. Le misure ufficiali disponibili sono mostrate separatamente con fonte e data; non sono una raccomandazione di nuoto.",
     "forecast": "Previsioni meteo",
-    "air": "Temperatura dell’aria"
+    "air": "Temperatura dell’aria",
+    "river": "Fiume",
+    "riverLabel": "Sito di balneazione fluviale"
   },
   "balaton": {
     "title": "Balaton · misure ufficiali",
@@ -635,6 +643,27 @@
     "remove": "Rimuovi {name} dai preferiti",
     "empty": "Nessun preferito. Salva un luogo di balneazione con il pulsante a stella.",
     "saveFailed": "Impossibile salvare i preferiti in questo browser. Le modifiche restano solo per questa sessione."
+  },
+  "suggestPlace": {
+    "trigger": "Manca un luogo? Suggeriscilo",
+    "title": "Suggerisci un luogo mancante",
+    "intro": "Mostriamo solo acque di balneazione ufficiali. Segnalaci quella che manca e la verificheremo.",
+    "place": "Nome del luogo",
+    "locality": "Località o zona",
+    "waterType": "Tipo di acqua",
+    "types": {
+      "coastal": "Mare",
+      "lake": "Lago",
+      "river": "Fiume",
+      "other": "Altro"
+    },
+    "note": "Altro da aggiungere? (facoltativo)",
+    "email": "La tua email (facoltativa)",
+    "hint": "Lascia l'email se vuoi una risposta.",
+    "send": "Invia suggerimento",
+    "success": "Grazie! Verificheremo se è un'area di balneazione ufficiale.",
+    "invalid": "Inserisci il nome del luogo e la località (almeno 2 caratteri ciascuno).",
+    "privacy": "Il tuo suggerimento viene inoltrato a Gergely tramite Resend."
   },
   "app": {
     "forecastTab": "Previsioni",

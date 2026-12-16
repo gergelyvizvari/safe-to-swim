@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { AlertTriangle, ArrowUpRight, Flag, Info, LocateFixed, MapPin } from 'lucide-react'
+import { isInlandWater } from '../shared/waterTypes.js'
 
 const COAST_BOUNDS = L.latLngBounds(
   [50.8055, -0.205],
@@ -154,7 +155,7 @@ export function CoastSafetyMap({ safety, current, modelPoint, location, language
   const containerRef = useRef(null)
   const mapRef = useRef(null)
   const [layers, setLayers] = useState({ zones: true, hazards: true, incidents: false })
-  const inland = location.waterType === 'lake' || location.marineModelSupported === false
+  const inland = isInlandWater(location) || location.marineModelSupported === false
   const hasDetailedMap = !inland && location.hasDetailedMap === true
   const title = t(inland ? 'map.locationTitle' : 'map.title')
   const resolvedModelPoint = useMemo(() => (

@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Schotland",
       "ni": "Noord-Ierland"
+    },
+    "notDesignatedTitle": "{name} is geen aangewezen zwemlocatie.",
+    "notDesignated": {
+      "protected": "Het is een beschermd natuurgebied zonder controle op waterkwaliteit en zonder toezicht. Zwemmen wordt afgeraden; kies een officiële zwemlocatie in de buurt."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Actuele weergegevens zijn niet beschikbaar.",
     "futureWarnings": "Huidige officiële waarschuwingen en monsters stellen de omstandigheden op dit toekomstige tijdstip niet vast.",
     "warningsLoading": "Officiële waarnemingen worden nog geladen.",
-    "warningsUnknown": "Er is geen actuele dekking van stormwaarschuwingen bevestigd voor dit zwemgebied."
+    "warningsUnknown": "Er is geen actuele dekking van stormwaarschuwingen bevestigd voor dit zwemgebied.",
+    "riverLabel": "Zwemmen in de rivier · gegevens en grenzen",
+    "riverFlow": "Stroming, waterstand en drijvend afval worden niet beoordeeld. Zwem alleen binnen het gemarkeerde zwemgebied."
   },
   "timeline": {
     "eyebrow": "Omstandigheden per uur",
@@ -536,7 +542,9 @@
     "title": "Controleer de omstandigheden bij het meer ter plaatse.",
     "description": "Controleer de lokale omstandigheden voordat je het water ingaat. Eventuele officiële waarnemingen van het meer worden apart getoond met bron en datum; ze geven geen zwemadvies.",
     "forecast": "Weersverwachting",
-    "air": "Luchttemperatuur"
+    "air": "Luchttemperatuur",
+    "river": "Rivier",
+    "riverLabel": "Zwemplek in rivier"
   },
   "balaton": {
     "title": "Balaton · officiële waarnemingen",
@@ -635,6 +643,27 @@
     "remove": "{name} verwijderen uit favorieten",
     "empty": "Nog geen favorieten. Bewaar een zwemlocatie met de sterknop.",
     "saveFailed": "De favorieten konden niet in deze browser worden opgeslagen. Wijzigingen blijven alleen tijdens deze sessie bewaard."
+  },
+  "suggestPlace": {
+    "trigger": "Mis je een plek? Stel hem voor",
+    "title": "Ontbrekende plek voorstellen",
+    "intro": "We tonen alleen officiële zwemlocaties. Laat ons weten welke ontbreekt, dan controleren we het.",
+    "place": "Naam van de plek",
+    "locality": "Plaats of gebied",
+    "waterType": "Soort water",
+    "types": {
+      "coastal": "Zee",
+      "lake": "Meer",
+      "river": "Rivier",
+      "other": "Anders"
+    },
+    "note": "Nog iets? (optioneel)",
+    "email": "Je e-mail (optioneel)",
+    "hint": "Vul je e-mail in als je een antwoord wilt.",
+    "send": "Voorstel versturen",
+    "success": "Bedankt! We controleren of het een officiële zwemlocatie is.",
+    "invalid": "Vul de naam van de plek en de plaats in (elk minstens 2 tekens).",
+    "privacy": "Je voorstel wordt via Resend doorgestuurd naar Gergely."
   },
   "app": {
     "forecastTab": "Verwachting",

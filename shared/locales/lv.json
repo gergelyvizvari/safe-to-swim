@@ -65,6 +65,10 @@
       "wales": "Velsa",
       "scotland": "Skotija",
       "ni": "Ziemeļīrija"
+    },
+    "notDesignatedTitle": "{name} nav noteikta peldvieta.",
+    "notDesignated": {
+      "protected": "Tā ir aizsargājama dabas teritorija bez ūdens kvalitātes uzraudzības un glābējiem. Peldēties nav ieteicams; izvēlieties tuvumā esošu oficiālu peldvietu."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Svaigi laikapstākļu dati nav pieejami.",
     "futureWarnings": "Pašreizējie oficiālie brīdinājumi un paraugi nenosaka apstākļus šajā nākotnes laikā.",
     "warningsLoading": "Oficiālie novērojumi vēl tiek ielādēti.",
-    "warningsUnknown": "Šai peldvietai nav apstiprināts aktuāls vētras brīdinājumu pārklājums."
+    "warningsUnknown": "Šai peldvietai nav apstiprināts aktuāls vētras brīdinājumu pārklājums.",
+    "riverLabel": "Peldēšana upē · dati un ierobežojumi",
+    "riverFlow": "Straume, ūdens līmenis un peldoši priekšmeti netiek vērtēti. Peldiet tikai marķētajā peldzonā."
   },
   "timeline": {
     "eyebrow": "Apstākļi pa stundām",
@@ -536,7 +542,9 @@
     "title": "Pārbaudi ezera apstākļus uz vietas.",
     "description": "Pirms ieiešanas pārbaudi vietējos apstākļus. Oficiālie ezera novērojumi tiek rādīti atsevišķi ar avotu un datumu; tie nesniedz peldēšanas ieteikumu.",
     "forecast": "Laikapstākļu prognoze",
-    "air": "Gaisa temperatūra"
+    "air": "Gaisa temperatūra",
+    "river": "Upe",
+    "riverLabel": "Peldvieta upē"
   },
   "balaton": {
     "title": "Balaton · oficiālie novērojumi",
@@ -635,6 +643,27 @@
     "remove": "Noņemt {name} no izlases",
     "empty": "Izlasē vēl nav vietu. Saglabā peldvietu ar zvaigznītes pogu.",
     "saveFailed": "Izlasi neizdevās saglabāt šajā pārlūkā. Izmaiņas saglabāsies tikai šajā sesijā."
+  },
+  "suggestPlace": {
+    "trigger": "Trūkst vietas? Iesaki to",
+    "title": "Ieteikt trūkstošu vietu",
+    "intro": "Mēs rādām tikai oficiālas peldvietas. Pastāsti, kuras trūkst, un mēs pārbaudīsim.",
+    "place": "Vietas nosaukums",
+    "locality": "Apdzīvota vieta vai apkaime",
+    "waterType": "Ūdens veids",
+    "types": {
+      "coastal": "Jūra",
+      "lake": "Ezers",
+      "river": "Upe",
+      "other": "Cits"
+    },
+    "note": "Vēl kaut kas? (neobligāti)",
+    "email": "Tavs e-pasts (neobligāti)",
+    "hint": "Pievieno e-pastu, ja vēlies atbildi.",
+    "send": "Sūtīt ieteikumu",
+    "success": "Paldies! Pārbaudīsim, vai tā ir oficiāla peldvieta.",
+    "invalid": "Ievadi vietas nosaukumu un apdzīvoto vietu (katrā vismaz 2 rakstzīmes).",
+    "privacy": "Tavs ieteikums tiek pārsūtīts Gergelijam ar Resend starpniecību."
   },
   "app": {
     "forecastTab": "Prognoze",

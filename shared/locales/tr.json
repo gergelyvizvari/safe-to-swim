@@ -65,6 +65,10 @@
       "wales": "Galler",
       "scotland": "İskoçya",
       "ni": "Kuzey İrlanda"
+    },
+    "notDesignatedTitle": "{name} belirlenmiş bir yüzme alanı değildir.",
+    "notDesignated": {
+      "protected": "Su kalitesi izlemesi ve cankurtaranı olmayan korunan bir doğa alanıdır. Orada yüzmek önerilmez; yakındaki resmî bir yüzme alanını seçin."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Yeni hava verileri kullanılamıyor.",
     "futureWarnings": "Mevcut resmî uyarılar ve numuneler gelecekteki bu saatin koşullarını belirlemez.",
     "warningsLoading": "Resmî gözlemler hâlâ yükleniyor.",
-    "warningsUnknown": "Bu yüzme alanı için güncel fırtına uyarısı kapsamı doğrulanmadı."
+    "warningsUnknown": "Bu yüzme alanı için güncel fırtına uyarısı kapsamı doğrulanmadı.",
+    "riverLabel": "Nehirde yüzme · veriler ve sınırlar",
+    "riverFlow": "Akıntı, su seviyesi ve yüzen nesneler değerlendirilmez. Yalnızca işaretli yüzme alanında yüzün."
   },
   "timeline": {
     "eyebrow": "Saat saat koşullar",
@@ -536,7 +542,9 @@
     "title": "Göl koşullarını yerinde kontrol et.",
     "description": "Girmeden önce yerel koşulları kontrol et. Resmî göl gözlemleri kaynak ve tarihleriyle ayrı gösterilir; yüzme önerisi sunmazlar.",
     "forecast": "Hava tahmini",
-    "air": "Hava sıcaklığı"
+    "air": "Hava sıcaklığı",
+    "river": "Nehir",
+    "riverLabel": "Nehir yüzme alanı"
   },
   "balaton": {
     "title": "Balaton · resmî gözlemler",
@@ -635,6 +643,27 @@
     "remove": "{name} konumunu favorilerden kaldır",
     "empty": "Henüz favori yok. Yıldız düğmesiyle bir yüzme yeri kaydet.",
     "saveFailed": "Favoriler bu tarayıcıda kaydedilemedi. Değişiklikler yalnızca bu oturum boyunca korunur."
+  },
+  "suggestPlace": {
+    "trigger": "Bir yer mi eksik? Öner",
+    "title": "Eksik bir yer öner",
+    "intro": "Yalnızca resmî yüzme alanlarını gösteriyoruz. Eksik olanı bize bildirin, kontrol edelim.",
+    "place": "Yerin adı",
+    "locality": "Şehir veya bölge",
+    "waterType": "Su türü",
+    "types": {
+      "coastal": "Deniz",
+      "lake": "Göl",
+      "river": "Nehir",
+      "other": "Diğer"
+    },
+    "note": "Başka bir şey? (isteğe bağlı)",
+    "email": "E-postanız (isteğe bağlı)",
+    "hint": "Yanıt almak isterseniz e-postanızı ekleyin.",
+    "send": "Öneriyi gönder",
+    "success": "Teşekkürler! Resmî bir yüzme alanı olup olmadığını kontrol edeceğiz.",
+    "invalid": "Yerin adını ve şehri girin (her biri en az 2 karakter).",
+    "privacy": "Öneriniz Resend aracılığıyla Gergely'ye iletilir."
   },
   "app": {
     "forecastTab": "Tahmin",

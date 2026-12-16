@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Schottland",
       "ni": "Nordirland"
+    },
+    "notDesignatedTitle": "{name} ass keng ausgewise Schwammplaz.",
+    "notDesignated": {
+      "protected": "Et ass e geschützt Naturgebitt ouni Kontroll vun der Waasserqualitéit an ouni Rettungsschwëmmer. Vum Schwammen gëtt ofgeroden; wiel eng offiziell Schwammplaz an der Géigend."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Frësch Wiederdate sinn net disponibel.",
     "futureWarnings": "Aktuell offiziell Warnungen a Prouwe bestëmmen net d'Bedéngungen zu dëser zukünfteger Zäit.",
     "warningsLoading": "Offiziell Observatioune ginn nach gelueden.",
-    "warningsUnknown": "Keng aktuell Ofdeckung vu Stuermwarnunge fir dëse Buedberäich bestätegt."
+    "warningsUnknown": "Keng aktuell Ofdeckung vu Stuermwarnunge fir dëse Buedberäich bestätegt.",
+    "riverLabel": "Schwammen am Floss · Donnéeën a Grenzen",
+    "riverFlow": "Stréimung, Waasserstand a Schwemmgutt ginn net bewäert. Schwamm nëmmen am markéierte Schwammberäich."
   },
   "timeline": {
     "eyebrow": "Bedéngunge pro Stonn",
@@ -536,7 +542,9 @@
     "title": "Kontrolléier d'Séibedéngungen op der Plaz.",
     "description": "Kontrolléier lokal Bedéngungen, ier s du eragees. Offiziell Séiobservatioune gi separat mat Quell an Datum gewisen; si gi keng Schwammrecommandatioun.",
     "forecast": "Wiederprognos",
-    "air": "Lofttemperatur"
+    "air": "Lofttemperatur",
+    "river": "Floss",
+    "riverLabel": "Schwammplaz um Floss"
   },
   "balaton": {
     "title": "Balaton · offiziell Observatiounen",
@@ -635,6 +643,27 @@
     "remove": "{name} aus de Favoritten ewechhuelen",
     "empty": "Nach keng Favoritten. Späicher eng Buedplaz mam Stäreknäppchen.",
     "saveFailed": "D’Favoritte konnten an dësem Browser net gespäichert ginn. Ännerunge bleiwen nëmme fir dës Sëtzung erhalen."
+  },
+  "suggestPlace": {
+    "trigger": "Feelt eng Plaz? Proposéier se",
+    "title": "Eng feelend Plaz proposéieren",
+    "intro": "Mir weisen nëmmen offiziell Schwammplazen. Sot eis, wéi eng feelt, a mir kucken no.",
+    "place": "Numm vun der Plaz",
+    "locality": "Uertschaft oder Géigend",
+    "waterType": "Zort Waasser",
+    "types": {
+      "coastal": "Mier",
+      "lake": "Séi",
+      "river": "Floss",
+      "other": "Anescht"
+    },
+    "note": "Nach eppes? (fakultativ)",
+    "email": "Är E-Mail (fakultativ)",
+    "hint": "Gitt Är E-Mail un, wann Dir eng Äntwert wëllt.",
+    "send": "Propos schécken",
+    "success": "Merci! Mir kucken no, ob et eng offiziell Schwammplaz ass.",
+    "invalid": "Gitt den Numm vun der Plaz an d'Uertschaft un (all mindestens 2 Zeechen).",
+    "privacy": "Äre Propos gëtt iwwer Resend un de Gergely weidergeleet."
   },
   "app": {
     "forecastTab": "Previsioun",

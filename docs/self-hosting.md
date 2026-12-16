@@ -6,7 +6,7 @@ The API and the catalogue database run as one Docker Compose stack (`docker-comp
 | --- | --- | --- |
 | `db` | PostgreSQL 16 + PostGIS, schema from `supabase/migrations` (built by `deploy/db/Dockerfile`) | no |
 | `postgrest` | PostgREST, the same REST interface the code used on Supabase | no |
-| `api` | `server/index.js`: the `api/` handlers, `/health`, gzip, and the source checks every 60 s (replaces pg_cron) | yes, port 8080 |
+| `api` | `server/index.js`: the `api/` handlers, `/health`, gzip, the source checks every 60 s (replaces pg_cron) and the webcam page checks every 10 min | yes, port 8080 |
 
 ## Coolify setup
 
@@ -18,6 +18,25 @@ The API and the catalogue database run as one Docker Compose stack (`docker-comp
 
 The init scripts run only when the `db` volume is empty. They create the Supabase-style roles
 (`anon`, `authenticated`, `service_role`, `authenticator`) and put PostGIS/unaccent in the `extensions` schema.
+
+## New migrations and data imports
+
+Init scripts only run on an empty volume. Everything added later to `supabase/migrations/` or
+`supabase/imports/` is applied by the API itself when it starts after a deploy (`server/sqlRunner.js`):
+each file once, in name order, recorded in `public.applied_sql`, then PostgREST reloads its schema. A file
+that fails is logged (`sql runner: ... failed`) and stops the run; fix it in a new commit. The files that
+existed before the runner (2026-12-16) are listed in `server/sqlBaseline.js` and are only recorded, not
+run again. The API reaches PostgreSQL directly for this through `DATABASE_URL` in the compose file.
+
+For a merged pull request to reach the server without a click, turn on Auto Deploy for this resource in
+Coolify (it deploys on every push to `main`).
+
+## Webcam checks
+
+`WEBCAM_CHECK_INTERVAL_SECONDS` (600 in the compose file) runs `/api/webcam-checks`: each tick fetches the
+source page and any embed players of at most 10 cameras from `shared/webcamSources.js` that were not checked
+for 20 hours, and stores the result in `webcam_state`. `GET /api/webcams` returns it; a camera is `flagged`
+after 3 failed days in a row or a 404/410. A reachable page does not prove a live picture.
 
 ## Copying the data from Supabase
 

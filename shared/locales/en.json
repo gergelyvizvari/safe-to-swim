@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Scotland",
       "ni": "Northern Ireland"
+    },
+    "notDesignatedTitle": "{name} is not a designated bathing site.",
+    "notDesignated": {
+      "protected": "It is a protected nature area with no water-quality monitoring or lifeguards. Swimming there is not advised; choose an official bathing site nearby."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Fresh weather data is unavailable.",
     "futureWarnings": "Current official warnings and samples do not establish conditions at this future time.",
     "warningsLoading": "Official observations are still loading.",
-    "warningsUnknown": "No fresh storm-warning coverage is confirmed for this bathing area."
+    "warningsUnknown": "No fresh storm-warning coverage is confirmed for this bathing area.",
+    "riverLabel": "River swimming · evidence and limits",
+    "riverFlow": "River current, water level and floating debris are not assessed. Swim only inside the marked bathing area."
   },
   "timeline": {
     "eyebrow": "Conditions by the hour",
@@ -536,7 +542,9 @@
     "title": "Check lake conditions on site.",
     "description": "Check local conditions before entering. Any official lake observations are shown separately with their source and date; they do not provide a swimming recommendation.",
     "forecast": "Weather forecast",
-    "air": "Air temperature"
+    "air": "Air temperature",
+    "river": "River",
+    "riverLabel": "River bathing site"
   },
   "balaton": {
     "title": "Balaton · official observations",
@@ -635,6 +643,27 @@
     "remove": "Remove {name} from favourites",
     "empty": "No favourites yet. Save a bathing site with its star button.",
     "saveFailed": "Your favourites could not be saved in this browser. Changes are kept only for this session."
+  },
+  "suggestPlace": {
+    "trigger": "Missing a place? Suggest it",
+    "title": "Suggest a missing place",
+    "intro": "We only list official bathing sites. Tell us about one we're missing and we'll check it.",
+    "place": "Name of the place",
+    "locality": "Town or area",
+    "waterType": "Type of water",
+    "types": {
+      "coastal": "Sea",
+      "lake": "Lake",
+      "river": "River",
+      "other": "Other"
+    },
+    "note": "Anything else? (optional)",
+    "email": "Your email (optional)",
+    "hint": "Add your email if you'd like to hear back.",
+    "send": "Send suggestion",
+    "success": "Thank you! We'll check whether it's an official bathing site.",
+    "invalid": "Enter the place name and the town (at least 2 characters each).",
+    "privacy": "Your suggestion is forwarded to Gergely via Resend."
   },
   "app": {
     "forecastTab": "Forecast",

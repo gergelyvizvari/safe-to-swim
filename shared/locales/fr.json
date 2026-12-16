@@ -65,6 +65,10 @@
       "wales": "Pays de Galles",
       "scotland": "Écosse",
       "ni": "Irlande du Nord"
+    },
+    "notDesignatedTitle": "{name} n’est pas un site de baignade désigné.",
+    "notDesignated": {
+      "protected": "C’est un espace naturel protégé, sans contrôle de la qualité de l’eau ni surveillance. La baignade y est déconseillée ; choisissez un site de baignade officiel à proximité."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Les données météo récentes sont indisponibles.",
     "futureWarnings": "Les alertes et prélèvements actuels ne confirment pas les conditions à cette heure future.",
     "warningsLoading": "Les observations officielles sont en cours de chargement.",
-    "warningsUnknown": "Aucune couverture d’alerte récente n’est confirmée pour cette zone de baignade."
+    "warningsUnknown": "Aucune couverture d’alerte récente n’est confirmée pour cette zone de baignade.",
+    "riverLabel": "Baignade en rivière · données et limites",
+    "riverFlow": "Le courant, le niveau de l’eau et les débris flottants ne sont pas évalués. Nagez uniquement dans la zone de baignade balisée."
   },
   "timeline": {
     "eyebrow": "Conditions heure par heure",
@@ -536,7 +542,9 @@
     "title": "Vérifiez les conditions du lac sur place.",
     "description": "Vérifiez les conditions locales avant d’entrer. Les mesures officielles disponibles sont présentées séparément avec leur source et date ; elles ne recommandent pas la baignade.",
     "forecast": "Prévisions météo",
-    "air": "Température de l’air"
+    "air": "Température de l’air",
+    "river": "Rivière",
+    "riverLabel": "Site de baignade en rivière"
   },
   "balaton": {
     "title": "Balaton · mesures officielles",
@@ -635,6 +643,27 @@
     "remove": "Retirer {name} des favoris",
     "empty": "Aucun favori. Enregistrez un lieu de baignade avec son bouton étoile.",
     "saveFailed": "Impossible d’enregistrer les favoris dans ce navigateur. Les changements sont conservés uniquement pour cette session."
+  },
+  "suggestPlace": {
+    "trigger": "Un lieu manque ? Proposez-le",
+    "title": "Proposer un lieu manquant",
+    "intro": "Nous ne listons que les sites de baignade officiels. Signalez-en un qui manque, nous vérifierons.",
+    "place": "Nom du lieu",
+    "locality": "Ville ou secteur",
+    "waterType": "Type d'eau",
+    "types": {
+      "coastal": "Mer",
+      "lake": "Lac",
+      "river": "Rivière",
+      "other": "Autre"
+    },
+    "note": "Autre chose ? (facultatif)",
+    "email": "Votre e-mail (facultatif)",
+    "hint": "Indiquez votre e-mail si vous souhaitez une réponse.",
+    "send": "Envoyer la suggestion",
+    "success": "Merci ! Nous vérifierons s'il s'agit d'un site de baignade officiel.",
+    "invalid": "Indiquez le nom du lieu et la ville (au moins 2 caractères chacun).",
+    "privacy": "Votre suggestion est transmise à Gergely via Resend."
   },
   "app": {
     "forecastTab": "Prévisions",

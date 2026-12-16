@@ -5,18 +5,24 @@ import { gzipSync } from 'node:zlib'
 import process from 'node:process'
 import weatherAlertsHandler from '../api/weather-alerts.js'
 import contactHandler from '../api/contact.js'
+import suggestPlaceHandler from '../api/suggest-place.js'
 import balatonHandler from '../api/balaton.js'
 import catalogueHandler from '../api/catalogue.js'
 import observationsHandler from '../api/observations.js'
 import sourceChecksHandler from '../api/source-checks.js'
+import webcamChecksHandler from '../api/webcam-checks.js'
+import webcamsHandler from '../api/webcams.js'
 
 export const ROUTES = {
   '/api/weather-alerts': weatherAlertsHandler,
   '/api/contact': contactHandler,
+  '/api/suggest-place': suggestPlaceHandler,
   '/api/balaton': balatonHandler,
   '/api/catalogue': catalogueHandler,
   '/api/observations': observationsHandler,
   '/api/source-checks': sourceChecksHandler,
+  '/api/webcam-checks': webcamChecksHandler,
+  '/api/webcams': webcamsHandler,
 }
 
 // The Vercel-style helpers the handlers use.
@@ -55,12 +61,12 @@ export function createApiServer() {
   })
 }
 
-// Replaces the Supabase pg_cron job: call the source-check endpoint on a timer,
+// Replaces the Supabase pg_cron job: call a cron endpoint on a timer,
 // through the same authorised path an external cron would use.
-function startSourceChecks(port, seconds) {
-  const run = () => fetch(`http://127.0.0.1:${port}/api/source-checks`, { headers: { Authorization: `Bearer ${process.env.CRON_SECRET}` }, signal: AbortSignal.timeout(55000) })
-    .then(response => { if (!response.ok) console.warn(`source checks: HTTP ${response.status}`) })
-    .catch(error => console.warn(`source checks: ${error.message}`))
+function startTimer(port, path, seconds) {
+  const run = () => fetch(`http://127.0.0.1:${port}${path}`, { headers: { Authorization: `Bearer ${process.env.CRON_SECRET}` }, signal: AbortSignal.timeout(Math.min(seconds, 300) * 1000 - 5000) })
+    .then(response => { if (!response.ok) console.warn(`${path}: HTTP ${response.status}`) })
+    .catch(error => console.warn(`${path}: ${error.message}`))
   setInterval(run, seconds * 1000).unref()
 }
 
@@ -68,7 +74,15 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const port = Number(process.env.PORT ?? 8080)
   createApiServer().listen(port, () => {
     console.log(`Safe to Swim API listening on ${port}`)
-    const seconds = Number(process.env.SOURCE_CHECK_INTERVAL_SECONDS ?? 0)
-    if (seconds > 0 && process.env.CRON_SECRET) startSourceChecks(port, seconds)
+    // New SQL from merged pull requests applies itself after a deploy; no manual psql step.
+    if (process.env.DATABASE_URL) import('./sqlRunner.js').then(m => m.runPendingSql(process.env.DATABASE_URL))
+      .then(r => { if (r.failed) console.error(`sql runner stopped at ${r.failed}`) })
+      .catch(error => console.error(`sql runner: ${error.message}`))
+    if (!process.env.CRON_SECRET) return
+    const sourceSeconds = Number(process.env.SOURCE_CHECK_INTERVAL_SECONDS ?? 0)
+    if (sourceSeconds > 0) startTimer(port, '/api/source-checks', sourceSeconds)
+    // Each tick checks at most 10 cameras that are due (not seen for 20 hours).
+    const webcamSeconds = Number(process.env.WEBCAM_CHECK_INTERVAL_SECONDS ?? 0)
+    if (webcamSeconds > 0) startTimer(port, '/api/webcam-checks', webcamSeconds)
   })
 }

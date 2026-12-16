@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skotsko",
       "ni": "Severní Irsko"
+    },
+    "notDesignatedTitle": "{name} není určené místo ke koupání.",
+    "notDesignated": {
+      "protected": "Jde o chráněné přírodní území bez kontroly kvality vody a bez plavčíků. Koupání se nedoporučuje; zvolte oficiální koupaliště v okolí."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Aktuální data o počasí nejsou dostupná.",
     "futureWarnings": "Aktuální oficiální varování a vzorky neurčují podmínky v tomto budoucím čase.",
     "warningsLoading": "Oficiální pozorování se ještě načítají.",
-    "warningsUnknown": "Pro tuto oblast koupání není potvrzeno aktuální pokrytí bouřkovými varováními."
+    "warningsUnknown": "Pro tuto oblast koupání není potvrzeno aktuální pokrytí bouřkovými varováními.",
+    "riverLabel": "Koupání v řece · údaje a omezení",
+    "riverFlow": "Proud, výška hladiny a plovoucí předměty se nehodnotí. Plavte jen ve vyznačeném koupacím prostoru."
   },
   "timeline": {
     "eyebrow": "Podmínky po hodinách",
@@ -536,7 +542,9 @@
     "title": "Ověřte stav jezera na místě.",
     "description": "Před vstupem ověřte místní podmínky. Oficiální pozorování jezera se zobrazují samostatně se zdrojem a datem; neposkytují doporučení ke koupání.",
     "forecast": "Předpověď počasí",
-    "air": "Teplota vzduchu"
+    "air": "Teplota vzduchu",
+    "river": "Řeka",
+    "riverLabel": "Říční koupaliště"
   },
   "balaton": {
     "title": "Balaton · oficiální pozorování",
@@ -635,6 +643,27 @@
     "remove": "Odebrat {name} z oblíbených",
     "empty": "Zatím nemáte oblíbená místa. Uložte koupaliště tlačítkem s hvězdičkou.",
     "saveFailed": "Oblíbené se nepodařilo uložit v tomto prohlížeči. Změny zůstanou zachovány pouze v této relaci."
+  },
+  "suggestPlace": {
+    "trigger": "Chybí místo? Navrhněte ho",
+    "title": "Navrhnout chybějící místo",
+    "intro": "Zobrazujeme jen oficiální koupací místa. Napište nám, které chybí, a ověříme ho.",
+    "place": "Název místa",
+    "locality": "Obec nebo oblast",
+    "waterType": "Typ vody",
+    "types": {
+      "coastal": "Moře",
+      "lake": "Jezero",
+      "river": "Řeka",
+      "other": "Jiné"
+    },
+    "note": "Ještě něco? (nepovinné)",
+    "email": "Váš e-mail (nepovinné)",
+    "hint": "Uveďte e-mail, pokud chcete odpověď.",
+    "send": "Odeslat návrh",
+    "success": "Děkujeme! Ověříme, zda jde o oficiální koupací místo.",
+    "invalid": "Zadejte název místa a obec (každé alespoň 2 znaky).",
+    "privacy": "Váš návrh bude předán Gergelymu přes Resend."
   },
   "app": {
     "forecastTab": "Předpověď",

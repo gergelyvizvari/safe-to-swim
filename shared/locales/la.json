@@ -65,6 +65,10 @@
       "wales": "Cambria",
       "scotland": "Scotia",
       "ni": "Hibernia Septentrionalis"
+    },
+    "notDesignatedTitle": "{name} non est locus lavandi designatus.",
+    "notDesignated": {
+      "protected": "Regio naturalis tutata est sine custodia qualitatis aquae et sine servatoribus. Natare ibi non suadetur; elige locum lavandi publicum propinquum."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Data tempestatis recentia desunt.",
     "futureWarnings": "Monita publica praesentia et specimina condiciones huius temporis futuri non confirmant.",
     "warningsLoading": "Observationes publicae adhuc onerantur.",
-    "warningsUnknown": "Nulla comprehensio recens monitorum tempestatis huic loco natandi confirmata est."
+    "warningsUnknown": "Nulla comprehensio recens monitorum tempestatis huic loco natandi confirmata est.",
+    "riverLabel": "Natatio in flumine · indicia et fines",
+    "riverFlow": "Fluxus, altitudo aquae et res innatantes non aestimantur. Nata tantum intra spatium lavandi signatum."
   },
   "timeline": {
     "eyebrow": "Condiciones per horas",
@@ -536,7 +542,9 @@
     "title": "Condiciones lacus in loco inspice.",
     "description": "Condiciones locales ante ingressum inspice. Observationes publicae lacus separatim cum fonte et die monstrantur; consilium natandi non praebent.",
     "forecast": "Praedictio tempestatis",
-    "air": "Temperatura aeris"
+    "air": "Temperatura aeris",
+    "river": "Flumen",
+    "riverLabel": "Locus lavandi fluvialis"
   },
   "balaton": {
     "title": "Balaton · observationes publicae",
@@ -635,6 +643,27 @@
     "remove": "Remove {name} e locis dilectis",
     "empty": "Nulla loca dilecta adhuc. Locum natandi per bullam stellae serva.",
     "saveFailed": "Loca dilecta in hoc navigatro servari non potuerunt. Mutationes tantum per hanc sessionem manent."
+  },
+  "suggestPlace": {
+    "trigger": "Locusne deest? Propone",
+    "title": "Locum deficientem propone",
+    "intro": "Loca natandi publica tantum ostendimus. Dic nobis quod desit, et inspiciemus.",
+    "place": "Nomen loci",
+    "locality": "Oppidum vel regio",
+    "waterType": "Genus aquae",
+    "types": {
+      "coastal": "Mare",
+      "lake": "Lacus",
+      "river": "Flumen",
+      "other": "Aliud"
+    },
+    "note": "Aliudne? (ad libitum)",
+    "email": "Inscriptio electronica tua (ad libitum)",
+    "hint": "Adde inscriptionem si responsum vis.",
+    "send": "Propositum mitte",
+    "success": "Gratias! Inspiciemus num locus natandi publicus sit.",
+    "invalid": "Nomen loci et oppidum inscribe (singula saltem 2 litteris).",
+    "privacy": "Propositum tuum per Resend ad Gergely mittitur."
   },
   "app": {
     "forecastTab": "Praedictio",

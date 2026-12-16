@@ -9,7 +9,7 @@ import { SOURCES } from '../server/sourceRegistry.js'
 import { getSafety } from '../shared/safety.js'
 
 test('catalogue validates bounded pagination, paired coordinates and viewport bounds', () => {
-  for (const query of ['kind=river','limit=501','offset=-1','limit=2.5','west=0','west=10&east=0&south=0&north=10','lat=42','lat=&lon=0','lat=91&lon=0']) {
+  for (const query of ['kind=pond','limit=501','offset=-1','limit=2.5','west=0','west=10&east=0&south=0&north=10','lat=42','lat=&lon=0','lat=91&lon=0']) {
     assert.throws(() => parseSearch(new URLSearchParams(query)), query)
   }
   assert.equal(parseSearch(new URLSearchParams('kind=lake&limit=20')).page_size,20)
@@ -28,13 +28,15 @@ test('search supports diacritics, country/type filters and stable nonoverlapping
 
 test('viewport and nearest queries are spatial; unknown IDs do not silently select Brighton', async () => {
   const near = await searchCatalogue(parseSearch(new URLSearchParams('lat=50.8159&lon=-0.1287&limit=1')))
-  assert.equal(near.items[0].id,'brighton')
+  assert.equal(near.items[0].id,'ea-ukj2100-14900') // Brighton Kemptown is closest to the old hand-placed pin
   const bounds = await searchCatalogue(parseSearch(new URLSearchParams('west=-1&east=0&south=50&north=51')))
   assert.ok(bounds.items.every(l=>l.longitude >= -1 && l.longitude <= 0 && l.latitude >=50 && l.latitude<=51))
   assert.equal(await getLocation('not-a-location'),null)
   const brighton = await getLocation('brighton')
   assert.ok(brighton.sources.some(s=>s.type==='weather'))
-  assert.ok(brighton.waterQuality.site.source)
+  assert.equal(brighton.id,'ea-ukj2100-14950')
+  assert.equal(brighton.hasDetailedMap,true)
+  assert.ok(brighton.sources.some(s=>s.type==='annual_quality'))
 })
 
 test('import preserves all IDs and references, shares targets, and never gives lakes marine bindings', () => {

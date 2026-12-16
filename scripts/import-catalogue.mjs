@@ -7,12 +7,14 @@ import { CATALOG_UPDATED_ON } from '../shared/catalogMetadata.js'
 import { initialBindings, SOURCES } from '../server/sourceRegistry.js'
 import { isBalaton } from '../shared/balaton.js'
 
-export function buildImport() {
+export function buildImport({ waterType } = {}) {
   const featured = new Set(FEATURED_LOCATIONS.map(l => l.id))
   const targets = new Map()
   const bindings = []
   const classifications = []
-  const locations = COASTAL_LOCATIONS.map(location => {
+  // A water-type filter writes a small, reviewable import for one new category (e.g. river sites).
+  const selected = waterType ? COASTAL_LOCATIONS.filter(location => (location.waterType ?? 'coastal') === waterType) : COASTAL_LOCATIONS
+  const locations = selected.map(location => {
     for (const binding of initialBindings(location)) {
       const target = { ...binding.target }
       delete target.source
@@ -47,8 +49,10 @@ export function importSql(tables) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const tables = buildImport()
-  const output = process.argv[2] ?? '/tmp/safe-to-swim-catalogue.sql'
+  const args = process.argv.slice(2)
+  const waterType = args.find(arg => arg.startsWith('--water-type='))?.split('=')[1]
+  const tables = buildImport({ waterType })
+  const output = args.find(arg => !arg.startsWith('--')) ?? '/tmp/safe-to-swim-catalogue.sql'
   await writeFile(output, importSql(tables))
   console.log(JSON.stringify(Object.fromEntries(Object.entries(tables).map(([table,rows]) => [table, rows.length]))))
   console.log(`Transactional import written to ${output}`)

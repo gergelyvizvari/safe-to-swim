@@ -11,9 +11,10 @@ import { makeTranslator } from '../shared/i18n.js'
 import { buildMarineUrl, fallbackFor } from '../shared/coastalData.js'
 
 const attributes = { bathingWaterIdentifier: 'TEST', bathingWaterName: 'Beach', countryName: 'France', countryCode: 'FR', latitude: 43, longitude: 7, bwWaterCategory: 'Coastal', qualityStatus: 'Excellent' }
-test('EEA import excludes rivers, invalid and non-European overseas sites', () => {
+test('EEA import keeps rivers as inland sites and excludes transitional, invalid and non-European overseas sites', () => {
   assert.equal(normalizeEuropeanSite({ attributes })[6], 'Excellent')
-  for (const patch of [{ bwWaterCategory: 'River' }, { latitude: null }, { longitude: NaN }, { latitude: -21 }, { longitude: -61 }, { bathingWaterIdentifier: '' }]) {
+  assert.equal(normalizeEuropeanSite({ attributes: { ...attributes, bwWaterCategory: 'River' } })[7], 'river')
+  for (const patch of [{ bwWaterCategory: 'Transitional' }, { latitude: null }, { longitude: NaN }, { latitude: -21 }, { longitude: -61 }, { bathingWaterIdentifier: '' }]) {
     assert.equal(normalizeEuropeanSite({ attributes: { ...attributes, ...patch } }), null)
   }
   assert.equal(normalizeEuropeanSite({ attributes: { ...attributes, qualityStatus: 'Not classified' } })[6], 'Unclassified')
@@ -21,7 +22,7 @@ test('EEA import excludes rivers, invalid and non-European overseas sites', () =
 test('European catalogue is substantial, unique and preserves UK deep links', () => {
   assert.ok(EUROPEAN_BATHING_WATERS.length > 14000)
   assert.equal(new Set(COASTAL_LOCATIONS.map(site => site.id)).size, COASTAL_LOCATIONS.length)
-  assert.equal(findCoastalLocation('brighton').name, 'Brighton Beach')
+  assert.equal(findCoastalLocation('brighton').name, 'Brighton Central')
   for (const nation of ['France', 'Spain', 'Italy', 'Greece', 'Croatia', 'Portugal', 'Ireland', 'Denmark', 'Sweden', 'Finland', 'Albania']) {
     const site = EUROPEAN_BATHING_WATERS.find(site => site.nation === nation && site.waterType === 'coastal')
     assert.ok(site, nation)
