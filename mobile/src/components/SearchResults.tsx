@@ -20,8 +20,8 @@ export function SearchResults({ items, loading, empty, language, onChoose, botto
             <Icon name="now" size={18} color={item.waterType === 'lake' ? colors.go : colors.sea} />
           </View>
           <View style={{ flex: 1 }}>
-            <Text style={styles.name} numberOfLines={1}>{locationDisplayName(item, language)}</Text>
-            <Text style={styles.area} numberOfLines={1}>{placeLine(item?.area, item?.nation)}</Text>
+            <Text style={styles.name} numberOfLines={2}>{locationDisplayName(item, language)}</Text>
+            <Text style={styles.area} numberOfLines={2}>{placeLine(item?.area, item?.nation)}</Text>
           </View>
           <Icon name="chevronRight" size={16} color={colors.muted} />
         </Pressable>

@@ -57,8 +57,8 @@ export default function NowScreen() {
           <Pressable style={styles.locationPill} onPress={() => router.navigate('/map')} accessibilityRole="button" accessibilityLabel={location?.name ?? ''}>
             <Icon name="pin" size={18} color={colors.aqua} />
             <View style={{ flex: 1 }}>
-              <Text style={styles.locationName} numberOfLines={1}>{location ? locationDisplayName(location, language) : '…'}</Text>
-              <Text style={styles.locationArea} numberOfLines={1}>{placeLine(location?.area, location?.nation)}</Text>
+              <Text style={styles.locationName} numberOfLines={2}>{location ? locationDisplayName(location, language) : '…'}</Text>
+              <Text style={styles.locationArea} numberOfLines={2}>{placeLine(location?.area, location?.nation)}</Text>
             </View>
             <Icon name="chevronDown" size={16} color={colors.foam} />
           </Pressable>
@@ -98,7 +98,7 @@ export default function NowScreen() {
               <Card style={styles.smallCard}>
                 <View style={styles.eyebrowRow}><Icon name="clock" size={16} color={colors.sea} /><Text style={styles.eyebrow}>{t('outlook.title').toUpperCase()}</Text></View>
                 <Text style={styles.smallTitle}>{calm ? `${new Intl.DateTimeFormat(locale, { weekday: 'short', hour: '2-digit', minute: '2-digit' }).format(new Date(calm.start.time))}–${new Intl.DateTimeFormat(locale, { hour: '2-digit', minute: '2-digit' }).format(new Date(calm.end.time))}` : '—'}</Text>
-                <Text style={styles.smallText} numberOfLines={3}>{calm ? t('outlook.reason', { wave: fmt(calm.wave, locale), gusts: `${formatWindValue(Math.ceil(calm.gusts), locale, windPreference ?? undefined)} ${unit}` }) : t('outlook.empty')}</Text>
+                <Text style={styles.smallText}>{calm ? t('outlook.reason', { wave: fmt(calm.wave, locale), gusts: `${formatWindValue(Math.ceil(calm.gusts), locale, windPreference ?? undefined)} ${unit}` }) : t('outlook.empty')}</Text>
               </Card>
             </Pressable>
             {isSea ? (
@@ -145,7 +145,7 @@ export default function NowScreen() {
 function Metric({ label, value, warn }: { label: string; value: string; warn?: boolean }) {
   return (
     <View style={[styles.metric, warn && styles.metricWarn]}>
-      <Text style={[styles.metricLabel, warn && { color: '#FFE1DD' }]} numberOfLines={1}>{label}</Text>
+      <Text style={[styles.metricLabel, warn && { color: '#FFE1DD' }]} numberOfLines={2}>{label}</Text>
       <Text style={styles.metricValue} numberOfLines={1} adjustsFontSizeToFit>{value}</Text>
     </View>
   );

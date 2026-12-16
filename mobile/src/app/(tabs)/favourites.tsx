@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { placeLine } from '@/lib/format';
+import { locationDisplayName } from '../../../../shared/locationNames.js';
 import { Icon } from '@/components/Icon';
 import { OceanHeader } from '@/components/OceanHeader';
 import { ScreenTitle } from '@/components/ScreenTitle';
@@ -9,7 +10,7 @@ import { useAppState } from '@/lib/AppState';
 import { cardShadow, colors, fonts } from '@/theme';
 
 export default function FavouritesScreen() {
-  const { t, favourites, setLocationId } = useAppState();
+  const { t, language, favourites, setLocationId } = useAppState();
   return (
     <ScrollView style={styles.page} contentContainerStyle={{ paddingBottom: 120 }}>
       <OceanHeader><ScreenTitle title={t('favourites.title')} /></OceanHeader>
@@ -19,8 +20,8 @@ export default function FavouritesScreen() {
           <Pressable key={item.id} style={styles.item} onPress={() => { setLocationId(item.id); router.navigate('/'); }} accessibilityRole="button">
             <View style={styles.stripe} />
             <View style={{ flex: 1 }}>
-              <Text style={styles.name} numberOfLines={1}>{item.name}</Text>
-              <Text style={styles.area} numberOfLines={1}>{placeLine(item?.area, item?.nation)}</Text>
+              <Text style={styles.name}>{locationDisplayName(item, language)}</Text>
+              <Text style={styles.area}>{placeLine(item?.area, item?.nation)}</Text>
             </View>
             <Icon name="chevronRight" size={16} color={colors.muted} />
           </Pressable>

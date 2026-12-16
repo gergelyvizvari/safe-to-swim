@@ -44,7 +44,7 @@ export function ObservationsCard({ state, language, locale, windPreference }: { 
                     const alert = !stale && basin.level > 0;
                     return (
                       <View key={basin.basin} style={[styles.basin, alert && styles.basinAlert]}>
-                        <Text style={[styles.basinName, alert && { color: '#FFFFFF' }]} numberOfLines={1}>{copy[basin.basin] ?? basin.basin}</Text>
+                        <Text style={[styles.basinName, alert && { color: '#FFFFFF' }]}>{copy[basin.basin] ?? basin.basin}</Text>
                         <Text style={[styles.basinLevel, alert && { color: '#FFFFFF' }]}>{copy[Number.isInteger(basin.level) ? `level${basin.level}` : 'unknown']}</Text>
                       </View>
                     );
@@ -55,7 +55,7 @@ export function ObservationsCard({ state, language, locale, windPreference }: { 
             ) : null}
             {item.stations ? item.stations.slice(0, 4).map((station: any) => (
               <View key={station.station} style={styles.station}>
-                <Text style={styles.body} numberOfLines={1}>{station.station}</Text>
+                <Text style={styles.body}>{station.station}</Text>
                 <Text style={styles.stationValue}>{item.type === 'temperature'
                   ? `${new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(station.temperature)} °C`
                   : `${formatStationWind(station.windKmh, locale, windPreference)} · ${copy.gusts}: ${formatStationWind(station.gustKmh, locale, windPreference)}`}</Text>

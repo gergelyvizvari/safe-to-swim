@@ -130,7 +130,7 @@ export default function MapScreen() {
           <View style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start' }}>
             <View style={{ flex: 1 }}>
               <Text style={styles.previewName} numberOfLines={2}>{locationDisplayName(selected, language)}</Text>
-              <Text style={styles.previewArea} numberOfLines={1}>{placeLine(selected?.area, selected?.nation)}</Text>
+              <Text style={styles.previewArea} numberOfLines={2}>{placeLine(selected?.area, selected?.nation)}</Text>
             </View>
             <View style={[styles.badge, { backgroundColor: selected.waterType === 'lake' ? colors.go : colors.sea }]}>
               <Text style={styles.badgeText}>{selected.waterType === 'lake' ? t('lake.lake') : t('lake.coastal')}</Text>
