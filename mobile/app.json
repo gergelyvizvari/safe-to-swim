@@ -12,7 +12,9 @@
       "bundleIdentifier": "dev.gregsolutions.safetoswim",
       "supportsTablet": false,
       "infoPlist": {
-        "NSLocationWhenInUseUsageDescription": "Safe to Swim uses your location to show the nearest bathing sites."
+        "NSLocationWhenInUseUsageDescription": "Safe to Swim uses your location to show the nearest bathing sites.",
+        "UIStatusBarStyle": "UIStatusBarStyleLightContent",
+        "UIViewControllerBasedStatusBarAppearance": false
       },
       "config": {
         "usesNonExemptEncryption": false
@@ -64,6 +66,10 @@
       "eas": {
         "projectId": "e6902d4e-653a-4b7d-a714-a952912cae04"
       }
+    },
+    "androidStatusBar": {
+      "barStyle": "light-content",
+      "backgroundColor": "#04293F"
     }
   }
 }
