@@ -1151,3 +1151,7 @@ footer a:focus-visible { outline: 3px solid var(--ocean); outline-offset: 4px; b
 .suggest-place-trigger { display: flex; width: fit-content; align-items: center; gap: 8px; margin: 22px auto 4px; padding: 10px 16px; border: 1px dashed rgba(var(--ocean-rgb),.45); border-radius: 999px; background: rgba(255,255,255,.6); color: var(--ink); font: inherit; font-size: 14px; font-weight: 650; cursor: pointer; }
 .suggest-place-trigger:hover { background: white; }
 .suggest-place-trigger:focus-visible { outline: 3px solid var(--ocean-line); outline-offset: 2px; }
+.location-picker-map-marker.not-designated span { width: 16px; height: 16px; display: grid; place-items: center; border-radius: 5px; background: var(--amber); color: white; font-size: 11px; font-weight: 800; line-height: 1; }
+.location-picker-map-marker.not-designated.is-active span { width: 20px; height: 20px; }
+.location-map-not-designated .not-designated-notices { margin: 0; }
+.location-map-not-designated a { display: inline-block; margin-top: 8px; color: var(--ocean); font-size: 12px; font-weight: 650; }

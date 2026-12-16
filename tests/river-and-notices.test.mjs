@@ -48,3 +48,12 @@ test('a water-type import only carries that category and its bindings', async ()
   const ids = new Set(tables.locations.map(row => row.id))
   assert.ok(tables.location_sources.every(row => ids.has(row.location_id)))
 })
+
+test('non-designated waters show on the map unless a filter rules them out', async () => {
+  const { visibleNonBathingWaters } = await import('../src/nonBathingMap.js')
+  assert.ok(visibleNonBathingWaters().some(water => water.id === 'hu-szeged-feher-to'))
+  assert.deepEqual(visibleNonBathingWaters('Fehértó').map(water => water.id), ['hu-szeged-feher-to'])
+  assert.deepEqual(visibleNonBathingWaters('Brighton'), [])
+  assert.deepEqual(visibleNonBathingWaters('', 'Croatia'), [])
+  assert.deepEqual(visibleNonBathingWaters('', '', 'coastal'), [])
+})
