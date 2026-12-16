@@ -1,16 +1,22 @@
 import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
-import weatherAlertsHandler from './api/weather-alerts.js'
-import contactHandler from './api/contact.js'
-import balatonHandler from './api/balaton.js'
 
-import catalogueHandler from './api/catalogue.js'
-import observationsHandler from './api/observations.js'
-import sourceChecksHandler from './api/source-checks.js'
+// The API handlers are loaded only by the dev/preview server, so a production build (Vercel,
+// which no longer receives api/ and server/) never imports them. Production serves /api from
+// the Hetzner stack through the rewrite in vercel.json.
+const API_ROUTES = {
+  '/api/weather-alerts': './api/weather-alerts.js',
+  '/api/contact': './api/contact.js',
+  '/api/balaton': './api/balaton.js',
+  '/api/catalogue': './api/catalogue.js',
+  '/api/observations': './api/observations.js',
+  '/api/source-checks': './api/source-checks.js',
+}
 
-function balatonApi() {
+function localApi() {
   const configure = (server) => {
-    for (const [route, handler] of Object.entries({ '/api/weather-alerts': weatherAlertsHandler, '/api/contact': contactHandler, '/api/balaton': balatonHandler, '/api/catalogue': catalogueHandler, '/api/observations': observationsHandler, '/api/source-checks': sourceChecksHandler })) server.middlewares.use(route, (req, res) => {
+    for (const [route, file] of Object.entries(API_ROUTES)) server.middlewares.use(route, async (req, res) => {
+      const { default: handler } = await import(/* @vite-ignore */ new URL(file, import.meta.url).href)
       res.status = (code) => { res.statusCode = code; return res }
       res.json = (data) => {
         res.setHeader('Content-Type', 'application/json')
@@ -19,11 +25,11 @@ function balatonApi() {
       return handler(req, res)
     })
   }
-  return { name: 'balaton-api', configureServer: configure, configurePreviewServer: configure }
+  return { name: 'local-api', configureServer: configure, configurePreviewServer: configure }
 }
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
   for (const key of ['SUPABASE_URL', 'SUPABASE_SECRET_KEY', 'CRON_SECRET', 'RESEND_API_KEY', 'RESEND_FROM_EMAIL']) if (env[key]) process.env[key] = env[key]
-  return { plugins: [react(), balatonApi()] }
+  return { plugins: [react(), localApi()] }
 })
