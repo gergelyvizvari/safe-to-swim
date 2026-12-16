@@ -28,7 +28,8 @@ test('standalone API server serves health, routes handlers and gzips large JSON'
     }).on('error', reject).end()
   })
   assert.equal(encoding.header, 'gzip')
-  assert.equal(encoding.body.id, 'brighton')
+  // A retired duplicate id still resolves, to the merged official record.
+  assert.equal(encoding.body.id, 'ea-ukj2100-14950')
 })
 
 test('self-hosted database settings take precedence over Supabase and must be complete', t => {

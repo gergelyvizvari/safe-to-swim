@@ -4,6 +4,7 @@ import { locationSearchScore } from '../shared/locationSearch.js'
 import { hasDatabase, database, rpc } from './supabase.js'
 import { initialBindings, publicBindings } from './sourceRegistry.js'
 import { distanceToCoastalLocation } from '../shared/locationUtils.js'
+import { resolveLocationId } from '../shared/locationAliases.js'
 
 const localCatalogue = () => import('../shared/coastalLocations.js')
 
@@ -48,7 +49,8 @@ export async function searchCatalogue(options) {
   return { total: items.length, items: items.slice(options.page_offset, options.page_offset + options.page_size), nations: [...new Set(catalogue.map(l => l.nation))].sort(), notices: noticesFor(options.query) }
 }
 
-export async function getLocation(id) {
+export async function getLocation(requestedId) {
+  const id = resolveLocationId(requestedId)
   if (hasDatabase()) {
     // Independent lookups run in parallel: three sequential round trips made detail loads take ~1.4 s.
     const [rows, bindings, classifications] = await Promise.all([
