@@ -1,5 +1,5 @@
 import test from 'node:test'
-import { URLSearchParams } from 'node:url'
+import { URL, URLSearchParams } from 'node:url'
 import assert from 'node:assert/strict'
 import { LEGACY_LOCATION_ALIASES, resolveLocationId } from '../shared/locationAliases.js'
 import { COASTAL_LOCATIONS, FEATURED_LOCATIONS, DEFAULT_LOCATION, findCoastalLocation } from '../shared/coastalLocations.js'
