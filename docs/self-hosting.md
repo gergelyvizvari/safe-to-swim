@@ -11,9 +11,9 @@ The API and the catalogue database run as one Docker Compose stack (`docker-comp
 ## Coolify setup
 
 1. New resource → Docker Compose, from this repository, branch `main`, compose file `docker-compose.yml`.
-2. Variables: `POSTGRES_PASSWORD`, `AUTHENTICATOR_PASSWORD`, `PGRST_JWT_SECRET` (32+ random characters), `CRON_SECRET`,
-   and `DATABASE_SERVICE_TOKEN` = output of `PGRST_JWT_SECRET=... node scripts/make-service-token.mjs`.
-   Optional: `RESEND_API_KEY`, `RESEND_FROM_EMAIL` for the contact form.
+2. Secrets: none to type. Coolify generates `SERVICE_PASSWORD_POSTGRES`, `SERVICE_PASSWORD_AUTHENTICATOR`,
+   `SERVICE_PASSWORD_64_JWT` and `SERVICE_PASSWORD_CRON` from the compose file; the API signs its PostgREST token from the JWT secret.
+   Optional, entered by the owner: `RESEND_API_KEY`, `RESEND_FROM_EMAIL` for the contact form.
 3. Domain on the `api` service only (port 8080), e.g. `safetoswim-api.gregsolutions.dev`; an A record in Vercel DNS points it at the server.
 
 The init scripts run only when the `db` volume is empty. They create the Supabase-style roles
@@ -25,7 +25,7 @@ Reads Supabase with the existing secret key and inserts into the new PostgREST (
 then prints source and target row counts per table:
 
 ```bash
-TARGET_REST_URL=<postgrest URL> TARGET_SERVICE_TOKEN=<service token> node --env-file=.env.supabase.local scripts/copy-database.mjs
+TARGET_REST_URL=<postgrest URL> TARGET_JWT_SECRET=<SERVICE_PASSWORD_64_JWT> node --env-file=.env.supabase.local scripts/copy-database.mjs
 ```
 
 PostgREST is not public, so run it from inside the stack (or through a temporary port/SSH tunnel). Run `analyze` in the database afterwards.

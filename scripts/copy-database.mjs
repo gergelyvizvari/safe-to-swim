@@ -1,8 +1,10 @@
 // Copies the catalogue database from Supabase to a self-hosted PostgREST endpoint.
-// Source: SUPABASE_URL + SUPABASE_SECRET_KEY. Target: TARGET_REST_URL + TARGET_SERVICE_TOKEN.
+// Source: SUPABASE_URL + SUPABASE_SECRET_KEY. Target: TARGET_REST_URL + TARGET_SERVICE_TOKEN
+// (or TARGET_JWT_SECRET, the PostgREST JWT secret, to sign the token here).
 // Existing target rows are kept (insert-or-ignore), so a rerun only adds what is missing.
 // Usage: node --env-file=.env.supabase.local scripts/copy-database.mjs   (with TARGET_* set)
 import process from 'node:process'
+import { serviceToken } from '../server/serviceToken.js'
 
 const PAGE = 1000
 // Parents before children, so foreign keys hold. "position" is generated in the target.
@@ -28,8 +30,9 @@ const endpoint = (base, key) => async (path, { method = 'GET', body, prefer } = 
   return response.status === 204 || response.status === 201 && !prefer?.includes('return=representation') ? null : response.json()
 }
 
-const { SUPABASE_URL, SUPABASE_SECRET_KEY, TARGET_REST_URL, TARGET_SERVICE_TOKEN } = process.env
-if (!SUPABASE_URL || !SUPABASE_SECRET_KEY || !TARGET_REST_URL || !TARGET_SERVICE_TOKEN) throw new Error('Set SUPABASE_URL, SUPABASE_SECRET_KEY, TARGET_REST_URL and TARGET_SERVICE_TOKEN')
+const { SUPABASE_URL, SUPABASE_SECRET_KEY, TARGET_REST_URL, TARGET_JWT_SECRET } = process.env
+const TARGET_SERVICE_TOKEN = process.env.TARGET_SERVICE_TOKEN || (TARGET_JWT_SECRET ? serviceToken(TARGET_JWT_SECRET) : '')
+if (!SUPABASE_URL || !SUPABASE_SECRET_KEY || !TARGET_REST_URL || !TARGET_SERVICE_TOKEN) throw new Error('Set SUPABASE_URL, SUPABASE_SECRET_KEY, TARGET_REST_URL and TARGET_SERVICE_TOKEN or TARGET_JWT_SECRET')
 const source = endpoint(`${SUPABASE_URL.replace(/\/$/, '')}/rest/v1`, SUPABASE_SECRET_KEY)
 const target = endpoint(TARGET_REST_URL, TARGET_SERVICE_TOKEN)
 

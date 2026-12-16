@@ -1,7 +1,8 @@
 # Self-hosted stack for Coolify (Docker Compose build pack): database, PostgREST and the API.
 # Only the api service gets a public domain; db and postgrest stay on the internal network.
-# Required Coolify variables: POSTGRES_PASSWORD, AUTHENTICATOR_PASSWORD, PGRST_JWT_SECRET (32+ chars),
-# DATABASE_SERVICE_TOKEN (scripts/make-service-token.mjs), CRON_SECRET; optional RESEND_API_KEY, RESEND_FROM_EMAIL.
+# Coolify generates the SERVICE_PASSWORD_* secrets itself; nobody has to type them.
+# Outside Coolify, set those variables (the JWT one with 64 characters) in an env file.
+# Optional, entered by the owner in Coolify: RESEND_API_KEY, RESEND_FROM_EMAIL (contact form).
 services:
   db:
     build:
@@ -10,8 +11,8 @@ services:
     environment:
       POSTGRES_DB: safetoswim
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
-      AUTHENTICATOR_PASSWORD: ${AUTHENTICATOR_PASSWORD:?}
+      POSTGRES_PASSWORD: ${SERVICE_PASSWORD_POSTGRES}
+      AUTHENTICATOR_PASSWORD: ${SERVICE_PASSWORD_AUTHENTICATOR}
     volumes:
       - safetoswim-db:/var/lib/postgresql/data
     healthcheck:
@@ -24,10 +25,10 @@ services:
   postgrest:
     image: postgrest/postgrest:v12.2.3
     environment:
-      PGRST_DB_URI: postgres://authenticator:${AUTHENTICATOR_PASSWORD:?}@db:5432/safetoswim
+      PGRST_DB_URI: postgres://authenticator:${SERVICE_PASSWORD_AUTHENTICATOR}@db:5432/safetoswim
       PGRST_DB_SCHEMAS: public
       PGRST_DB_ANON_ROLE: anon
-      PGRST_JWT_SECRET: ${PGRST_JWT_SECRET:?}
+      PGRST_JWT_SECRET: ${SERVICE_PASSWORD_64_JWT}
     depends_on:
       db:
         condition: service_healthy
@@ -40,8 +41,8 @@ services:
     environment:
       PORT: "8080"
       DATABASE_REST_URL: http://postgrest:3000
-      DATABASE_SERVICE_TOKEN: ${DATABASE_SERVICE_TOKEN:?}
-      CRON_SECRET: ${CRON_SECRET:?}
+      PGRST_JWT_SECRET: ${SERVICE_PASSWORD_64_JWT}
+      CRON_SECRET: ${SERVICE_PASSWORD_CRON}
       SOURCE_CHECK_INTERVAL_SECONDS: "60"
       RESEND_API_KEY: ${RESEND_API_KEY:-}
       RESEND_FROM_EMAIL: ${RESEND_FROM_EMAIL:-}

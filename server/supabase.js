@@ -1,9 +1,12 @@
+import { serviceToken } from './serviceToken.js'
+
 // The server talks to the catalogue database through a PostgREST endpoint.
 // Self-hosted (Hetzner/Coolify): DATABASE_REST_URL is the PostgREST base URL and
-// DATABASE_SERVICE_TOKEN a JWT for its service_role. Supabase: SUPABASE_URL and
+// DATABASE_SERVICE_TOKEN a JWT for its service_role, or PGRST_JWT_SECRET to sign one here. Supabase: SUPABASE_URL and
 // SUPABASE_SECRET_KEY, served under /rest/v1.
 function connection() {
-  const { DATABASE_REST_URL: restUrl, DATABASE_SERVICE_TOKEN: token, SUPABASE_URL: supabaseUrl, SUPABASE_SECRET_KEY: supabaseKey } = process.env
+  const { DATABASE_REST_URL: restUrl, PGRST_JWT_SECRET: jwtSecret, SUPABASE_URL: supabaseUrl, SUPABASE_SECRET_KEY: supabaseKey } = process.env
+  const token = process.env.DATABASE_SERVICE_TOKEN || (restUrl && jwtSecret ? serviceToken(jwtSecret) : '')
   if (Boolean(restUrl) !== Boolean(token)) throw new Error('Incomplete database configuration')
   if (restUrl) return { base: restUrl.replace(/\/$/, ''), key: token }
   if (Boolean(supabaseUrl) !== Boolean(supabaseKey)) throw new Error('Incomplete Supabase configuration')
