@@ -48,6 +48,29 @@ víztestenként közös szolgáltatót egyszer vizsgálj, és hasznosíts újra.
 bizonyíték nélkül 30 napig ne ismételd. Ha elfogynak az új helyszínek, folytasd az esedékes
 felülvizsgálatokkal.
 
+**Prioritás a katalógus-ellenőrzésből.** Futtasd a `node scripts/audit-catalogue.mjs` szkriptet (csak
+olvas, kb. 4 perc). A kimenete (`docs/data-sources/audits/catalogue-audit-<dátum>.md` és `.json`) megmutatja
+országonként és adatfajtánként, mi hiányzik, melyik forrás nem elérhető, és mely helyszínek lehetnek
+duplikátumok. A napi adagot ebből válaszd: előbb a hibás vagy nem elérhető forrásokat érintő helyszíneket,
+utána a kevés adattal rendelkező, még nem kutatott helyszíneket. A Markdown-összesítőt commitold a
+PR-ben, a JSON-t ne (gitignore-olva van).
+
+**Biztonsági adatfajták, fontossági sorrendben.** Minden napi helyszínnél és szolgáltatónál ezeket is keresd,
+hivatalos, géppel olvasható forrásból:
+1. Lezárás, fürdési tilalom, mérgező algavirágzás vagy szennyezés miatti figyelmeztetés (napi, nem éves adat).
+2. Strandőr (úszómester) jelenléte, a strand nyitvatartása és a hivatalos fürdési idény dátumai.
+3. Veszélyes áramlatok (rip current) és a strandi figyelmeztető zászlók, ahol közzéteszik (pl. RNLI, francia
+   és spanyol strandok).
+4. Vízhőmérséklet minden helyszínen: ahol nincs mért adat, műholdas vagy modellezett érték, a felületen
+   „becsült” jelöléssel, a mérttől elkülönítve.
+5. Napi szennyezési jelzések: szennyvízkifolyás (pl. az angol Storm Overflow adatok) és eső utáni
+   szennyezési kockázat.
+6. Akadálymentesség és szolgáltatások: kutyabarát, mosdó, parkoló, kék zászló.
+7. Medúza- és UV-riasztás, ahol regionális hivatalos jelzés van.
+Az 1–5. pont a biztonságot szolgálja, ezeket vedd előre. A tiltás vagy lezárás hiánya nem jelenti, hogy a
+fürdés biztonságos: ismeretlen állapotban az ismeretlen marad. Új adatfajtához a `location_sources.data_type`
+listát migrációval bővítsd, és a felületen külön állapotként jelenítsd meg.
+
 **Elsőként a szerver jelzései.** Olvasd a `GET /api/webcams` választ. A `flagged: true` kamerákat
 vizsgáld meg böngészőben: ha a forrás végleg megszűnt, jelöld elérhetetlennek, vagy vedd ki a
 listából indoklással; hiteles új forrásoldalra javíthatod, de ellenőrizetlen közeli kamerával ne
