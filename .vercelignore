@@ -3,3 +3,9 @@
 node_modules
 dist
 .git
+# The API runs on the Hetzner/Coolify stack (docker-compose.yml); Vercel only serves the web build
+# and proxies /api there through the rewrite in vercel.json.
+api
+server
+deploy
+supabase

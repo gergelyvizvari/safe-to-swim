@@ -35,3 +35,9 @@ Done on 2026-12-16: all 8 tables copied to the Hetzner stack with matching count
 
 Tested locally on 2026-12-16 with OrbStack: all 8 tables copied with matching counts (21 113 locations, 57 996 location sources),
 the catalogue, detail, search and observations endpoints answered, and the 60-second source checks wrote `source_state`.
+
+## Web on Vercel
+
+The web build stays on Vercel. `vercel.json` rewrites `/api/*` to `https://safetoswim-api.gregsolutions.dev/api/*`,
+and `.vercelignore` leaves `api/` out so Vercel deploys no functions (functions would take precedence over the rewrite).
+Vercel's git auto-deploys are off; deploy with `vercel deploy --prod` from a clean checkout of `main`.

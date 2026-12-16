@@ -2,24 +2,10 @@
   "git": {
     "deploymentEnabled": false
   },
-  "functions": {
-    "api/balaton.js": {
-      "maxDuration": 20
-    },
-    "api/catalogue.js": {
-      "maxDuration": 30
-    },
-    "api/observations.js": {
-      "maxDuration": 30
-    },
-    "api/source-checks.js": {
-      "maxDuration": 60
-    },
-    "api/contact.js": {
-      "maxDuration": 20
-    },
-    "api/weather-alerts.js": {
-      "maxDuration": 30
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://safetoswim-api.gregsolutions.dev/api/:path*"
     }
-  }
+  ]
 }
