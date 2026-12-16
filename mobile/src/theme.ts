@@ -21,6 +21,10 @@ export const colors = {
   unknown: '#56697A',
 };
 
+// Pin / badge colour per water type.
+export const waterColor: Record<string, string> = { coastal: '#0B6E99', lake: '#1F7A4D', river: '#2A7F8C' };
+export const waterTint: Record<string, string> = { coastal: '#E3F0F6', lake: '#DDF1E6', river: '#DDEFF1' };
+
 export const levelColor: Record<string, string> = {
   good: colors.go,
   caution: colors.caution,

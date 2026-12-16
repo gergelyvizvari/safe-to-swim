@@ -1,23 +1,24 @@
 import { ActivityIndicator, FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { locationDisplayName } from '../../../shared/locationNames.js';
-import { cardShadow, colors, fonts } from '../theme';
+import { cardShadow, colors, fonts, waterColor, waterTint } from '../theme';
 import type { Location } from '../lib/api';
 import { placeLine } from '../lib/format';
 import { Icon } from './Icon';
 
-export function SearchResults({ items, loading, empty, language, onChoose, bottomInset = 120 }: {
-  items: Location[]; loading: boolean; empty: string; language: string; onChoose: (item: Location) => void; bottomInset?: number;
+export function SearchResults({ items, loading, empty, language, onChoose, bottomInset = 120, header }: {
+  items: Location[]; loading: boolean; empty: string; language: string; onChoose: (item: Location) => void; bottomInset?: number; header?: React.ReactElement | null;
 }) {
-  if (loading && !items.length) return <ActivityIndicator style={{ marginTop: 24 }} color={colors.sea} />;
+  if (loading && !items.length && !header) return <ActivityIndicator style={{ marginTop: 24 }} color={colors.sea} />;
   return (
     <FlatList data={items} keyExtractor={item => item.id} keyboardShouldPersistTaps="handled"
       contentContainerStyle={[styles.list, { paddingBottom: bottomInset }]}
-      ListEmptyComponent={<Text style={styles.empty}>{empty}</Text>}
+      ListHeaderComponent={header ?? undefined}
+      ListEmptyComponent={header ? undefined : <Text style={styles.empty}>{empty}</Text>}
       renderItem={({ item }) => (
         <Pressable onPress={() => onChoose(item)} style={styles.item} accessibilityRole="button">
-          <View style={[styles.kind, { backgroundColor: item.waterType === 'lake' ? '#DDF1E6' : '#E3F0F6' }]}>
-            <Icon name="now" size={18} color={item.waterType === 'lake' ? colors.go : colors.sea} />
+          <View style={[styles.kind, { backgroundColor: waterTint[item.waterType ?? 'coastal'] ?? waterTint.coastal }]}>
+            <Icon name="now" size={18} color={waterColor[item.waterType ?? 'coastal'] ?? colors.sea} />
           </View>
           <View style={{ flex: 1 }}>
             <Text style={styles.name} numberOfLines={2}>{locationDisplayName(item, language)}</Text>

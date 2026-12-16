@@ -3,6 +3,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { locationDisplayName } from '../../../../shared/locationNames.js';
 import { getSafety } from '../../../../shared/safety.js';
+import { isInlandWater } from '../../../../shared/waterTypes.js';
 import { formatWindValue, windUnit } from '../../../../shared/windUnits.js';
 import { Card } from '@/components/Card';
 import { OceanHeader } from '@/components/OceanHeader';
@@ -26,13 +27,15 @@ export default function ForecastScreen() {
       const key = new Date(hour.time).toDateString();
       groups.set(key, [...(groups.get(key) ?? []), { ...hour, safety: getSafety(hour, location, t, locale, { source: data.source, isNow: false }) }]);
     }
-    return [...groups.values()].slice(0, 3);
+    // Late in the evening today has no daytime hours left; start from the next day then.
+    const daytime = (hours: any[]) => hours.some(h => { const hr = new Date(h.time).getHours(); return hr >= 6 && hr < 21 && Date.parse(h.time) >= Date.now() - 3600000; });
+    return [...groups.values()].filter(daytime).slice(0, 3);
   }, [data, location, t, locale]);
 
   const hours = (days[day] ?? []).filter(h => { const hr = new Date(h.time).getHours(); return hr >= 6 && hr <= 21; });
   const unit = windUnit(locale, pref ?? undefined);
   // Lakes have no wave model, so their bars show gusts instead.
-  const lake = location?.waterType === 'lake' || location?.marineModelSupported === false;
+  const lake = isInlandWater(location) || location?.marineModelSupported === false;
   const barHeight = (h: any) => 12 + Math.min(1, lake ? (h.gusts ?? 0) / 40 : (h.waveHeight ?? 0) / 2.2) * 60;
   const dayLabel = (hoursOfDay: any[]) => new Intl.DateTimeFormat(locale, { weekday: 'long' }).format(new Date(hoursOfDay[0].time));
 

@@ -6,6 +6,7 @@ import Svg, { Circle, Defs, Line, LinearGradient as SvgGradient, Path, Stop } fr
 import { locationDisplayName } from '../../../../shared/locationNames.js';
 import { observedWaterTemperature } from '../../../../shared/observedWaterTemperature.js';
 import { getSafety } from '../../../../shared/safety.js';
+import { isInlandWater } from '../../../../shared/waterTypes.js';
 import { findCalmestWindow } from '../../../../shared/swimOutlook.js';
 import { balatonMessages } from '../../../../shared/balatonMessages.js';
 import { classificationTone } from '../../../../shared/waterQuality.js';
@@ -46,7 +47,7 @@ export default function NowScreen() {
   const unit = windUnit(locale, windPreference ?? undefined);
   const tides = data?.tides;
   const nextTurn = tides?.events?.find((event: any) => Date.parse(event.time) > Date.now());
-  const isSea = location && location.waterType !== 'lake' && location.marineModelSupported !== false;
+  const isSea = location && !isInlandWater(location) && location.marineModelSupported !== false;
   const time = data ? new Intl.DateTimeFormat(locale, { hour: '2-digit', minute: '2-digit' }).format(new Date(data.current.time)) : '';
 
   return (

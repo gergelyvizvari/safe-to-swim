@@ -4,7 +4,7 @@ import { API_BASE } from './config';
 
 export type MapItem = { id: string; name: string; area?: string; nation: string; latitude: number; longitude: number; waterType?: string };
 
-export type Kind = 'all' | 'coastal' | 'lake';
+export type Kind = 'all' | 'coastal' | 'lake' | 'river';
 
 let catalogue: Promise<MapItem[]> | null = null;
 const indexes = new Map<Kind, Supercluster<MapItem>>();

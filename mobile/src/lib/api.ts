@@ -7,7 +7,7 @@ export type Location = {
   nation: string;
   latitude: number;
   longitude: number;
-  waterType?: 'coastal' | 'lake';
+  waterType?: 'coastal' | 'lake' | 'river';
   marineModelSupported?: boolean;
   seaBearing?: number | null;
   sources?: { type: string; adapter: string; latitude?: number; longitude?: number }[];

@@ -8,12 +8,14 @@ import type Supercluster from 'supercluster';
 
 import { locationDisplayName } from '../../../../shared/locationNames.js';
 import { placeLine } from '@/lib/format';
+import { NON_BATHING_WATERS, findNonBathingWaters } from '../../../../shared/nonBathingWaters.js';
 import { Icon } from '@/components/Icon';
+import { NonBathingWater, NotDesignatedNotice } from '@/components/NotDesignatedNotice';
 import { SearchResults } from '@/components/SearchResults';
 import { searchLocations, Location } from '@/lib/api';
 import { useAppState } from '@/lib/AppState';
 import { Kind, loadMapIndex, MapItem } from '@/lib/mapCatalogue';
-import { cardShadow, colors, fonts } from '@/theme';
+import { cardShadow, colors, fonts, waterColor } from '@/theme';
 
 const EUROPE: Region = { latitude: 50.5, longitude: 10, latitudeDelta: 30, longitudeDelta: 34 };
 const zoomFor = (region: Region) => Math.max(0, Math.min(20, Math.round(Math.log2(360 / region.longitudeDelta))));
@@ -27,6 +29,9 @@ export default function MapScreen() {
   const [region, setRegion] = useState<Region>(EUROPE);
   const [kind, setKind] = useState<Kind>('all');
   const [selected, setSelected] = useState<MapItem | null>(null);
+  const [water, setWater] = useState<NonBathingWater | null>(null);
+  // The tap that picks a search result also reaches the map once the list closes; ignore it.
+  const chosenAt = useRef(0);
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<Location[]>([]);
   const [searching, setSearching] = useState(false);
@@ -54,9 +59,14 @@ export default function MapScreen() {
     mapRef.current?.animateToRegion({ latitude, longitude, latitudeDelta: delta, longitudeDelta: delta }, 450);
   }, []);
 
+  // Known non-bathing waters get warning pins on the map and a notice in search, like on the website.
+  const waters = (kind === 'all' || kind === 'lake' || kind === 'river' ? NON_BATHING_WATERS : []) as NonBathingWater[];
+  const matchingWaters = (query.trim() ? findNonBathingWaters(query) : []) as NonBathingWater[];
+
   const openLocation = (id: string) => { setLocationId(id); router.navigate('/'); };
   const chooseResult = (item: Location) => {
-    Keyboard.dismiss(); setQuery('');
+    chosenAt.current = Date.now();
+    Keyboard.dismiss(); setQuery(''); setWater(null);
     setSelected({ id: item.id, name: item.name, area: item.area, nation: item.nation, latitude: item.latitude, longitude: item.longitude, waterType: item.waterType });
     focus(item.latitude, item.longitude);
   };
@@ -68,12 +78,12 @@ export default function MapScreen() {
     focus(position.coords.latitude, position.coords.longitude, 0.6);
   };
 
-  const filters: [Kind, string][] = [['all', t('lake.all')], ['coastal', t('lake.coastal')], ['lake', t('lake.lake')]];
+  const filters: [Kind, string][] = [['all', t('lake.all')], ['coastal', t('lake.coastal')], ['lake', t('lake.lake')], ['river', t('lake.river')]];
 
   return (
     <View style={styles.page}>
       <MapView ref={mapRef} style={StyleSheet.absoluteFill} initialRegion={EUROPE} onRegionChangeComplete={setRegion}
-        showsUserLocation rotateEnabled={false} pitchEnabled={false} onPress={() => setSelected(null)}>
+        showsUserLocation rotateEnabled={false} pitchEnabled={false} onPress={() => { if (Date.now() - chosenAt.current < 800) return; setSelected(null); setWater(null); }}>
         {clusters.map(feature => {
           const [longitude, latitude] = feature.geometry.coordinates;
           const props: any = feature.properties;
@@ -91,12 +101,18 @@ export default function MapScreen() {
           const item = props as MapItem;
           const active = selected?.id === item.id;
           return (
-            <Marker key={item.id} coordinate={{ latitude, longitude }} tracksViewChanges={false} onPress={e => { e.stopPropagation(); setSelected(item); }}
+            <Marker key={item.id} coordinate={{ latitude, longitude }} tracksViewChanges={false} onPress={e => { e.stopPropagation(); setWater(null); setSelected(item); }}
               accessibilityLabel={item.name}>
-              <View style={[styles.pin, { backgroundColor: item.waterType === 'lake' ? colors.go : colors.sea }, active && styles.pinActive]} />
+              <View style={[styles.pin, { backgroundColor: waterColor[item.waterType ?? 'coastal'] ?? colors.sea }, active && styles.pinActive]} />
             </Marker>
           );
         })}
+        {waters.map(w => (
+          <Marker key={w.id} coordinate={{ latitude: w.latitude, longitude: w.longitude }} tracksViewChanges={false} accessibilityLabel={w.name}
+            onPress={e => { e.stopPropagation(); setSelected(null); setWater(w); }}>
+            <View style={[styles.warnPin, water?.id === w.id && styles.pinActive]}><Text style={styles.warnText}>!</Text></View>
+          </Marker>
+        ))}
       </MapView>
 
       <View style={[styles.top, { paddingTop: insets.top + 8 }]} pointerEvents="box-none">
@@ -119,11 +135,16 @@ export default function MapScreen() {
 
       {query.trim() ? (
         <View style={[styles.results, { top: insets.top + 118 }]}>
-          <SearchResults items={results} loading={searching} empty={t('locationPicker.empty')} language={language} onChoose={chooseResult} />
+          <SearchResults items={results} loading={searching} empty={t('locationPicker.empty')} language={language} onChoose={chooseResult}
+            header={matchingWaters.length ? <View style={{ gap: 8, marginBottom: 8 }}>{matchingWaters.map(w => <NotDesignatedNotice key={w.id} water={w} t={t} />)}</View> : null} />
         </View>
       ) : null}
 
       {!index && !failed ? <View style={styles.loading}><ActivityIndicator color={colors.sea} /><Text style={styles.loadingText}>{t('locationPicker.mapLoading')}</Text></View> : null}
+
+      {water && !query.trim() ? (
+        <View style={styles.preview}><NotDesignatedNotice water={water} t={t} /></View>
+      ) : null}
 
       {selected && !query.trim() ? (
         <View style={styles.preview}>
@@ -132,8 +153,8 @@ export default function MapScreen() {
               <Text style={styles.previewName} numberOfLines={2}>{locationDisplayName(selected, language)}</Text>
               <Text style={styles.previewArea} numberOfLines={2}>{placeLine(selected?.area, selected?.nation)}</Text>
             </View>
-            <View style={[styles.badge, { backgroundColor: selected.waterType === 'lake' ? colors.go : colors.sea }]}>
-              <Text style={styles.badgeText}>{selected.waterType === 'lake' ? t('lake.lake') : t('lake.coastal')}</Text>
+            <View style={[styles.badge, { backgroundColor: waterColor[selected.waterType ?? 'coastal'] ?? colors.sea }]}>
+              <Text style={styles.badgeText}>{t(`lake.${selected.waterType ?? 'coastal'}`)}</Text>
             </View>
           </View>
           <Pressable style={styles.open} onPress={() => openLocation(selected.id)} accessibilityRole="button">
@@ -162,6 +183,8 @@ const styles = StyleSheet.create({
   cluster: { alignItems: 'center', justifyContent: 'center', backgroundColor: colors.sea, borderWidth: 3, borderColor: '#FFFFFF' },
   clusterText: { fontFamily: fonts.bold, fontSize: 13, color: '#FFFFFF' },
   pin: { width: 18, height: 18, borderRadius: 9, borderWidth: 3, borderColor: '#FFFFFF' },
+  warnPin: { width: 24, height: 24, borderRadius: 12, borderWidth: 3, borderColor: '#FFFFFF', backgroundColor: colors.caution, alignItems: 'center', justifyContent: 'center' },
+  warnText: { fontFamily: fonts.bold, fontSize: 12, color: '#FFFFFF', lineHeight: 14 },
   pinActive: { width: 26, height: 26, borderRadius: 13, borderColor: colors.seaDeep },
   preview: { position: 'absolute', left: 12, right: 12, bottom: 110, backgroundColor: '#FFFFFF', borderRadius: 20, padding: 14, gap: 12, ...cardShadow, shadowOpacity: 0.18 },
   previewName: { fontFamily: fonts.semibold, fontSize: 17, color: colors.ink },
