@@ -46,10 +46,6 @@ services:
       SOURCE_CHECK_INTERVAL_SECONDS: "60"
       RESEND_API_KEY: ${RESEND_API_KEY:-}
       RESEND_FROM_EMAIL: ${RESEND_FROM_EMAIL:-}
-      # Only for the one-off copy from Supabase (scripts/copy-database.mjs); the API ignores them
-      # while DATABASE_REST_URL is set. Remove them in Coolify after the copy.
-      SUPABASE_URL: ${SUPABASE_URL:-}
-      SUPABASE_SECRET_KEY: ${SUPABASE_SECRET_KEY:-}
     depends_on:
       - postgrest
     restart: unless-stopped

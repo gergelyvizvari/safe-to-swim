@@ -28,9 +28,10 @@ then prints source and target row counts per table:
 TARGET_REST_URL=<postgrest URL> TARGET_JWT_SECRET=<SERVICE_PASSWORD_64_JWT> node --env-file=.env.supabase.local scripts/copy-database.mjs
 ```
 
-PostgREST is not public, so run it inside the stack: add `SUPABASE_URL` and `SUPABASE_SECRET_KEY` to the Coolify variables,
-redeploy, open the Terminal of the `api` container and run `node scripts/copy-database.mjs`. Inside the container the target
-defaults to the stack's own PostgREST and JWT secret. Remove the two Supabase variables afterwards.
+PostgREST is not public, so run it inside the stack: temporarily add `SUPABASE_URL: ${SUPABASE_URL:-}` and
+`SUPABASE_SECRET_KEY: ${SUPABASE_SECRET_KEY:-}` to the api service in `docker-compose.yml`, set both in the Coolify variables, redeploy, open the Terminal of the `api` container and run `node scripts/copy-database.mjs`. Inside the container the target
+defaults to the stack's own PostgREST and JWT secret. Afterwards remove them from the compose file first (Coolify refuses to delete variables the compose file uses), then in Coolify.
+Done on 2026-12-16: all 8 tables copied to the Hetzner stack with matching counts.
 
 Tested locally on 2026-12-16 with OrbStack: all 8 tables copied with matching counts (21 113 locations, 57 996 location sources),
 the catalogue, detail, search and observations endpoints answered, and the 60-second source checks wrote `source_state`.
