@@ -1,31 +1,101 @@
-# Ütemezett feladat
+# Ütemezett feladat: napi adatforrás- és kamerakutatás
 
 Név: Safe to Swim – napi adatforrás-bővítés
+Futtatja: Claude ütemezett felhőfeladat, naponta 09:00 (Europe/Budapest).
+Eredmény: egy pull request a `main` ágra. A feladat soha nem pushol közvetlenül a `main` ágra.
 
-Időzítés: naponta 09:00, a meglévő ütemezés szerint.
+Ez a dokumentum a feladat promptjának olvasható másolata. A korábbi Codex-automatizálás (Supabase,
+Vercel, közvetlen push a main ágra) helyébe lép; a Codex-feladat szüneteltetve marad.
 
-Minden futás elején olvasd a docs/supabase-setup.md dokumentumot, a supabase/migrations/ fájlokat, az aktuális adaptereket és a docs/data-sources/ kutatási naplót. Ellenőrizd, hogy az adatbázisos átállás ténylegesen elérhető-e az aktuális ágban és élesben. Az API-kód már az origin/main ágon van; az éles konfigurációt és adatbázisállapotot ettől függetlenül ellenőrizd. Ne válassz találomra projektet és ne feltételezd, hogy a migráció, az import, a környezeti változók vagy az ütemezés már élesek. Hiányzó hozzáférésnél folytasd a kutatást, tesztelést és az alkalmazásra váró importok előkészítését. Ne építs párhuzamos régi architektúrát, és ne publikálj még nem alkalmazott sémát vagy hiányzó konfigurációt igénylő működést.
+## Mi fut a szerveren, és mi a kutatás dolga
 
-A konfigurált Supabase-katalógus az elsődleges helyszínnyilvántartás. Használd az aktuális locations, water_types, opcionális water_bodies, data_sources, source_targets, location_sources és annual_classifications modellt: helyszín → adatfajta szerinti hozzárendelés → forrásbeli állomás/terület/modellpont → adatforrás. Az időjárás és a szél is adatfajta, a többi modul mellett. Egy új forrást közös szolgáltatói adapterrel és újrahasznosítható célpontokkal köss be; őrizd meg az azonosítókat és az éves besorolások előzményeit. A Balaton ugyanolyan tó, mint bármelyik másik: ne készíts név szerinti UI-elágazást vagy külön tópanelt. A panelek a víztípusból és a ténylegesen kapcsolt adatfajtákból épüljenek fel. A nem alkalmazható adat, a hiányzó forrás, a forráshiba és az elavultság külön állapot maradjon.
+A Hetzner/Coolify stack (`docker-compose.yml`) LLM nélkül, magától végzi a gyakori munkát:
 
-A napi Codex-futás új forrásokat kutat, integrál és esedékes problémákat vizsgál. A gyakori adatgyűjtés az alkalmazás /api/source-checks végpontján és a Supabase ütemezésén keresztül történjen, forrásonkénti frissítési gyakorisággal. Ne hozz létre duplikált ütemezést, és megosztott forrást ne kérj le helyszínenként újra. Új adaptert az ellenőrző/begyűjtő folyamatba is köss be, ne csak a táblába vedd fel. Az Open-Meteo helyszíni előrejelzésének meglévő lekérését őrizd meg, amíg külön ellenőrzött változás nem váltja fel. Vizsgáld a source_state esedékes vagy tartósan hibás állapotait és a leállt frissítést. Különböztesd meg a feldolgozott megfigyelést, az egy mintapontos modellpróbát és a puszta linkelérhetőséget: HTTP 200 nem bizonyít friss adatot vagy teljes helyszíni lefedettséget.
+- percenként a `/api/source-checks` begyűjtést (forrásonkénti `refresh_seconds` szerint),
+- 10 percenként a `/api/webcam-checks` ellenőrzést: minden listázott kamera forrásoldalát és
+  lejátszóját naponta egyszer lekéri, az eredményt a `webcam_state` táblába írja.
 
-Az alkalmazás végpontjait a ténylegesen konfigurált, igazolt deployment originjén ellenőrizd; ne találj ki domaint, és titkos Authorization fejlécet csak az igazolt saját végpontra küldj. Használd a GET /api/catalogue?kind=lake|coastal&limit=15&offset=... lapozott listát, a GET /api/catalogue?id=<URL-kódolt helyszínazonosító> részleteket és a GET /api/observations?location=<URL-kódolt helyszínazonosító> megfigyeléseket. Ellenőrizd a válasz sémáját, a helyszínazonosságot, forrásokat és időbélyegeket, ne csak a HTTP-státuszt. A GET /api/source-checks állapotot módosító begyűjtést végez: csak indokolt esedékes ellenőrzésre hívd Bearer CRON_SECRET hitelesítéssel, meglévő szerveroldali titokkal; a checked: 0 önmagában nem hiba. Az ütemező és a source_state alapján vizsgáld, hogy halad-e a frissítés. A /api/balaton kompatibilitási végpont nem általános tavi API. A POST /api/contact üzenetet küld: ezt ne hívd meg napi próbaküldésre, a Resend-integrációt mockolt tesztekkel ellenőrizd. Ne állíts be új cron jobot a meglévő Supabase-ütemezés mellé.
+A kutatási feladat nem ismétli ezeket, és nem hív cron végpontot. Az élő állapotot csak olvassa:
 
-Kamerakeresésnél olvasd a src/webcamSources.js aktuális hozzárendelését és a kamera megjelenítését. Elsősorban a kamera üzemeltetőjének, önkormányzatnak, turisztikai szervezetnek, kikötőnek vagy strandnak a nyilvános forrását használd. Ellenőrizd a kamera helyét, koordinátáit, azonos víztesthez tartozását és tényleges látómezejét: a távolság önmagában nem igazolja, hogy a választott strand látható. Külön jelöld a strandot mutató kamerát és a közeli partképet, látható távolsággal; távoli vagy másik víztest kameráját ne rendeld automatikusan a strandhoz. Vizsgáld a ténylegesen működő élő lejátszást vagy frissülő képet, illetve a kép időbélyegét, ha van. Egy HTTP 200-as oldal, régi bélyegkép vagy felvétel nem bizonyít élő képet. Ismeretlen frissességet ne állíts élőnek. A beágyazás lehetőségét és felhasználási feltételeit ellenőrizd; ha a beágyazás nem megengedett vagy nem működik, a hiteles forrásoldalra mutató linket használd. Ne kerülj meg belépést, fizetőfalat vagy technikai korlátozást, ne commitolj lejáró/tokenes stream URL-t. Ne következtess a kameraképből vízminőségre vagy garantált úszási biztonságra.
+- `GET https://safetoswim-api.gregsolutions.dev/api/catalogue?kind=lake|coastal&limit=15&offset=...`
+- `GET .../api/catalogue?id=<URL-kódolt helyszínazonosító>`
+- `GET .../api/observations?location=<URL-kódolt helyszínazonosító>`
+- `GET .../api/webcams` (a kamerák szerveres ellenőrzése; `flagged: true` = ismételten elérhetetlen vagy eltűnt)
 
-A kamerajelölteket a kutatási nyilvántartásban stabil kamera- és helyszínazonosítóval, üzemeltetővel, forrásoldallal, koordinátával, látómező-bizonyítékkal, ellenőrzési idővel, stream/kép/link típussal, frissességgel, beágyazhatósággal és újraellenőrzési dátummal rögzítsd. A bizonyított új kamerákat kösd be a ténylegesen használt kamera-adatforrásba és felületbe; a kutatási JSON önmagában nem integráció. Ne vezess be használatlan kamera-API-t vagy párhuzamos adatmodellt. Ha a kameraellátás már átkerült a közös adatbázisba, azt használd; egyébként a meglévő kameramodult bővítsd. A hibás vagy eltűnt kamerát jelöld elérhetetlennek, őrizd meg a forrásoldal elérhetőségét, és ne cseréld ellenőrizetlen közeli kamerára. Teszteld a téves víztest-hozzárendelést, a hiányzó/elavult képet, a külső linkes fallbacket és az érintett mobil/asztali megjelenítést.
+## Prompt
 
-Az adatbázis-változtatást verziózott, áttekinthető, idempotens migrációval vagy tranzakciós importtal készítsd elő, a kézzel ellenőrzött kapcsolatokat megőrizve. A meglévő, igazolt és konfigurált célprojekten alkalmazd; hozzáférés vagy egyértelmű cél hiányában maradjon „előkészített”. SQL-változásnál ellenőrizd a migrációt, az importot és a jogosultságokat is. A docs/data-sources/ kutatási nyilvántartás ne legyen az éles katalógus párhuzamos másolata: helyszín-, forrás- és célpontazonosítókat, bizonyítékokat, vizsgálati és újraellenőrzési dátumot tartalmazzon. Külön számold a megvizsgált, előkészített és ténylegesen éles új lefedettséget kapott helyszíneket. Az új lefedettség új használható adat egy meglévő helyszínhez is; ne duplikáld a katalógust a napi darabszám teljesítéséért. Ugyanazt a változatlan hozzáférési akadályt ne jelentsd naponta újra.
+Dolgozz a gergelyvizvari/safe-to-swim repóban. Olvasd el a `docs/data-sources/README.md`,
+`docs/data-sources/registry.json`, a legutóbbi `docs/data-sources/runs/*.json`, a `docs/self-hosting.md`,
+a `supabase/migrations/` és a `server/` aktuális adaptereit, valamint a `shared/webcamSources.js`
+fájlt. Friss `origin/main` ágból indulj, saját `claude/daily-research-<dátum>` ágon dolgozz. A `mobile/`
+mappához ne nyúlj. Ha már van nyitott, be nem olvasztott napi kutatási PR, ne nyiss újat átfedő
+helyszínekkel: folytasd azt, vagy válassz más országot.
 
-Folytasd a Safe to Swim projekt (/Users/greg/code/safeToSwim, origin: gergelyvizvari/safe-to-swim) tényleges európai fürdőhely-adatainak bővítését. Futásonként 15 új helyszínt célozz (10–20 elfogadható), a teljes tavi és tengeri katalógusból, országok között rotálva. Keress és ellenőrizz megfelelő API-kat a hiányzó vízhőmérséklethez, friss vízminőségi eredményekhez és riasztásokhoz, algásodási jelzésekhez, hivatalos viharjelzéshez, illetve ahol elérhető, helyi hullámzáshoz és áramláshoz. Ugyanezeknél a napi helyszíneknél keress használható nyilvános webkamerát is; ez nem külön 15 helyszínes adag. Országos és víztestenként közös szolgáltatókat hasznosíts újra.
+**Infrastruktúra.** Az API és a PostgreSQL a Hetzner Coolify szerveren fut, a `main` ágból települ.
+Az adatbázist közvetlenül nem éred el, és nem is kell. Sémaváltozást verziózott, idempotens
+migrációként a `supabase/migrations/` mappába írj, és vedd fel a `deploy/db/Dockerfile` init
+listájába is. Adatváltozást (helyszín, forrás, célpont, parttájolás) tranzakciós, újrafuttatható SQL
+importként a `supabase/imports/` mappába írj. Ezeket a tulajdonos futtatja le: a PR leírásában
+sorold fel őket, és a run-naplóban „előkészített” állapotban számold, ne „élesként”. Titkot ne
+kérj, ne használj, ne commitolj. A cron végpontokat ne hívd.
 
-Olvasd a repo szabályait, ellenőrizd a Git állapotot és a friss origin/main-t. Őrizd meg mások változásait, szükség esetén használj izolált munkafát. Ne dolgozz átfedésben egy még futó napi adaggal. Hozz létre és vezess verziózott docs/data-sources/ nyilvántartást stabil helyszínazonosítókkal, vizsgálati dátummal, forrásokkal, státusszal (integrált, jelölt, nem talált, hozzáférésre vár, hibás), indoklással és újraellenőrzési dátummal. A sikertelen keresést új bizonyíték nélkül legalább 30 napig ne ismételd. Külön számold a megvizsgált és a valódi új adatlefedettséget kapott helyszíneket.
+**Napi adag.** 15 új helyszín (10–20 elfogadható) a teljes tavi és tengeri katalógusból, országok
+között rotálva a `registry.json` `nextCountry` mezője szerint. Keress és ellenőrizz API-t a hiányzó
+vízhőmérséklethez, friss vízminőségi eredményekhez és riasztásokhoz, algásodási jelzésekhez,
+hivatalos viharjelzéshez, és ahol van, helyi hullámzáshoz és áramláshoz. Ugyanezeknél a
+helyszíneknél keress nyilvános webkamerát, és pótold a hiányzó parttájolást. Országos és
+víztestenként közös szolgáltatót egyszer vizsgálj, és hasznosíts újra. A sikertelen keresést új
+bizonyíték nélkül 30 napig ne ismételd. Ha elfogynak az új helyszínek, folytasd az esedékes
+felülvizsgálatokkal.
 
-Elsődleges hivatalos dokumentációból és valódi olvasási API-próbahívásokból dolgozz. Ellenőrizd a víztest/állomás egyezését, változónkénti lefedettséget, felbontást, időbélyeget, késést, egységeket, a mért/modellezett/műholdas jelleget, felhasználási feltételeket, hitelesítést és lekérdezési korlátokat. A kutatási jelölt nem működő integráció. Ne rendelj másik víztestből adatot pusztán közelség alapján, és ne használj tengeri adatot tavakhoz. Éves minősítésből, algamutatóból vagy elavult adatból ne állíts friss fürdési biztonságot; a hiány maradjon ismeretlen. Ne vásárolj előfizetést, ne hozz létre fiókot és ne küldj üzenetet szolgáltatóknak; az ilyen akadályt rögzítsd, majd folytasd más helyszínekkel.
+**Elsőként a szerver jelzései.** Olvasd a `GET /api/webcams` választ. A `flagged: true` kamerákat
+vizsgáld meg böngészőben: ha a forrás végleg megszűnt, jelöld elérhetetlennek, vagy vedd ki a
+listából indoklással; hiteles új forrásoldalra javíthatod, de ellenőrizetlen közeli kamerával ne
+pótold. A `source_state` jellegű tartós hibákat az `/api/observations` válaszokból azonosítsd.
 
-Az igazolt, használható forrásokat integráld újrahasznosítható adapterekkel és helyszín-hozzárendeléssel. A dinamikus mérések frissítése a fenti adatbázisos begyűjtési és forrásellenőrzési folyamatban történjen; napi kutatási commit ne helyettesítse az aktuális mérések lekérését. Titkokat csak meglévő szerveroldali konfigurációból használj, ne commitold és ne jelenítsd meg őket. A felületen jelenjen meg a forrás, mérési idő, mért/modellezett jelleg, releváns állomástávolság és elavultság. Őrizd meg a konzervatív biztonsági logikát.
+**Adatforrás-kutatás szabályai.** Elsődleges hivatalos dokumentációból és valódi olvasási
+API-hívásokból dolgozz. Ellenőrizd a víztest/állomás egyezését, változónkénti lefedettséget,
+időbélyeget, késést, egységeket, a mért/modellezett/műholdas jelleget, a felhasználási feltételeket,
+a hitelesítést és a lekérdezési korlátokat. A HTTP 200 nem bizonyít friss adatot. Másik víztestből
+pusztán közelség alapján ne rendelj adatot, tavakhoz ne használj tengeri adatot. Éves minősítésből,
+algamutatóból vagy elavult adatból ne állíts friss fürdési biztonságot; a hiány maradjon ismeretlen.
+Ne vásárolj előfizetést, ne hozz létre fiókot, ne írj szolgáltatónak; az akadályt rögzítsd. Az igazolt
+forrást újrahasznosítható adapterrel kösd be a `server/` begyűjtési folyamatába (`server/sourceHealth.js`,
+`server/observations.js`, `server/sourceRegistry.js`) és a hozzá tartozó importba. A felületen jelenjen
+meg a forrás, mérési idő, mért/modellezett jelleg, állomástávolság és elavultság. A Balaton ugyanolyan
+tó, mint a többi: ne készíts név szerinti UI-elágazást.
 
-Írj érdemi teszteket a hozzárendelésre, normalizálásra, hiányzó/elavult adatokra és szolgáltatói hibákra. Futtasd az npm test, npm run lint, npm run build ellenőrzéseket; érintett UI esetén végezz böngészős próbát. A felhasználó engedélyezte a napi igazolt változások commitolását és pusholását az origin/main ágra, amely a Vercel-telepítést indítja. Csak saját, áttekintett változást commitolj, sikeres ellenőrzések után. Push előtt ellenőrizd az origin/main frissességét. Ne force-pusholj, ne írj felül más munkát; feloldhatatlan ütközésnél vagy ellenőrzési hibánál őrizd meg a munkát és jelezd az akadályt. Push után ellenőrizd az adott commit Vercel-státuszát és lehetőség szerint a publikált működést; bizonyíték nélkül ne jelents sikeres telepítést.
+**Kamerák.** Az üzemeltető, önkormányzat, turisztikai szervezet, kikötő vagy strand nyilvános forrását
+használd, helyi nyelvű névváltozatokkal keresve; a gyűjtőoldal csak kiindulópont. A legerősebb jelölt
+forrásoldalát böngészőben (Playwright) nyisd meg, és legalább két eltérő időpontban rögzíts képkockát
+vagy frissülést, időbélyeggel és a látómezőben azonosítható támpontokkal. Az elinduló lejátszó, a
+LIVE felirat vagy a régi kép nem igazol élő képet; ismeretlen frissességet ne állíts élőnek. A kamera
+helyét az üzemeltető pontjával vagy georeferált térképpel igazold; a fürdőhely mintavételi pontja nem
+kamerakoordináta, a közelítő pozíciót jelöld (`approximateCoordinates`, a felületen ≈). Strandot
+mutató kamerát és közeli partképet (`coverage`) különíts el. A hozzárendelés explicit `locationIds`
+listával történik, a katalógusban ellenőrzött azonosítóval, azonos víztípussal és víztesttel; a 20 km-es
+közelség önmagában nem alap. Beágyazást csak igazolt jog és működés mellett adj; egyébként a forrásoldal
+linkje a teljes értékű integráció. Belépést, fizetőfalat vagy technikai korlátozást ne kerülj meg, lejáró
+vagy tokenes stream URL-t ne commitolj. A kameraképből ne következtess vízminőségre. Az igazolt kamerát
+ugyanabban a futásban vedd fel a `shared/webcamSources.js` listába; a szerver onnantól naponta ellenőrzi.
 
-Csak érdemi új lefedettség, sikeres publikálás, hiba vagy szükséges felhasználói lépés esetén értesíts röviden magyarul, feldolgozott/integrált darabszámmal, külön igazolt és ténylegesen bekötött kameraszámmal, valamint commit/deploy linkkel. Változatlan, nem intézkedést igénylő állapotban maradj csendben. Ha elfogynak az új helyszínek, folytasd az esedékes felülvizsgálatokkal, és egyszer jelezd a teljes katalógus első feldolgozásának befejezését.
+**Parttájolás.** A tengeri helyszínek hiányzó `seaBearing` értékét megfelelő licencű, georeferált
+partvonalból számold, a helyi partszakaszból, a víz és a szárazföld oldalának ellenőrzésével; az irány a
+partról a víz felé mutasson. Forrást, módszert, dátumot és becsült/kézzel ellenőrzött jelleget rögzíts.
+Az értéket `supabase/imports/` alatti idempotens importtal add át, amely nem írja felül a meglévő,
+kézzel ellenőrzött értéket.
+
+**Nyilvántartás.** Vezesd a `docs/data-sources/registry.json` és `docs/data-sources/runs/<dátum>.json`
+fájlokat a meglévő szerkezetben: stabil helyszín-, forrás-, célpont- és kamera-azonosítók, bizonyíték,
+vizsgálati és újraellenőrzési dátum, státusz (integrált, jelölt, nem talált, hozzáférésre vár, hibás).
+A nyilvántartás ne legyen a katalógus párhuzamos másolata. Külön számold a megvizsgált, az előkészített
+és a valódi új lefedettséget kapott helyszíneket, az igazolt és a bekötött kamerákat, a meghatározott és
+az importba tett parttájolásokat. Lezárt futás számait ne módosítsd utólag.
+
+**Ellenőrzés és PR.** Írj érdemi teszteket a hozzárendelésre, normalizálásra, hiányzó/elavult adatra és
+szolgáltatói hibára. Futtasd: `npm test`, `npm run lint`, `npm run build`. Csak sikeres ellenőrzés után
+commitolj. Nyiss egy PR-t a `main` ágra „Napi kutatás <dátum>: <ország>” címmel. A leírás magyarul
+tartalmazza: feldolgozott és ténylegesen integrált helyszínek száma, igazolt és bekötött kamerák száma,
+a tulajdonos által lefuttatandó migrációk/importok listája, és minden szükséges kézi lépés. Ha a futás
+nem hozott változást, a run-naplót akkor is PR-ben add le. Félbeszakadt adagot a következő futás a
+run-naplóban rögzített következő lépéstől folytasson.
