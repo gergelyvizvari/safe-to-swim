@@ -20,6 +20,7 @@
     "cheerio": "^1.2.0",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.468.0",
+    "pg": "^8.23.1",
     "react": "latest",
     "react-dom": "latest",
     "typescript": "latest",
