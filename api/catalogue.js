@@ -9,7 +9,8 @@ export default async function handler(req, res) {
   try {
     if (params.get('map') === 'true') {
       const items = await getMapCatalogue()
-      res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=300')
+      // The catalogue changes only on import: the CDN serves a stale copy while it refreshes in the background.
+      res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=3600, stale-while-revalidate=86400')
       return res.status(200).json(items)
     }
     if (params.has('id')) {

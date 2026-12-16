@@ -46,11 +46,14 @@ export async function searchCatalogue(options) {
 
 export async function getLocation(id) {
   if (hasDatabase()) {
-    const rows = await database(`locations?id=eq.${encodeURIComponent(id)}&active=eq.true&limit=1`)
+    // Independent lookups run in parallel: three sequential round trips made detail loads take ~1.4 s.
+    const [rows, bindings, classifications] = await Promise.all([
+      database(`locations?id=eq.${encodeURIComponent(id)}&active=eq.true&limit=1`),
+      getBindings(id),
+      database(`annual_classifications?location_id=eq.${encodeURIComponent(id)}&order=year.desc&limit=1`),
+    ])
     if (!rows[0]) return null
     const row = rows[0]
-    const bindings = await getBindings(id)
-    const classifications = await database(`annual_classifications?location_id=eq.${encodeURIComponent(id)}&order=year.desc&limit=1`)
     const annual = classifications[0]
     return { ...row.metadata, id: row.id, name: row.name, area: row.area, nation: row.nation, latitude: row.latitude, longitude: row.longitude, waterType: row.water_type,
       ...(annual ? { classification: annual.classification, classificationYear: annual.year, source: annual.source_id } : {}),
@@ -74,6 +77,8 @@ export async function getBindings(id) {
   return location ? initialBindings(location) : []
 }
 
+const MAP_PAGE_SIZE = 1000
+const MAP_PARALLEL_PAGES = 8
 let mapIndex
 let mapIndexExpires = 0
 export async function getMapCatalogue() {
@@ -83,13 +88,16 @@ export async function getMapCatalogue() {
       let items
       if (hasDatabase()) {
         items = []
-        // Keyset pagination avoids the search endpoint's 500-location cap.
-        let lastId = ''
-        while (true) {
-          const rows = await database(`locations?active=eq.true&select=id,name,area,nation,latitude,longitude,water_type,nameRecord:metadata->nameRecord,seaBearing:metadata->seaBearing,shoreOrientation:metadata->shoreOrientation&order=id&limit=1000${lastId ? `&id=gt.${encodeURIComponent(lastId)}` : ''}`)
-          items.push(...rows.map(({ water_type, ...row }) => ({ ...row, waterType: water_type })))
-          if (!rows.length) break
-          lastId = rows.at(-1).id
+        // Pages are fetched several at a time: ~22 sequential 1000-row requests took ~13 s on a cold start.
+        // Rows are ordered by id and the catalogue changes only on import, so offset pages are stable.
+        const select = 'id,name,area,nation,latitude,longitude,water_type,nameRecord:metadata->nameRecord,seaBearing:metadata->seaBearing,shoreOrientation:metadata->shoreOrientation'
+        const page = offset => database(`locations?active=eq.true&select=${select}&order=id&limit=${MAP_PAGE_SIZE}&offset=${offset}`)
+        for (let start = 0, done = false; !done; start += MAP_PAGE_SIZE * MAP_PARALLEL_PAGES) {
+          const pages = await Promise.all(Array.from({ length: MAP_PARALLEL_PAGES }, (_, i) => page(start + i * MAP_PAGE_SIZE)))
+          for (const rows of pages) {
+            items.push(...rows.map(({ water_type, ...row }) => ({ ...row, waterType: water_type })))
+            if (rows.length < MAP_PAGE_SIZE) { done = true; break }
+          }
         }
       } else {
         const { COASTAL_LOCATIONS } = await localCatalogue()
