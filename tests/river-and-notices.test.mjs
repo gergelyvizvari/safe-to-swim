@@ -39,3 +39,12 @@ test('searching a known non-bathing water returns a notice', async () => {
   assert.equal(result.total, 0)
   assert.equal(result.notices[0].reason, 'protected')
 })
+
+test('a water-type import only carries that category and its bindings', async () => {
+  const { buildImport } = await import('../scripts/import-catalogue.mjs')
+  const tables = buildImport({ waterType: 'lake' })
+  assert.ok(tables.locations.length > 0)
+  assert.ok(tables.locations.every(row => row.water_type === 'lake'))
+  const ids = new Set(tables.locations.map(row => row.id))
+  assert.ok(tables.location_sources.every(row => ids.has(row.location_id)))
+})
