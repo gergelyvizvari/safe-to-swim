@@ -30,7 +30,11 @@ const endpoint = (base, key) => async (path, { method = 'GET', body, prefer } = 
   return response.status === 204 || response.status === 201 && !prefer?.includes('return=representation') ? null : response.json()
 }
 
-const { SUPABASE_URL, SUPABASE_SECRET_KEY, TARGET_REST_URL, TARGET_JWT_SECRET } = process.env
+// Inside the API container the target defaults to the stack's own PostgREST and JWT secret,
+// so only the Supabase settings have to be added: node scripts/copy-database.mjs
+const { SUPABASE_URL, SUPABASE_SECRET_KEY } = process.env
+const TARGET_REST_URL = process.env.TARGET_REST_URL || process.env.DATABASE_REST_URL
+const TARGET_JWT_SECRET = process.env.TARGET_JWT_SECRET || process.env.PGRST_JWT_SECRET
 const TARGET_SERVICE_TOKEN = process.env.TARGET_SERVICE_TOKEN || (TARGET_JWT_SECRET ? serviceToken(TARGET_JWT_SECRET) : '')
 if (!SUPABASE_URL || !SUPABASE_SECRET_KEY || !TARGET_REST_URL || !TARGET_SERVICE_TOKEN) throw new Error('Set SUPABASE_URL, SUPABASE_SECRET_KEY, TARGET_REST_URL and TARGET_SERVICE_TOKEN or TARGET_JWT_SECRET')
 const source = endpoint(`${SUPABASE_URL.replace(/\/$/, '')}/rest/v1`, SUPABASE_SECRET_KEY)
