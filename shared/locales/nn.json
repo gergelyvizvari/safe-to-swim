@@ -635,5 +635,12 @@
     "remove": "Fjern {name} frå favorittar",
     "empty": "Ingen favorittar enno. Lagre ein badeplass med stjerneknappen.",
     "saveFailed": "Favorittane kunne ikkje lagrast i denne nettlesaren. Endringar blir berre tekne vare på i denne økta."
+  },
+  "app": {
+    "forecastTab": "Prognose",
+    "mapTab": "Kart",
+    "settings": "Innstillingar",
+    "language": "Språk",
+    "website": "Safe to Swim på nett"
   }
 }

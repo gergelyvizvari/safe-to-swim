@@ -635,5 +635,12 @@
     "remove": "Hiq {name} nga të preferuarat",
     "empty": "Ende nuk ka vende të preferuara. Ruaj një vend larjeje me butonin e yllit.",
     "saveFailed": "Të preferuarat nuk mund të ruheshin në këtë shfletues. Ndryshimet mbeten vetëm gjatë këtij sesioni."
+  },
+  "app": {
+    "forecastTab": "Parashikimi",
+    "mapTab": "Harta",
+    "settings": "Cilësimet",
+    "language": "Gjuha",
+    "website": "Safe to Swim në ueb"
   }
 }

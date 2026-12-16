@@ -635,5 +635,12 @@
     "remove": "Ta bort {name} från favoriter",
     "empty": "Inga favoriter ännu. Spara en badplats med stjärnknappen.",
     "saveFailed": "Favoriterna kunde inte sparas i den här webbläsaren. Ändringarna behålls bara under den här sessionen."
+  },
+  "app": {
+    "forecastTab": "Prognos",
+    "mapTab": "Karta",
+    "settings": "Inställningar",
+    "language": "Språk",
+    "website": "Safe to Swim på webben"
   }
 }

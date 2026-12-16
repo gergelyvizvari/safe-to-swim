@@ -635,5 +635,12 @@
     "remove": "Usuń {name} z ulubionych",
     "empty": "Nie masz jeszcze ulubionych miejsc. Zapisz kąpielisko przyciskiem z gwiazdką.",
     "saveFailed": "Nie udało się zapisać ulubionych w tej przeglądarce. Zmiany pozostają tylko w tej sesji."
+  },
+  "app": {
+    "forecastTab": "Prognoza",
+    "mapTab": "Mapa",
+    "settings": "Ustawienia",
+    "language": "Język",
+    "website": "Safe to Swim w sieci"
   }
 }

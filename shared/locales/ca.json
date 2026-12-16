@@ -635,5 +635,12 @@
     "remove": "Elimina {name} dels preferits",
     "empty": "Encara no hi ha preferits. Desa un lloc de bany amb el botó d’estrella.",
     "saveFailed": "No s’han pogut desar els preferits en aquest navegador. Els canvis només es conserven durant aquesta sessió."
+  },
+  "app": {
+    "forecastTab": "Previsió",
+    "mapTab": "Mapa",
+    "settings": "Configuració",
+    "language": "Idioma",
+    "website": "Safe to Swim al web"
   }
 }

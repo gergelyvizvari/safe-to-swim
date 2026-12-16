@@ -635,5 +635,12 @@
     "remove": "Poista {name} suosikeista",
     "empty": "Ei vielä suosikkeja. Tallenna uimapaikka tähtipainikkeella.",
     "saveFailed": "Suosikkeja ei voitu tallentaa tähän selaimeen. Muutokset säilyvät vain tämän istunnon ajan."
+  },
+  "app": {
+    "forecastTab": "Ennuste",
+    "mapTab": "Kartta",
+    "settings": "Asetukset",
+    "language": "Kieli",
+    "website": "Safe to Swim verkossa"
   }
 }

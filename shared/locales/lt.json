@@ -635,5 +635,12 @@
     "remove": "Pašalinti {name} iš mėgstamiausių",
     "empty": "Mėgstamiausių vietų dar nėra. Išsaugok maudyklą žvaigždutės mygtuku.",
     "saveFailed": "Šioje naršyklėje nepavyko išsaugoti mėgstamiausių vietų. Pakeitimai išliks tik šio seanso metu."
+  },
+  "app": {
+    "forecastTab": "Prognozė",
+    "mapTab": "Žemėlapis",
+    "settings": "Nustatymai",
+    "language": "Kalba",
+    "website": "Safe to Swim internete"
   }
 }

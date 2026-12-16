@@ -635,5 +635,12 @@
     "remove": "Odstrani {name} iz priljubljenih",
     "empty": "Še ni priljubljenih mest. Kopališče shrani z gumbom z zvezdico.",
     "saveFailed": "Priljubljenih mest ni bilo mogoče shraniti v tem brskalniku. Spremembe se ohranijo samo v tej seji."
+  },
+  "app": {
+    "forecastTab": "Napoved",
+    "mapTab": "Zemljevid",
+    "settings": "Nastavitve",
+    "language": "Jezik",
+    "website": "Safe to Swim na spletu"
   }
 }

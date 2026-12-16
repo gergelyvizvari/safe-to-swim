@@ -635,5 +635,12 @@
     "remove": "Remove {name} e locis dilectis",
     "empty": "Nulla loca dilecta adhuc. Locum natandi per bullam stellae serva.",
     "saveFailed": "Loca dilecta in hoc navigatro servari non potuerunt. Mutationes tantum per hanc sessionem manent."
+  },
+  "app": {
+    "forecastTab": "Praedictio",
+    "mapTab": "Charta",
+    "settings": "Optiones",
+    "language": "Lingua",
+    "website": "Safe to Swim in interreti"
   }
 }

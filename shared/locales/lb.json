@@ -635,5 +635,12 @@
     "remove": "{name} aus de Favoritten ewechhuelen",
     "empty": "Nach keng Favoritten. Späicher eng Buedplaz mam Stäreknäppchen.",
     "saveFailed": "D’Favoritte konnten an dësem Browser net gespäichert ginn. Ännerunge bleiwen nëmme fir dës Sëtzung erhalen."
+  },
+  "app": {
+    "forecastTab": "Previsioun",
+    "mapTab": "Kaart",
+    "settings": "Astellungen",
+    "language": "Sprooch",
+    "website": "Safe to Swim um Internet"
   }
 }

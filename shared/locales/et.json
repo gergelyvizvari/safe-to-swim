@@ -635,5 +635,12 @@
     "remove": "Eemalda {name} lemmikutest",
     "empty": "Lemmikuid veel pole. Salvesta supluskoht tähenupuga.",
     "saveFailed": "Lemmikuid ei saanud sellesse brauserisse salvestada. Muudatused säilivad ainult selle seansi jooksul."
+  },
+  "app": {
+    "forecastTab": "Prognoos",
+    "mapTab": "Kaart",
+    "settings": "Seaded",
+    "language": "Keel",
+    "website": "Safe to Swim veebis"
   }
 }

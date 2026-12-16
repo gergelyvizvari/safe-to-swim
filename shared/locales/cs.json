@@ -635,5 +635,12 @@
     "remove": "Odebrat {name} z oblíbených",
     "empty": "Zatím nemáte oblíbená místa. Uložte koupaliště tlačítkem s hvězdičkou.",
     "saveFailed": "Oblíbené se nepodařilo uložit v tomto prohlížeči. Změny zůstanou zachovány pouze v této relaci."
+  },
+  "app": {
+    "forecastTab": "Předpověď",
+    "mapTab": "Mapa",
+    "settings": "Nastavení",
+    "language": "Jazyk",
+    "website": "Safe to Swim na webu"
   }
 }

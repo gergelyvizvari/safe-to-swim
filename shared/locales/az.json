@@ -635,5 +635,12 @@
     "remove": "{name} məkanını sevimlilərdən sil",
     "empty": "Hələ sevimli məkan yoxdur. Ulduz düyməsi ilə çimmə yerini yadda saxla.",
     "saveFailed": "Sevimlilər bu brauzerdə saxlanıla bilmədi. Dəyişikliklər yalnız bu sessiya ərzində qalır."
+  },
+  "app": {
+    "forecastTab": "Proqnoz",
+    "mapTab": "Xəritə",
+    "settings": "Ayarlar",
+    "language": "Dil",
+    "website": "Safe to Swim internetdə"
   }
 }

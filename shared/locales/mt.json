@@ -635,5 +635,12 @@
     "remove": "Neħħi {name} mill-favoriti",
     "empty": "Għad m’hemmx favoriti. Issejvja post għall-għawm bil-buttuna tal-istilla.",
     "saveFailed": "Il-favoriti ma setgħux jiġu ssejvjati f’dan il-brawżer. Il-bidliet jinżammu biss għal din is-sessjoni."
+  },
+  "app": {
+    "forecastTab": "Tbassir",
+    "mapTab": "Mappa",
+    "settings": "Settings",
+    "language": "Lingwa",
+    "website": "Safe to Swim fuq il-web"
   }
 }

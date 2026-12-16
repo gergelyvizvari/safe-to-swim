@@ -635,5 +635,12 @@
     "remove": "Noņemt {name} no izlases",
     "empty": "Izlasē vēl nav vietu. Saglabā peldvietu ar zvaigznītes pogu.",
     "saveFailed": "Izlasi neizdevās saglabāt šajā pārlūkā. Izmaiņas saglabāsies tikai šajā sesijā."
+  },
+  "app": {
+    "forecastTab": "Prognoze",
+    "mapTab": "Karte",
+    "settings": "Iestatījumi",
+    "language": "Valoda",
+    "website": "Safe to Swim tīmeklī"
   }
 }

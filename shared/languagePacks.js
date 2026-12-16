@@ -49,6 +49,11 @@ const loaders = {
   ka: () => import('./locales/ka.js'),
 }
 
+// The mobile app bundles every pack up front (offline, no lazy chunks) and registers them here.
+export function registerLanguagePacks(entries) {
+  for (const [code, messages] of Object.entries(entries)) if (messages && !packs[code]) packs[code] = messages
+}
+
 export const isLanguageLoaded = language => Boolean(packs[resolveLanguage(language)])
 export const getMessages = language => packs[resolveLanguage(language)] ?? packs.en
 

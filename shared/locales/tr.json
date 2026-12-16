@@ -635,5 +635,12 @@
     "remove": "{name} konumunu favorilerden kaldır",
     "empty": "Henüz favori yok. Yıldız düğmesiyle bir yüzme yeri kaydet.",
     "saveFailed": "Favoriler bu tarayıcıda kaydedilemedi. Değişiklikler yalnızca bu oturum boyunca korunur."
+  },
+  "app": {
+    "forecastTab": "Tahmin",
+    "mapTab": "Harita",
+    "settings": "Ayarlar",
+    "language": "Dil",
+    "website": "Safe to Swim web'de"
   }
 }

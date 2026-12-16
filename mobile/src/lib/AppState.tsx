@@ -2,7 +2,7 @@ import { getLocales } from 'expo-localization';
 import { createContext, ReactNode, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 
 import { normalizeFavourites, favouriteRecord } from '../../../shared/favourites.js';
-import { loadLanguage, localeFor, makeTranslator, resolveLanguage } from '../../../shared/i18n.js';
+import { localeFor, makeTranslator, resolveLanguage } from '../../../shared/i18n.js';
 import { KEYS, storage } from './storage';
 import type { Location } from './api';
 
@@ -31,7 +31,6 @@ const DEFAULT_LOCATION = 'brighton';
 export function AppStateProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [language, setLanguageState] = useState(() => resolveLanguage(getLocales()[0]?.languageCode ?? 'en'));
-  const [languageVersion, setLanguageVersion] = useState(0);
   const [locationId, setLocationIdState] = useState(DEFAULT_LOCATION);
   const [favourites, setFavourites] = useState<Favourite[]>([]);
   const [windUnit, setWindUnitState] = useState<WindUnit>(null);
@@ -47,13 +46,6 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
       setReady(true);
     })();
   }, []);
-
-  // Five language packs ship in the bundle; the other 39 load on demand.
-  useEffect(() => {
-    let cancelled = false;
-    loadLanguage(language).then(() => { if (!cancelled) setLanguageVersion(v => v + 1); }).catch(() => {});
-    return () => { cancelled = true; };
-  }, [language]);
 
   const setLanguage = useCallback((value: string) => {
     const resolved = resolveLanguage(value);
@@ -94,8 +86,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     toggleFavourite,
     windUnit,
     setWindUnit,
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }), [ready, language, languageVersion, locationId, favourites, windUnit, setLanguage, setLocationId, toggleFavourite, setWindUnit]);
+  }), [ready, language, locationId, favourites, windUnit, setLanguage, setLocationId, toggleFavourite, setWindUnit]);
 
   return <AppState.Provider value={value}>{children}</AppState.Provider>;
 }

@@ -635,5 +635,12 @@
     "remove": "Fjern {name} fra favoritter",
     "empty": "Ingen favoritter endnu. Gem et badested med stjerneknappen.",
     "saveFailed": "Favoritterne kunne ikke gemmes i denne browser. Ændringerne bevares kun i denne session."
+  },
+  "app": {
+    "forecastTab": "Prognose",
+    "mapTab": "Kort",
+    "settings": "Indstillinger",
+    "language": "Sprog",
+    "website": "Safe to Swim på nettet"
   }
 }

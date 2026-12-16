@@ -635,5 +635,12 @@
     "remove": "Rimuovi {name} dai preferiti",
     "empty": "Nessun preferito. Salva un luogo di balneazione con il pulsante a stella.",
     "saveFailed": "Impossibile salvare i preferiti in questo browser. Le modifiche restano solo per questa sessione."
+  },
+  "app": {
+    "forecastTab": "Previsioni",
+    "mapTab": "Mappa",
+    "settings": "Impostazioni",
+    "language": "Lingua",
+    "website": "Safe to Swim sul web"
   }
 }

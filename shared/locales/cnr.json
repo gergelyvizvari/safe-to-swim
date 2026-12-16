@@ -635,5 +635,12 @@
     "remove": "Ukloni {name} iz favorita",
     "empty": "Još nema favorita. Sačuvaj kupalište dugmetom sa zvjezdicom.",
     "saveFailed": "Favoriti se nisu mogli sačuvati u ovom pregledaču. Promjene ostaju samo tokom ove sesije."
+  },
+  "app": {
+    "forecastTab": "Prognoza",
+    "mapTab": "Mapa",
+    "settings": "Podešavanja",
+    "language": "Jezik",
+    "website": "Safe to Swim na vebu"
   }
 }

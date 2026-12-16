@@ -635,5 +635,12 @@
     "remove": "Quitar {name} de favoritos",
     "empty": "Aún no hay favoritos. Guarda un lugar de baño con su botón de estrella.",
     "saveFailed": "No se pudieron guardar los favoritos en este navegador. Los cambios se conservan solo durante esta sesión."
+  },
+  "app": {
+    "forecastTab": "Previsión",
+    "mapTab": "Mapa",
+    "settings": "Ajustes",
+    "language": "Idioma",
+    "website": "Safe to Swim en la web"
   }
 }

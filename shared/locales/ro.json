@@ -635,5 +635,12 @@
     "remove": "Elimină {name} din favorite",
     "empty": "Nu ai încă favorite. Salvează un loc de scăldat cu butonul stea.",
     "saveFailed": "Favoritele nu au putut fi salvate în acest browser. Modificările se păstrează doar pentru această sesiune."
+  },
+  "app": {
+    "forecastTab": "Prognoză",
+    "mapTab": "Hartă",
+    "settings": "Setări",
+    "language": "Limbă",
+    "website": "Safe to Swim pe web"
   }
 }

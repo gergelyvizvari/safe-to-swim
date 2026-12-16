@@ -635,5 +635,12 @@
     "remove": "{name} eltávolítása a kedvencekből",
     "empty": "Még nincs kedvenc fürdőhelyed. A csillaggombbal menthetsz el egy helyet.",
     "saveFailed": "A kedvenceket nem sikerült menteni ebben a böngészőben. A változások csak ebben a munkamenetben maradnak meg."
+  },
+  "app": {
+    "forecastTab": "Előrejelzés",
+    "mapTab": "Térkép",
+    "settings": "Beállítások",
+    "language": "Nyelv",
+    "website": "Safe to Swim a weben"
   }
 }

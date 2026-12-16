@@ -635,5 +635,12 @@
     "remove": "Bain {name} de na ceanáin",
     "empty": "Níl aon cheanáin fós. Sábháil láthair snámha leis an gcnaipe réalta.",
     "saveFailed": "Níorbh fhéidir na ceanáin a stóráil sa bhrabhsálaí seo. Ní choinnítear na hathruithe ach don seisiún seo."
+  },
+  "app": {
+    "forecastTab": "Réamhaisnéis",
+    "mapTab": "Léarscáil",
+    "settings": "Socruithe",
+    "language": "Teanga",
+    "website": "Safe to Swim ar an ngréasán"
   }
 }

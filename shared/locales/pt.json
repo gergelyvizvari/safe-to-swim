@@ -635,5 +635,12 @@
     "remove": "Remover {name} dos favoritos",
     "empty": "Ainda não há favoritos. Guarda uma zona balnear com o botão de estrela.",
     "saveFailed": "Não foi possível guardar os favoritos neste navegador. As alterações mantêm-se apenas nesta sessão."
+  },
+  "app": {
+    "forecastTab": "Previsão",
+    "mapTab": "Mapa",
+    "settings": "Definições",
+    "language": "Idioma",
+    "website": "Safe to Swim na web"
   }
 }

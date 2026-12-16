@@ -635,5 +635,12 @@
     "remove": "Retirer {name} des favoris",
     "empty": "Aucun favori. Enregistrez un lieu de baignade avec son bouton étoile.",
     "saveFailed": "Impossible d’enregistrer les favoris dans ce navigateur. Les changements sont conservés uniquement pour cette session."
+  },
+  "app": {
+    "forecastTab": "Prévisions",
+    "mapTab": "Carte",
+    "settings": "Réglages",
+    "language": "Langue",
+    "website": "Safe to Swim sur le web"
   }
 }

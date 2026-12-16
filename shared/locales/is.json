@@ -635,5 +635,12 @@
     "remove": "Fjarlægja {name} úr uppáhaldi",
     "empty": "Engir uppáhaldsstaðir enn. Vistaðu baðstað með stjörnuhnappinum.",
     "saveFailed": "Ekki tókst að vista uppáhaldsstaði í þessum vafra. Breytingar varðveitast aðeins í þessari lotu."
+  },
+  "app": {
+    "forecastTab": "Spá",
+    "mapTab": "Kort",
+    "settings": "Stillingar",
+    "language": "Tungumál",
+    "website": "Safe to Swim á vefnum"
   }
 }

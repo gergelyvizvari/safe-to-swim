@@ -635,5 +635,12 @@
     "remove": "{name} verwijderen uit favorieten",
     "empty": "Nog geen favorieten. Bewaar een zwemlocatie met de sterknop.",
     "saveFailed": "De favorieten konden niet in deze browser worden opgeslagen. Wijzigingen blijven alleen tijdens deze sessie bewaard."
+  },
+  "app": {
+    "forecastTab": "Verwachting",
+    "mapTab": "Kaart",
+    "settings": "Instellingen",
+    "language": "Taal",
+    "website": "Safe to Swim op het web"
   }
 }

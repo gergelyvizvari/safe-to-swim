@@ -635,5 +635,12 @@
     "remove": "Remove {name} from favourites",
     "empty": "No favourites yet. Save a bathing site with its star button.",
     "saveFailed": "Your favourites could not be saved in this browser. Changes are kept only for this session."
+  },
+  "app": {
+    "forecastTab": "Forecast",
+    "mapTab": "Map",
+    "settings": "Settings",
+    "language": "Language",
+    "website": "Safe to Swim on the web"
   }
 }

@@ -635,5 +635,12 @@
     "remove": "Allontanar {name} dals favurits",
     "empty": "Anc nagins favurits. Memorisescha in lieu da far bogn cun il buttun da staila.",
     "saveFailed": "Ils favurits n’han betg pudì vegnir memorisads en quest navigatur. Las midadas restan mo per questa sessiun."
+  },
+  "app": {
+    "forecastTab": "Prognosa",
+    "mapTab": "Charta",
+    "settings": "Parameters",
+    "language": "Lingua",
+    "website": "Safe to Swim en il web"
   }
 }
