@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import { placeLine } from '@/lib/format';
 import { Icon } from '@/components/Icon';
 import { OceanHeader } from '@/components/OceanHeader';
 import { ScreenTitle } from '@/components/ScreenTitle';
@@ -19,7 +20,7 @@ export default function FavouritesScreen() {
             <View style={styles.stripe} />
             <View style={{ flex: 1 }}>
               <Text style={styles.name} numberOfLines={1}>{item.name}</Text>
-              <Text style={styles.area} numberOfLines={1}>{[item.area, item.nation].filter(Boolean).join(' · ')}</Text>
+              <Text style={styles.area} numberOfLines={1}>{placeLine(item?.area, item?.nation)}</Text>
             </View>
             <Icon name="chevronRight" size={16} color={colors.muted} />
           </Pressable>

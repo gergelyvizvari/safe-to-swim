@@ -3,11 +3,13 @@ import { useMemo, useState } from 'react';
 import { ActivityIndicator, Modal, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Svg, { Circle, Defs, Line, LinearGradient as SvgGradient, Path, Stop } from 'react-native-svg';
 
+import { locationDisplayName } from '../../../../shared/locationNames.js';
 import { getSafety } from '../../../../shared/safety.js';
 import { findCalmestWindow } from '../../../../shared/swimOutlook.js';
 import { classificationTone } from '../../../../shared/waterQuality.js';
 import { formatWindValue, windUnit } from '../../../../shared/windUnits.js';
 import { Card } from '@/components/Card';
+import { placeLine } from '@/lib/format';
 import { Icon, SAFETY_ICON } from '@/components/Icon';
 import { OceanHeader } from '@/components/OceanHeader';
 import { useAppState } from '@/lib/AppState';
@@ -19,7 +21,7 @@ const fmt = (value: number | null | undefined, locale: string, digits = 1) =>
   Number.isFinite(value) ? new Intl.NumberFormat(locale, { maximumFractionDigits: digits, minimumFractionDigits: digits }).format(value as number) : '—';
 
 export default function NowScreen() {
-  const { t, locale, locationId, isFavourite, toggleFavourite, windUnit: windPreference } = useAppState();
+  const { t, language, locale, locationId, isFavourite, toggleFavourite, windUnit: windPreference } = useAppState();
   const { location, error: locationError } = useLocationRecord(locationId);
   const { data, loading, refresh } = useConditions(location);
   const [sheet, setSheet] = useState<null | 'tide' | 'quality'>(null);
@@ -45,8 +47,8 @@ export default function NowScreen() {
           <Pressable style={styles.locationPill} onPress={() => router.navigate('/map')} accessibilityRole="button" accessibilityLabel={location?.name ?? ''}>
             <Icon name="pin" size={18} color={colors.aqua} />
             <View style={{ flex: 1 }}>
-              <Text style={styles.locationName} numberOfLines={1}>{location?.name ?? '…'}</Text>
-              <Text style={styles.locationArea} numberOfLines={1}>{[location?.area, location?.nation].filter(Boolean).join(' · ')}</Text>
+              <Text style={styles.locationName} numberOfLines={1}>{location ? locationDisplayName(location, language) : '…'}</Text>
+              <Text style={styles.locationArea} numberOfLines={1}>{placeLine(location?.area, location?.nation)}</Text>
             </View>
             <Icon name="chevronDown" size={16} color={colors.foam} />
           </Pressable>

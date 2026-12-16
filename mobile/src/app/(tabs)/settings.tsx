@@ -7,6 +7,7 @@ import { Icon } from '@/components/Icon';
 import { OceanHeader } from '@/components/OceanHeader';
 import { ScreenTitle } from '@/components/ScreenTitle';
 import { useAppState } from '@/lib/AppState';
+import { appString } from '@/lib/strings';
 import { colors, fonts } from '@/theme';
 
 export default function SettingsScreen() {
@@ -17,11 +18,11 @@ export default function SettingsScreen() {
 
   return (
     <ScrollView style={styles.page} contentContainerStyle={{ paddingBottom: 120 }}>
-      <OceanHeader><ScreenTitle title={language === 'hu' ? 'Beállítások' : 'Settings'} /></OceanHeader>
+      <OceanHeader><ScreenTitle title={appString(language, 'settings')} /></OceanHeader>
       <View style={styles.body}>
         <Card>
           <Pressable style={styles.row} onPress={() => setShowLanguages(v => !v)} accessibilityRole="button">
-            <Text style={styles.key}>{language === 'hu' ? 'Nyelv' : 'Language'}</Text>
+            <Text style={styles.key}>{appString(language, 'language')}</Text>
             <Text style={styles.value}>{current?.label} · {LANGUAGES.length}</Text>
             <Icon name={showLanguages ? 'chevronDown' : 'chevronRight'} size={16} color={colors.muted} />
           </Pressable>
@@ -43,7 +44,7 @@ export default function SettingsScreen() {
         </Card>
         <Card>
           <Pressable style={styles.row} onPress={() => Linking.openURL('https://safe-to-swim.vercel.app')} accessibilityRole="link">
-            <Text style={styles.key}>Safe to Swim web</Text><Icon name="chevronRight" size={16} color={colors.muted} />
+            <Text style={styles.key}>{appString(language, 'website')}</Text><Icon name="chevronRight" size={16} color={colors.muted} />
           </Pressable>
         </Card>
         <Text style={styles.note}>{t('disclaimer.important')} {t('disclaimer.text')} {t('disclaimer.data')}</Text>
