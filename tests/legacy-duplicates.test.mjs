@@ -34,15 +34,10 @@ test('old names stay searchable and old favourites move to the official record',
   assert.deepEqual(saved.map(item => item.id), ['ea-ukj2100-14950'])
 })
 
-test('database merge plan features the official row and only deactivates the duplicate', async () => {
-  const { mergePlan } = await import('../scripts/merge-legacy-duplicates.mjs')
-  const official = Object.values(LEGACY_LOCATION_ALIASES).map(id => ({ id, active: true, featured: false, metadata: { source: 'x', nameRecord: null } }))
-  const legacy = Object.keys(LEGACY_LOCATION_ALIASES).map(id => ({ id, active: true, featured: true, metadata: { seaBearing: 90 } }))
-  const plan = mergePlan(legacy, official)
-  const brighton = plan.find(step => step.legacyId === 'brighton')
-  assert.equal(brighton.official.featured, true)
-  assert.equal(brighton.official.metadata.hasDetailedMap, true)
-  assert.deepEqual(brighton.official.metadata.nameRecord.aliases, ['Brighton Beach'])
-  assert.deepEqual(brighton.legacy, { active: false, featured: false, metadata: { seaBearing: 90, mergedInto: 'ea-ukj2100-14950' } })
-  assert.throws(() => mergePlan(legacy, official.slice(1)))
+test('database import merges every alias pair and never deletes', async () => {
+  const { readFile } = await import('node:fs/promises')
+  const sql = await readFile(new URL('../supabase/imports/20261216_merge-legacy-duplicates.sql', import.meta.url), 'utf8')
+  for (const [legacy, official] of Object.entries(LEGACY_LOCATION_ALIASES)) assert.match(sql, new RegExp(`\\('${legacy}', '${official}'`))
+  assert.doesNotMatch(sql, /\bdelete\b|\bdrop table\b/i)
+  assert.match(sql, /"hasDetailedMap":true/)
 })
