@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { smoothTidePath } from '../src/tideCurvePath.js'
+import { smoothTidePath } from '../shared/tideCurvePath.js'
 
 test('smooth curve passes through samples and control points stay within each segment range', () => {
   const points = [{ x: 0, y: 2 }, { x: 1, y: 5 }, { x: 3, y: 1 }, { x: 4, y: 1 }, { x: 8, y: 9 }]

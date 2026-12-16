@@ -1,11 +1,11 @@
 import { URLSearchParams } from 'node:url'
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { locationSearchScore } from '../src/locationSearch.js'
-import { locationDisplayName } from '../src/locationNames.js'
+import { locationSearchScore } from '../shared/locationSearch.js'
+import { locationDisplayName } from '../shared/locationNames.js'
 import { searchCatalogue, parseSearch } from '../server/catalogue.js'
 import { filterMapLocations } from '../src/mapCatalogue.js'
-import { COASTAL_LOCATIONS } from '../src/coastalLocations.js'
+import { COASTAL_LOCATIONS } from '../shared/coastalLocations.js'
 
 const almadi = { name: 'Balatonalmádi Wesselényi strand', area: 'Balaton', nation: 'Hungary' }
 test('search tolerates accents, casing, missing letters and adjacent swaps', () => {

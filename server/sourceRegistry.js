@@ -2,7 +2,7 @@ import { METEO_LT_URL, METEO_LT_SITE } from './meteoLt.js'
 import { UIRAS_URL, UIRAS_SITES } from './uiras.js'
 import { EA_SAMPLES_URL } from './eaSamples.js'
 import { EA_BRIGHTON_SITES } from './eaBrightonSites.js'
-import { BALATON_SOURCES, isBalaton } from '../src/balaton.js'
+import { BALATON_SOURCES, isBalaton } from '../shared/balaton.js'
 import { QUALITY_SITES } from './balatonQualitySites.js'
 
 export const SOURCES = [

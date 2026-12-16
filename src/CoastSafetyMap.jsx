@@ -1,4 +1,4 @@
-import { locationDisplayName } from './locationNames.js'
+import { locationDisplayName } from '../shared/locationNames.js'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'

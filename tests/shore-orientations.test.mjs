@@ -3,11 +3,11 @@ import { URL } from 'node:url'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { estimateSeaBearing, normalizeBearing } from '../scripts/lib/shore-orientation.mjs'
-import { withShoreOrientation } from '../src/shoreOrientations.js'
+import { withShoreOrientation } from '../shared/shoreOrientations.js'
 import dataset from '../public/data/shore-orientations.json' with { type: 'json' }
 import { getLocation, getMapCatalogue } from '../server/catalogue.js'
-import { getWindAssessment } from '../src/safety.js'
-import { shoreWindDirection } from '../src/locationUtils.js'
+import { getWindAssessment } from '../shared/safety.js'
+import { shoreWindDirection } from '../shared/locationUtils.js'
 const site = { latitude: 0, longitude: 0, waterType: 'coastal' }
 const way = points => ({ type: 'way', id: 1, tags: { natural: 'coastline' }, geometry: points.map(([lon,lat])=>({lon,lat})) })
 test('directed local coastline normals and wraparound follow meteorological wind convention', () => {

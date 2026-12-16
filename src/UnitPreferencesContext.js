@@ -1,7 +1,7 @@
 import { createContext, useContext } from 'react'
-import { DEFAULT_UNIT_PREFERENCES, formatTemperature, formatTemperatureValue, temperatureDisplayValue, temperatureUnit } from './unitPreferences.js'
-import * as wind from './windUnits.js'
-import { getSafety, formatWindReadings } from './safety.js'
+import { DEFAULT_UNIT_PREFERENCES, formatTemperature, formatTemperatureValue, temperatureDisplayValue, temperatureUnit } from '../shared/unitPreferences.js'
+import * as wind from '../shared/windUnits.js'
+import { getSafety, formatWindReadings } from '../shared/safety.js'
 
 export const UnitPreferencesContext = createContext({ preferences: DEFAULT_UNIT_PREFERENCES })
 

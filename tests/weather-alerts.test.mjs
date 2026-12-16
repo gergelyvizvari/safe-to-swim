@@ -3,9 +3,9 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { parseCap, parseAlertFeed, regionForLocation } from '../server/weatherAlerts.js'
-import { activeWeatherWarning, weatherWarningDuringInterval } from '../src/weatherAlertMessages.js'
-import { getSafety } from '../src/safety.js'
-import { makeTranslator } from '../src/i18n.js'
+import { activeWeatherWarning, weatherWarningDuringInterval } from '../shared/weatherAlertMessages.js'
+import { getSafety } from '../shared/safety.js'
+import { makeTranslator } from '../shared/i18n.js'
 const cap=readFileSync(new URL('./fixtures/weather-warning.xml',import.meta.url),'utf8')
 const feed=readFileSync(new URL('./fixtures/weather-feed.xml',import.meta.url),'utf8')
 const now=Date.parse('2026-09-09T10:00:00Z')
@@ -76,7 +76,7 @@ test('short warnings between hourly samples exclude the overlapping swim window'
 
 
 test('warning display follows the selected instant with inclusive onset and exclusive expiry', async () => {
-  const { weatherWarningsAt } = await import('../src/weatherAlertMessages.js')
+  const { weatherWarningsAt } = await import('../shared/weatherAlertMessages.js')
   const items = [
     { id: 'today', startsAt: '2026-09-09T00:00:00Z', expiresAt: '2026-09-10T00:00:00Z' },
     { id: 'tomorrow', startsAt: '2026-09-10T00:00:00Z', expiresAt: '2026-09-11T00:00:00Z' },

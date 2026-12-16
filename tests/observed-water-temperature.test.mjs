@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { observedWaterTemperature } from '../src/observedWaterTemperature.js'
+import { observedWaterTemperature } from '../shared/observedWaterTemperature.js'
 const now = Date.parse('2026-09-09T11:00:00Z')
 const location = { id: 'siofok', name: 'BALATON SIOFOK ARANYPART' }
 const item = { type: 'temperature', status: 'available', publishedAt: '2026-09-09T06:30:00Z', staleSeconds: 86400, stations: [{station:'Siófok',temperature:21},{station:'Tihanyrév',temperature:23},{station:'Balatonakali',temperature:null}] }

@@ -6,7 +6,7 @@ import { buildImport } from '../scripts/import-catalogue.mjs'
 import { extractObservation } from '../server/observations.js'
 import { authorized } from '../api/source-checks.js'
 import { SOURCES } from '../server/sourceRegistry.js'
-import { getSafety } from '../src/safety.js'
+import { getSafety } from '../shared/safety.js'
 
 test('catalogue validates bounded pagination, paired coordinates and viewport bounds', () => {
   for (const query of ['kind=river','limit=501','offset=-1','limit=2.5','west=0','west=10&east=0&south=0&north=10','lat=42','lat=&lon=0','lat=91&lon=0']) {

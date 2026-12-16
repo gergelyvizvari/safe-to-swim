@@ -4,9 +4,9 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { parseTemperature, parseStorm, parseWind, parseQuality, budapestTime } from '../server/balatonSources.js'
 import { getBalatonData, matchQuality } from '../server/balatonService.js'
-import { isBalaton, isObservationStale } from '../src/balaton.js'
-import { balatonMessages } from '../src/balatonMessages.js'
-import { findCoastalLocation } from '../src/coastalLocations.js'
+import { isBalaton, isObservationStale } from '../shared/balaton.js'
+import { balatonMessages } from '../shared/balatonMessages.js'
+import { findCoastalLocation } from '../shared/coastalLocations.js'
 const fixture = key => readFileSync(new URL(`./fixtures/balaton-${key}.html`, import.meta.url), 'utf8')
 
 test('temperature only uses Balaton stations, preserves missing readings and converts Budapest publication time', () => {

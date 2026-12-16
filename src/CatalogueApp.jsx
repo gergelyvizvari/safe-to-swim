@@ -1,8 +1,8 @@
-import { DEFAULT_LANGUAGE, isLanguageLoaded, loadLanguage, makeTranslator, resolveLanguage } from './i18n.js'
+import { DEFAULT_LANGUAGE, isLanguageLoaded, loadLanguage, makeTranslator, resolveLanguage } from '../shared/i18n.js'
 import { useEffect, useState } from 'react'
 import App from './App.jsx'
 import { catalogueRequest } from './catalogueClient.js'
-import { catalogueMessages } from './catalogueMessages.js'
+import { catalogueMessages } from '../shared/catalogueMessages.js'
 
 export default function CatalogueApp() {
   const [language, setLanguage] = useState(() => resolveLanguage(localStorage.getItem('safe-to-swim-language')))

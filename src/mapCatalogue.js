@@ -1,4 +1,4 @@
-import { locationSearchScore, normalizeSearch } from './locationSearch.js'
+import { locationSearchScore, normalizeSearch } from '../shared/locationSearch.js'
 // A compact map index is loaded once; moving the map never makes a catalogue request.
 let pending
 export function loadMapCatalogue() {

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { UnitPreferencesContext } from './UnitPreferencesContext.js'
-import { normalizeUnitPreferences, readUnitPreferences, saveUnitPreferences } from './unitPreferences.js'
+import { normalizeUnitPreferences, readUnitPreferences, saveUnitPreferences } from '../shared/unitPreferences.js'
 
 const storage = {
   getItem: key => window.localStorage.getItem(key),

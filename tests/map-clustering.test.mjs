@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { clusterMapLocations, visibleMapClusters } from '../src/mapClustering.js'
+import { clusterMapLocations, visibleMapClusters } from '../shared/mapClustering.js'
 
 const locations = [
   { id: 'a', latitude: 10, longitude: 10 },

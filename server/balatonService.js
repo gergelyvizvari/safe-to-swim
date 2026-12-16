@@ -1,7 +1,7 @@
 import { QUALITY_SITES } from './balatonQualitySites.js'
 import { loadSource } from './balatonSources.js'
-import { EUROPEAN_BATHING_WATERS } from '../src/europeanBathingWaters.generated.js'
-import { isBalaton } from '../src/balaton.js'
+import { EUROPEAN_BATHING_WATERS } from '../shared/europeanBathingWaters.generated.js'
+import { isBalaton } from '../shared/balaton.js'
 
 const ids = new Set(EUROPEAN_BATHING_WATERS.filter(isBalaton).map(site => site.id))
 

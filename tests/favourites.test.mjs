@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { favouriteRecord, normalizeFavourites, readFavourites, writeFavourites, toggleFavourite, filterFavourites } from '../src/favourites.js'
+import { favouriteRecord, normalizeFavourites, readFavourites, writeFavourites, toggleFavourite, filterFavourites } from '../shared/favourites.js'
 
 const beach = { id: 'brighton', name: 'Brighton Beach', area: 'Brighton', nation: 'England', waterType: 'coastal', latitude: 50, weather: { temperature: 20 } }
 const lake = { id: 'test-lake', name: 'Árnyas tó', area: 'Balaton', nation: 'Hungary', waterType: 'lake' }

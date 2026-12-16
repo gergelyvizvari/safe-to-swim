@@ -1,19 +1,20 @@
-import { clusterMapLocations, visibleMapClusters } from './mapClustering.js'
+import { clusterMapLocations, visibleMapClusters } from '../shared/mapClustering.js'
 import { useUnitFormatting } from './UnitPreferencesContext.js'
 import { useWeatherAlerts } from './useWeatherAlerts.js'
-import { locationDisplayName } from './locationNames.js'
+import { locationDisplayName } from '../shared/locationNames.js'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { Check, Droplets, LocateFixed, MapPin, Navigation, Waves, Wind } from 'lucide-react'
-import { distanceToCoastalLocation } from './locationUtils.js'
+import { distanceToCoastalLocation } from '../shared/locationUtils.js'
 import { useCoastalConditions } from './useCoastalConditions.js'
-import { formatNumber } from './safety.js'
-import { classificationTone, getWaterQualityForLocation } from './waterQuality.js'
+import { formatNumber } from '../shared/safety.js'
+import { classificationTone, getWaterQualityForLocation } from '../shared/waterQuality.js'
 
 import { loadMapCatalogue, filterMapLocations } from './mapCatalogue.js'
 import { catalogueRequest } from './catalogueClient.js'
-import { catalogueMessages } from './catalogueMessages.js'
+import { catalogueMessages } from '../shared/catalogueMessages.js'
+import { SafetyIcon } from './safetyIcons.jsx'
 
 const EUROPE_BOUNDS = L.latLngBounds([27, -32], [71.5, 45])
 
@@ -48,7 +49,6 @@ function MapSelectionCard({ location, selected, userPosition, onSelect, locale, 
   const weatherAlerts = useWeatherAlerts(location, locale.split('-')[0])
   const hasLivePreview = !loading && !error && (data.source === 'live' || (location.marineModelSupported === false && data.source === 'partial'))
   const safety = hasLivePreview ? getSafety(data.current, location, t, locale, { weatherAlerts }) : null
-  const SafetyIcon = safety?.icon
   const qualityTone = qualityToneForLocation(location)
   const distance = userPosition
     ? distanceToCoastalLocation(userPosition.latitude, userPosition.longitude, location)
@@ -66,7 +66,7 @@ function MapSelectionCard({ location, selected, userPosition, onSelect, locale, 
           </small>
         </span>
         <span className={`location-map-safety ${safety?.level ?? 'loading'}`}>
-          {SafetyIcon && <SafetyIcon size={14} />}
+          {safety && <SafetyIcon name={safety.icon} size={14} />}
           {loading
             ? t('locationPicker.previewLoading')
             : safety

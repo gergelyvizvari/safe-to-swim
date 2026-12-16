@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { conditionLabels } from '../src/conditionLabels.js'
+import { conditionLabels } from '../shared/conditionLabels.js'
 const location = { seaBearing: 180 }
 const points = [0, 1, 2, 1].map((seaLevel, i) => ({ time: new Date(Date.UTC(2026, 8, 6, 12 + i)).toISOString(), seaLevel, windSpeed: 7.4, gusts: 15.2, windDirection: 180 }))
 test('plain labels distinguish shore direction and identify the next model turning point', () => {

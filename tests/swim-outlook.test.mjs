@@ -1,11 +1,11 @@
-import { loadLanguage } from '../src/languagePacks.js'
+import { loadLanguage } from '../shared/languagePacks.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { getSafety } from '../src/safety.js'
-import { findCalmestWindow } from '../src/swimOutlook.js'
-import { normalize, fallbackFor, retainAfterFailure, isDataStale } from '../src/coastalData.js'
-import { makeTranslator, LANGUAGES } from '../src/i18n.js'
-import { outlookMessages } from '../src/outlookMessages.js'
+import { getSafety } from '../shared/safety.js'
+import { findCalmestWindow } from '../shared/swimOutlook.js'
+import { normalize, fallbackFor, retainAfterFailure, isDataStale } from '../shared/coastalData.js'
+import { makeTranslator, LANGUAGES } from '../shared/i18n.js'
+import { outlookMessages } from '../shared/outlookMessages.js'
 
 await Promise.all(LANGUAGES.map(({ code }) => loadLanguage(code)))
 

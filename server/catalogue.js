@@ -1,9 +1,9 @@
-import { locationSearchScore } from '../src/locationSearch.js'
+import { locationSearchScore } from '../shared/locationSearch.js'
 import { hasDatabase, database, rpc } from './supabase.js'
 import { initialBindings, publicBindings } from './sourceRegistry.js'
-import { distanceToCoastalLocation } from '../src/locationUtils.js'
+import { distanceToCoastalLocation } from '../shared/locationUtils.js'
 
-const localCatalogue = () => import('../src/coastalLocations.js')
+const localCatalogue = () => import('../shared/coastalLocations.js')
 
 export function parseSearch(params) {
   const number = (key, fallback, min, max) => {
@@ -63,7 +63,7 @@ export async function getLocation(id) {
   const location = COASTAL_LOCATIONS.find(l => l.id === id)
   if (!location) return null
   // Preserve the existing, explicitly labelled nearby annual-classification association.
-  const { getWaterQualityForLocation } = await import('../src/waterQuality.js')
+  const { getWaterQualityForLocation } = await import('../shared/waterQuality.js')
   return { ...location, waterQuality: getWaterQualityForLocation(location, COASTAL_LOCATIONS), sources: publicBindings(initialBindings(location)) }
 }
 

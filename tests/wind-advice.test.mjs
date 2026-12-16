@@ -1,10 +1,10 @@
-import { loadLanguage } from '../src/languagePacks.js'
+import { loadLanguage } from '../shared/languagePacks.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { formatWindReadings, formatWindSpeed, getSafety, getWindAssessment, windDataLabel, windRiskLabel, windMissingLabel } from '../src/safety.js'
-import { shoreWindDirection } from '../src/locationUtils.js'
-import { LANGUAGES, makeTranslator } from '../src/i18n.js'
-import { windMessages } from '../src/windMessages.js'
+import { formatWindReadings, formatWindSpeed, getSafety, getWindAssessment, windDataLabel, windRiskLabel, windMissingLabel } from '../shared/safety.js'
+import { shoreWindDirection } from '../shared/locationUtils.js'
+import { LANGUAGES, makeTranslator } from '../shared/i18n.js'
+import { windMessages } from '../shared/windMessages.js'
 
 await Promise.all(LANGUAGES.map(({ code }) => loadLanguage(code)))
 

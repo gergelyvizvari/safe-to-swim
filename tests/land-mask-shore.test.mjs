@@ -3,7 +3,7 @@ import { URL } from 'node:url'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { estimateLandMaskSeaBearing, estimateReviewedShoreChord, isLand } from '../scripts/lib/land-mask-shore.mjs'
-import { shoreWindDirection } from '../src/locationUtils.js'
+import { shoreWindDirection } from '../shared/locationUtils.js'
 const site={latitude:0,longitude:0,waterType:'coastal'}
 const ring=[[-.01,0],[.01,0],[.01,.01],[-.01,.01],[-.01,0]]
 const polygon=coordinates=>({geometry:{type:'MultiPolygon',coordinates}})

@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { EUROPEAN_LANGUAGES, LANGUAGES, resolveLanguage, localeFor } from '../src/languages.js'
+import { EUROPEAN_LANGUAGES, LANGUAGES, resolveLanguage, localeFor } from '../shared/languages.js'
 import { checkTranslations, validateTranslation } from '../scripts/check-translations.mjs'
-import { getMessages, isLanguageLoaded, loadLanguage } from '../src/languagePacks.js'
-import { makeTranslator } from '../src/i18n.js'
+import { getMessages, isLanguageLoaded, loadLanguage } from '../shared/languagePacks.js'
+import { makeTranslator } from '../shared/i18n.js'
 
 test('all advertised languages have complete packs and preserve dynamic values', async () => {
   assert.equal(LANGUAGES.length, 44)

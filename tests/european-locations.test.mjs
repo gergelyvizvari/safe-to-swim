@@ -1,14 +1,14 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { normalizeEuropeanSite } from '../scripts/generate-european-bathing-waters.mjs'
-import { COASTAL_LOCATIONS, findCoastalLocation, findNearestCoastalLocation } from '../src/coastalLocations.js'
-import { EUROPEAN_BATHING_WATERS } from '../src/europeanBathingWaters.generated.js'
-import { getOfficialWaterUrl, getWaterQualityForLocation } from '../src/waterQuality.js'
-import { normalize } from '../src/coastalData.js'
-import { getSafety } from '../src/safety.js'
-import { findCalmestWindow } from '../src/swimOutlook.js'
-import { makeTranslator } from '../src/i18n.js'
-import { buildMarineUrl, fallbackFor } from '../src/coastalData.js'
+import { COASTAL_LOCATIONS, findCoastalLocation, findNearestCoastalLocation } from '../shared/coastalLocations.js'
+import { EUROPEAN_BATHING_WATERS } from '../shared/europeanBathingWaters.generated.js'
+import { getOfficialWaterUrl, getWaterQualityForLocation } from '../shared/waterQuality.js'
+import { normalize } from '../shared/coastalData.js'
+import { getSafety } from '../shared/safety.js'
+import { findCalmestWindow } from '../shared/swimOutlook.js'
+import { makeTranslator } from '../shared/i18n.js'
+import { buildMarineUrl, fallbackFor } from '../shared/coastalData.js'
 
 const attributes = { bathingWaterIdentifier: 'TEST', bathingWaterName: 'Beach', countryName: 'France', countryCode: 'FR', latitude: 43, longitude: 7, bwWaterCategory: 'Coastal', qualityStatus: 'Excellent' }
 test('EEA import excludes rivers, invalid and non-European overseas sites', () => {

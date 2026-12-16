@@ -1,11 +1,11 @@
 import FavouriteButton from './FavouriteButton.jsx'
 import { useFavourites } from './FavouritesContext.js'
-import { filterFavourites } from './favourites.js'
-import { locationDisplayName } from './locationNames.js'
+import { filterFavourites } from '../shared/favourites.js'
+import { locationDisplayName } from '../shared/locationNames.js'
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Check, List, LocateFixed, Map, Star, Search, Waves, X } from 'lucide-react'
 import { useCatalogue } from './useCatalogue.js'
-import { catalogueMessages } from './catalogueMessages.js'
+import { catalogueMessages } from '../shared/catalogueMessages.js'
 
 const MAX_SEARCH_RESULTS = 80
 const LocationPickerMap = lazy(() => import('./LocationPickerMap.jsx'))

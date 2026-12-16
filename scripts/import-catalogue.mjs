@@ -1,11 +1,11 @@
-import { getLocationNameRecord } from '../src/locationNames.js'
+import { getLocationNameRecord } from '../shared/locationNames.js'
 import { writeFile } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
-import { COASTAL_LOCATIONS, FEATURED_LOCATIONS } from '../src/coastalLocations.js'
-import { getWaterQualityForLocation } from '../src/waterQuality.js'
-import { CATALOG_UPDATED_ON } from '../src/catalogMetadata.js'
+import { COASTAL_LOCATIONS, FEATURED_LOCATIONS } from '../shared/coastalLocations.js'
+import { getWaterQualityForLocation } from '../shared/waterQuality.js'
+import { CATALOG_UPDATED_ON } from '../shared/catalogMetadata.js'
 import { initialBindings, SOURCES } from '../server/sourceRegistry.js'
-import { isBalaton } from '../src/balaton.js'
+import { isBalaton } from '../shared/balaton.js'
 
 export function buildImport() {
   const featured = new Set(FEATURED_LOCATIONS.map(l => l.id))

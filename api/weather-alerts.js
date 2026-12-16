@@ -1,4 +1,4 @@
-import { LANGUAGES } from '../src/languages.js'
+import { LANGUAGES } from '../shared/languages.js'
 import { getLocation } from '../server/catalogue.js'
 import { getWeatherAlerts } from '../server/weatherAlerts.js'
 export default async function handler(req, res) {

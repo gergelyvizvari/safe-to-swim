@@ -1,9 +1,10 @@
 import { useUnitFormatting } from './UnitPreferencesContext.js'
 import { useEffect, useId, useRef, useState } from 'react'
 import { ArrowDown, ArrowRight, ArrowUp, ChevronLeft, ChevronRight, Moon, Sun, Thermometer, Waves, Wind } from 'lucide-react'
-import { buildConditionsTimeline, conditionsWindow, metricSegments } from './conditionsTimeline.js'
-import { conditionLabels } from './conditionLabels.js'
-import { smoothTidePath } from './tideCurvePath.js'
+import { buildConditionsTimeline, conditionsWindow, metricSegments } from '../shared/conditionsTimeline.js'
+import { conditionLabels } from '../shared/conditionLabels.js'
+import { smoothTidePath } from '../shared/tideCurvePath.js'
+import { SafetyIcon } from './safetyIcons.jsx'
 
 const dayFormatter = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit' })
 const dayKey = (time) => dayFormatter.format(new Date(time))
@@ -36,7 +37,6 @@ export default function ConditionsTimeline({ location, quality, current, forecas
   const selected = timeline[index]
   const assessment = (point) => getSafety(point, location, t, locale, { source, quality })
   const selectedSafety = assessment(selected)
-  const SafetyIcon = selectedSafety.icon
   const labels = conditionLabels(selected, location, timeline)
   const TideIcon = labels.tide === 'rising' ? ArrowUp : labels.tide === 'falling' ? ArrowDown : ArrowRight
   const day = dayKey(selected.time)
@@ -112,7 +112,7 @@ export default function ConditionsTimeline({ location, quality, current, forecas
           <div title={`${t('timeline.wind')} · ${t(`conditions.${labels.direction}`)}`}><Wind size={17} aria-hidden="true" /><span className="sr-only">{t('timeline.wind')}: </span><strong>{t(`conditions.${labels.strength}`)}</strong></div>
           <div title={t('timeline.tide')}><TideIcon size={17} aria-hidden="true" /><span className="sr-only">{t('timeline.tide')}: </span><strong>{t(`conditions.${labels.tide}`)}</strong></div>
         </div>
-        <div className={`scene-safety ${selectedSafety.level}`} role="status"><SafetyIcon size={15} /><strong>{selectedSafety.title}</strong></div>
+        <div className={`scene-safety ${selectedSafety.level}`} role="status"><SafetyIcon name={selectedSafety.icon} size={15} /><strong>{selectedSafety.title}</strong></div>
         {selected.isDay === false && <div className="scene-night-warning"><Moon size={14} /><span><strong>{t('timeline.nightLabel')}</strong> · {t('timeline.nightText')}</span></div>}
       </div>
       <div className="scene-shell">

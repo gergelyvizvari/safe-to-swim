@@ -1,9 +1,9 @@
-import { loadLanguage } from '../src/languagePacks.js'
+import { loadLanguage } from '../shared/languagePacks.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { formatWindSpeed, formatStationWind, windDisplayValue } from '../src/windUnits.js'
-import { getSafety } from '../src/safety.js'
-import { LANGUAGES, makeTranslator } from '../src/i18n.js'
+import { formatWindSpeed, formatStationWind, windDisplayValue } from '../shared/windUnits.js'
+import { getSafety } from '../shared/safety.js'
+import { LANGUAGES, makeTranslator } from '../shared/i18n.js'
 
 await Promise.all(LANGUAGES.map(({ code }) => loadLanguage(code)))
 

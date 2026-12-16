@@ -4,12 +4,12 @@ import { useFavourites } from './FavouritesContext.js'
 import { SlidersHorizontal } from 'lucide-react'
 import UnitSettings from './UnitSettings.jsx'
 import { useUnitFormatting } from './UnitPreferencesContext.js'
-import { observedWaterTemperature } from './observedWaterTemperature.js'
-import { balatonMessages } from './balatonMessages.js'
-import { weatherAlertMessages } from './weatherAlertMessages.js'
+import { observedWaterTemperature } from '../shared/observedWaterTemperature.js'
+import { balatonMessages } from '../shared/balatonMessages.js'
+import { weatherAlertMessages } from '../shared/weatherAlertMessages.js'
 import { useWeatherAlerts } from './useWeatherAlerts.js'
 import WeatherAlertsPanel from './WeatherAlertsPanel.jsx'
-import { locationDisplayName } from './locationNames.js'
+import { locationDisplayName } from '../shared/locationNames.js'
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react'
 import {
   AlertTriangle,
@@ -37,18 +37,19 @@ import {
 import { catalogueRequest } from './catalogueClient.js'
 import { useCoastalConditions } from './useCoastalConditions.js'
 import { useObservations } from './useObservations.js'
-import { compassFor, LANGUAGES, localeFor, makeTranslator } from './i18n.js'
+import { compassFor, LANGUAGES, localeFor, makeTranslator } from '../shared/i18n.js'
 import { LocationPickerScreen } from './LocationPickerScreen.jsx'
 import { InstallGuide } from './InstallGuide.jsx'
 import { ContactForm } from './ContactForm.jsx'
 import { SupportPrompt } from './SupportPrompt.jsx'
 import { usePWAInstall } from './usePWAInstall.js'
-import { getWebcamsForLocation } from './webcamSources.js'
-import { classificationTone, getWaterQualityForLocation } from './waterQuality.js'
-import { compareConditions, formatNumber, getWindAssessment, windDataLabel, windRiskLabel, windMissingLabel } from './safety.js'
+import { getWebcamsForLocation } from '../shared/webcamSources.js'
+import { classificationTone, getWaterQualityForLocation } from '../shared/waterQuality.js'
+import { compareConditions, formatNumber, getWindAssessment, windDataLabel, windRiskLabel, windMissingLabel } from '../shared/safety.js'
 import TideCurve from './TideCurve.jsx'
+import { SafetyIcon } from './safetyIcons.jsx'
 import SwimAssessment from './SwimAssessment.jsx'
-import { findCalmestWindow } from './swimOutlook.js'
+import { findCalmestWindow } from '../shared/swimOutlook.js'
 
 const ObservationsPanel = lazy(() => import('./ObservationsPanel.jsx'))
 const WaterQualityPanel = lazy(() => import('./WaterQualityPanel.jsx'))
@@ -141,7 +142,6 @@ function SafetyHero({ inland, safety, wind, current, language, locale, isNow, qu
   const measuredWater = isNow || !Number.isFinite(current.seaTemperature) ? observedWaterTemperature(location, observations, now) : null
   const observationCopy = balatonMessages(language)
   const heroDescription = safety.heroDescription ?? safety.description
-  const StatusIcon = safety.icon
   const qualityTone = quality ? classificationTone(quality.site.classification) : 'unclassified'
   const windDirection = directionLabel(wind.windDirection, language)
   return (
@@ -154,7 +154,7 @@ function SafetyHero({ inland, safety, wind, current, language, locale, isNow, qu
         <FavouriteButton location={location} locale={locale} t={t} className="hero-favourite" />
       </div>
       <div className="hero-content">
-        <div className="hero-chips">{safety.eyebrow !== weatherAlertMessages(language).title && <div className="status-pill"><StatusIcon size={16} />{safety.eyebrow}</div>}<WeatherAlertsPanel state={weatherAlerts} language={language} locale={locale} selectedTime={current.time} isNow={isNow} /></div>
+        <div className="hero-chips">{safety.eyebrow !== weatherAlertMessages(language).title && <div className="status-pill"><SafetyIcon name={safety.icon} size={16} />{safety.eyebrow}</div>}<WeatherAlertsPanel state={weatherAlerts} language={language} locale={locale} selectedTime={current.time} isNow={isNow} /></div>
         <h1 id="safety-title">{safety.title}</h1>
         {heroDescription && <p>{heroDescription}</p>}
         {safety.note && <div className="hero-night-warning" role="note"><Info size={16} aria-hidden="true" /><span>{safety.note}</span></div>}
@@ -359,7 +359,6 @@ function SwimDecision({ current, forecast, location, source, loading, language, 
   const safety = getSafety(selected, location, t, locale, { source, quality, observations, weatherAlerts, now, isNow })
   const currentSafety = getSafety(current, location, t, locale, { source, quality, observations, weatherAlerts, now })
   const wind = getWindAssessment(selected, location, source)
-  const SelectedIcon = safety.icon
   const rank = { good: 0, caution: 1, danger: 2 }
   const change = safety.level === 'unknown' || currentSafety.level === 'unknown'
     ? 'unknown'
@@ -433,7 +432,7 @@ function SwimDecision({ current, forecast, location, source, loading, language, 
           })}
         </div>
         <div className={`decision-summary ${safety.level}`} role="status" aria-live="polite">
-          <span className="decision-summary-icon"><SelectedIcon size={19} /></span>
+          <span className="decision-summary-icon"><SafetyIcon name={safety.icon} size={19} /></span>
           <div>
             <strong>{inland ? t(isNow ? 'decision.change.now' : 'decision.selectedAt', { time: formatTime(selected.time, locale) }) : t(`decision.change.${change}`)}</strong>
             <span>{t('decision.reasonDetails', {

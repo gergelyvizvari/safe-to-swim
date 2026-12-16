@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { getWebcamsForLocation } from '../src/webcamSources.js'
+import { getWebcamsForLocation } from '../shared/webcamSources.js'
 const id='alte-donau-yachtclub-seewind'
 const camera=site=>getWebcamsForLocation(site).find(c=>c.id===id)
 const upper={id:'eea-AT1300002100010010',waterType:'lake',latitude:48.2506,longitude:16.4033}

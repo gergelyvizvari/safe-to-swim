@@ -1,4 +1,4 @@
-import { smoothTidePath } from './tideCurvePath.js'
+import { smoothTidePath } from '../shared/tideCurvePath.js'
 import { useEffect, useId, useRef, useState } from 'react'
 
 export default function TideCurve({ tides, selectedTime, onSelect, locale, t }) {

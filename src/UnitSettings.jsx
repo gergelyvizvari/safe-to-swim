@@ -1,7 +1,7 @@
 import { useContext } from 'react'
 import { AppModal } from './AppModal.jsx'
 import { UnitPreferencesContext } from './UnitPreferencesContext.js'
-import { windUnit } from './windUnits.js'
+import { windUnit } from '../shared/windUnits.js'
 
 export default function UnitSettings({ locale, t, onClose }) {
   const { preferences, update } = useContext(UnitPreferencesContext)

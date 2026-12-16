@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { VERIFIED_WEBCAMS,getWebcamsForLocation,getWebcamForLocation } from '../src/webcamSources.js'
+import { VERIFIED_WEBCAMS,getWebcamsForLocation,getWebcamForLocation } from '../shared/webcamSources.js'
 
 test('Balaton has multiple geolocated source links ordered by actual distance',()=>{
   const location={name:'BALATON BADACSONY STRAND',nation:'Hungary',countryCode:'HU',latitude:46.7882,longitude:17.5075,waterType:'lake'}

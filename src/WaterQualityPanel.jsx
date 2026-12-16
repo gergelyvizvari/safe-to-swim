@@ -1,6 +1,6 @@
 import { AlertTriangle, ArrowUpRight, ChevronDown, CloudRain, Database, Droplets, MapPin } from 'lucide-react'
-import { CATALOG_UPDATED_ON } from './catalogMetadata.js'
-import { classificationTone, getWaterQualityForLocation, getOfficialWaterUrl } from './waterQuality.js'
+import { CATALOG_UPDATED_ON } from '../shared/catalogMetadata.js'
+import { classificationTone, getWaterQualityForLocation, getOfficialWaterUrl } from '../shared/waterQuality.js'
 
 const SOURCE_META = {
   eea: { provider: 'European Environment Agency (EEA)' },

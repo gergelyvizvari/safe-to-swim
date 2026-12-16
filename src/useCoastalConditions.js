@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 
-import { buildWeatherUrl, buildMarineUrl, fetchJson, fallbackFor, normalize, retainAfterFailure, isDataStale } from './coastalData.js'
+import { buildWeatherUrl, buildMarineUrl, fetchJson, fallbackFor, normalize, retainAfterFailure, isDataStale } from '../shared/coastalData.js'
 
 const AUTO_REFRESH_INTERVAL_MS = 5 * 60 * 1000
 

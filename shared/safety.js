@@ -1,7 +1,6 @@
 import { formatWindSpeed } from './windUnits.js'
 export { formatWindSpeed } from './windUnits.js'
 import { activeWeatherWarning, weatherAlertMessages } from './weatherAlertMessages.js'
-import { AlertTriangle, Check, CircleHelp, ShieldAlert } from 'lucide-react'
 import { getWaterQualityForLocation } from './waterQuality.js'
 import { isOffshoreWind, shoreWindDirection } from './locationUtils.js'
 import { assessLake } from './lakeAssessment.js'
@@ -40,7 +39,7 @@ export function getSafety(conditions, location, t, locale, options = {}) {
   const level = warning.hazard === 3 || warning.level >= 3 ? 'danger' : 'caution'
   if (result.level === 'danger' && level !== 'danger') return result
   return { ...result, level, eyebrow: copy.title, title: copy[level], description: warning.event, heroDescription: warning.event,
-    reason: warning.event, action: copy.action, known: [warning.event], icon: level === 'danger' ? ShieldAlert : AlertTriangle }
+    reason: warning.event, action: copy.action, known: [warning.event], icon: level === 'danger' ? 'shield-alert' : 'alert-triangle' }
 }
 
 function baseSafety(conditions, location, t, locale, { source, quality = getWaterQualityForLocation(location), observations, now, isNow = true, windUnit: windPreference } = {}) {
@@ -55,9 +54,9 @@ function baseSafety(conditions, location, t, locale, { source, quality = getWate
     return { level: evidence.level, eyebrow: t('lakeDecision.label'), title: t(`lakeDecision.${evidence.key}`), description,
       heroDescription: wind.availability === 'available' ? '' : windDataLabel(wind, t),
       reason: `${t(`lakeDecision.${evidence.key}`)} ${evidence.reasons.map(key => t(`lakeDecision.${key}`)).join(' ')} ${description}`, action, known, gaps: evidence.gaps.map(key => t(`lakeDecision.${key}`)),
-      icon: evidence.level === 'danger' ? ShieldAlert : evidence.level === 'caution' ? AlertTriangle : CircleHelp }
+      icon: evidence.level === 'danger' ? 'shield-alert' : evidence.level === 'caution' ? 'alert-triangle' : 'circle-help' }
   }
-  const special = (level, key) => ({ level, eyebrow: t(`outlook.${key}Label`), title: t(`outlook.${key}Title`), description: t(`outlook.${key}Text`), reason: t(`outlook.${key}Text`), icon: level === 'unknown' ? CircleHelp : AlertTriangle })
+  const special = (level, key) => ({ level, eyebrow: t(`outlook.${key}Label`), title: t(`outlook.${key}Title`), description: t(`outlook.${key}Text`), reason: t(`outlook.${key}Text`), icon: level === 'unknown' ? 'circle-help' : 'alert-triangle' })
   if (source === 'stale' || source === 'unavailable') return special('unknown', 'stale')
   const waterConcern = ['Poor', 'Closed'].includes(quality?.site.classification) || (quality?.site.riskLevel && quality.site.riskLevel.toLowerCase() !== 'normal')
   const { waveHeight, gusts, windSpeed, offshore } = getSafetyReadings(conditions, location)
@@ -73,7 +72,7 @@ function baseSafety(conditions, location, t, locale, { source, quality = getWate
       level: 'danger', eyebrow: t('safety.dangerEyebrow'), title: t('safety.dangerTitle'),
       description: t('safety.dangerDescription', { reasons }),
       reason: t('decision.reasons.danger', { reasons }),
-      icon: ShieldAlert,
+      icon: 'shield-alert',
     }
   }
 
@@ -83,7 +82,7 @@ function baseSafety(conditions, location, t, locale, { source, quality = getWate
       level: 'unknown', eyebrow: t('safety.unknownEyebrow'), title: t('safety.unknownTitle'),
       description: t('safety.unknownDescription'),
       reason: t('decision.reasons.unknown'),
-      icon: CircleHelp,
+      icon: 'circle-help',
     }
   }
   const cautionReasons = []
@@ -97,7 +96,7 @@ function baseSafety(conditions, location, t, locale, { source, quality = getWate
       level: 'caution', eyebrow: t('safety.cautionEyebrow'), title: t('safety.cautionTitle'),
       description: t('safety.cautionDescription', { reasons }),
       reason: t('decision.reasons.caution', { reasons }),
-      icon: AlertTriangle,
+      icon: 'alert-triangle',
     }
   }
 
@@ -108,7 +107,7 @@ function baseSafety(conditions, location, t, locale, { source, quality = getWate
     const description = t('outlook.limitedText', { wave: formatNumber(waveHeight, locale), speed: formatWindSpeed(windSpeed, locale, windPreference), gusts: formatWindSpeed(gusts, locale, windPreference) })
     const note = t('outlook.limitedNote')
     return { level: 'caution', eyebrow: t('outlook.limitedLabel'), title: t('outlook.limitedTitle'),
-      description, note, reason: `${description} ${note}`, icon: AlertTriangle }
+      description, note, reason: `${description} ${note}`, icon: 'alert-triangle' }
   }
 
   if (offshore === null || !Number.isFinite(windSpeed)) {
@@ -121,7 +120,7 @@ function baseSafety(conditions, location, t, locale, { source, quality = getWate
     level: 'good', eyebrow: t('safety.goodEyebrow'), title: t('safety.goodTitle'),
     description: t('safety.goodDescription'),
     reason: t(offshore === null ? 'decision.reasons.goodUnknown' : 'decision.reasons.good'),
-    icon: Check,
+    icon: 'check',
   }
 }
 

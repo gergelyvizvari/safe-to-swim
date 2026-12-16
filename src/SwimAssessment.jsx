@@ -1,9 +1,9 @@
 import { useUnitFormatting } from './UnitPreferencesContext.js'
 import { ArrowUpRight, ChevronDown, Compass, Droplets, Info, Waves } from 'lucide-react'
-import { CATALOG_UPDATED_ON } from './catalogMetadata.js'
-import { classificationTone, getOfficialWaterUrl } from './waterQuality.js'
-import { formatNumber, getSafetyReadings, windDataLabel, windRiskLabel, windMissingLabel, WIND_THRESHOLDS } from './safety.js'
-import { compassFor } from './i18n.js'
+import { CATALOG_UPDATED_ON } from '../shared/catalogMetadata.js'
+import { classificationTone, getOfficialWaterUrl } from '../shared/waterQuality.js'
+import { formatNumber, getSafetyReadings, windDataLabel, windRiskLabel, windMissingLabel, WIND_THRESHOLDS } from '../shared/safety.js'
+import { compassFor } from '../shared/i18n.js'
 
 export default function SwimAssessment({ current, wind, loading, location, quality, source, language, locale, t }) {
   const { formatWindValue, windUnit, formatWindSpeed } = useUnitFormatting()

@@ -1,7 +1,7 @@
 import { timingSafeEqual } from 'node:crypto'
 import { database, hasDatabase, rpc } from '../server/supabase.js'
 import { checkSource } from '../server/sourceHealth.js'
-import { isObservationStale } from '../src/balaton.js'
+import { isObservationStale } from '../shared/balaton.js'
 
 export function authorized(header, secret) {
   if (!secret || !header) return false

@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
-import { LANGUAGES } from '../src/languages.js'
+import { LANGUAGES } from '../shared/languages.js'
 
 export function flattenMessages(value, prefix = '') {
   if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value)
@@ -25,11 +25,11 @@ export function validateTranslation(reference, translation) {
 }
 
 export async function checkTranslations() {
-  const reference = JSON.parse(await readFile(new URL('../src/locales/en.json', import.meta.url), 'utf8'))
+  const reference = JSON.parse(await readFile(new URL('../shared/locales/en.json', import.meta.url), 'utf8'))
   const failures = []
   for (const { code } of LANGUAGES) {
     try {
-      const pack = JSON.parse(await readFile(new URL(`../src/locales/${code}.json`, import.meta.url), 'utf8'))
+      const pack = JSON.parse(await readFile(new URL(`../shared/locales/${code}.json`, import.meta.url), 'utf8'))
       failures.push(...validateTranslation(reference, pack).map(error => `${code}: ${error}`))
     } catch (error) { failures.push(`${code}: ${error.message}`) }
   }

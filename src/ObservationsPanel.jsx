@@ -1,8 +1,8 @@
 import { useUnitFormatting } from './UnitPreferencesContext.js'
 import { ArrowUpRight, RefreshCw } from 'lucide-react'
-import { balatonMessages } from './balatonMessages.js'
-import { catalogueMessages } from './catalogueMessages.js'
-import { isObservationStale } from './balaton.js'
+import { balatonMessages } from '../shared/balatonMessages.js'
+import { catalogueMessages } from '../shared/catalogueMessages.js'
+import { isObservationStale } from '../shared/balaton.js'
 
 export default function ObservationsPanel({ observations: state, language, locale }) {
   const { formatStationWind, formatTemperature } = useUnitFormatting()

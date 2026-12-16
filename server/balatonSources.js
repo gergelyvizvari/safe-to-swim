@@ -1,5 +1,5 @@
 import { load } from 'cheerio'
-import { BALATON_SOURCES } from '../src/balaton.js'
+import { BALATON_SOURCES } from '../shared/balaton.js'
 
 const clean = (value) => value.replace(/\s+/g, ' ').trim()
 const numeric = (value, min, max) => {

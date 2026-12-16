@@ -6,7 +6,7 @@ import { parseUiras, loadUiras, UIRAS_URL } from '../server/uiras.js'
 import { initialBindings } from '../server/sourceRegistry.js'
 import { extractObservation } from '../server/observations.js'
 import { checkSource } from '../server/sourceHealth.js'
-import { observedWaterTemperature } from '../src/observedWaterTemperature.js'
+import { observedWaterTemperature } from '../shared/observedWaterTemperature.js'
 const fixture = () => JSON.parse(readFileSync(new URL('./fixtures/uiras-vetokannas.json', import.meta.url)))
 const now = Date.parse('2026-10-09T08:00:00Z')
 const location = { id: 'eea-FI181092003', name: 'VETOKANNAS', waterType: 'lake', latitude: 60.27, longitude: 24.8811 }

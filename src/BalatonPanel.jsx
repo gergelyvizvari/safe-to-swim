@@ -1,8 +1,8 @@
 import { useUnitFormatting } from './UnitPreferencesContext.js'
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, RefreshCw } from 'lucide-react'
-import { BALATON_SOURCES, isObservationStale } from './balaton.js'
-import { balatonMessages } from './balatonMessages.js'
+import { BALATON_SOURCES, isObservationStale } from '../shared/balaton.js'
+import { balatonMessages } from '../shared/balatonMessages.js'
 
 function SourceLink({ url, label }) {
   return <a href={url} target="_blank" rel="noreferrer">{label} <ArrowUpRight size={14} aria-hidden="true" /></a>

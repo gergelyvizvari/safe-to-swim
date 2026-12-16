@@ -1,8 +1,8 @@
-import { locationDisplayName } from './locationNames.js'
+import { locationDisplayName } from '../shared/locationNames.js'
 import { useState } from 'react'
 import { ChevronRight, MapPin, Waves } from 'lucide-react'
 import LocationPickerMap from './LocationPickerMap.jsx'
-import { catalogueMessages } from './catalogueMessages.js'
+import { catalogueMessages } from '../shared/catalogueMessages.js'
 import { useCatalogue } from './useCatalogue.js'
 
 export function UKCoastExplorer({ selectedLocation, onSelect, t }) {

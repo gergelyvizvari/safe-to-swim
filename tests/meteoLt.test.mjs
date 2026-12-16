@@ -6,7 +6,7 @@ import { parseMeteoLt, loadMeteoLt, METEO_LT_URL, METEO_LT_SITE } from '../serve
 import { initialBindings } from '../server/sourceRegistry.js'
 import { extractObservation } from '../server/observations.js'
 import { checkSource } from '../server/sourceHealth.js'
-import { observedWaterTemperature } from '../src/observedWaterTemperature.js'
+import { observedWaterTemperature } from '../shared/observedWaterTemperature.js'
 const fixture = () => JSON.parse(readFileSync(new URL('./fixtures/meteo-lt-palangos.json', import.meta.url)))
 const now = Date.parse('2026-10-13T08:00:00Z')
 const location = { id: METEO_LT_SITE.locationId, name: 'BENDROJO PLIAZO', waterType: 'coastal', latitude: 55.92, longitude: 21.049 }

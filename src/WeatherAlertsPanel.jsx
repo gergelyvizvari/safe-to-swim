@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { AppModal } from './AppModal.jsx'
 import { AlertTriangle, ArrowUpRight } from 'lucide-react'
-import { weatherAlertMessages, weatherWarningsAt } from './weatherAlertMessages.js'
+import { weatherAlertMessages, weatherWarningsAt } from '../shared/weatherAlertMessages.js'
 export default function WeatherAlertsPanel({ state, language, locale, selectedTime, isNow }) {
   const [open, setOpen] = useState(false)
   const [now,setNow] = useState(Date.now)

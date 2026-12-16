@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { buildConditionsTimeline, conditionsWindow, metricSegments } from '../src/conditionsTimeline.js'
+import { buildConditionsTimeline, conditionsWindow, metricSegments } from '../shared/conditionsTimeline.js'
 const hour = (h, temperature) => ({ time: `2026-09-06T${String(h).padStart(2, '0')}:00:00Z`, temperature, isDay: true })
 test('timeline excludes past, sorts hours and preserves current reading on duplicate timestamps', () => {
   const result = buildConditionsTimeline(hour(12, 20), [hour(14, 22), hour(11, 19), hour(12, 18), hour(13, 21)])

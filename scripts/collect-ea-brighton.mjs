@@ -1,7 +1,7 @@
 import { database } from '../server/supabase.js'
 import { collectSource } from '../server/observations.js'
 import { SOURCES } from '../server/sourceRegistry.js'
-import { isObservationStale } from '../src/balaton.js'
+import { isObservationStale } from '../shared/balaton.js'
 
 // Operator fallback when the hosting provider is denied by the public EA API.
 // Uses the same live adapter, never a saved fixture. Does not clear cloud failures

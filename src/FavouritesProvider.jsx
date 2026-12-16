@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { FavouritesContext } from './FavouritesContext.js'
-import { FAVOURITES_STORAGE_KEY, readFavourites, toggleFavourite, writeFavourites } from './favourites.js'
+import { FAVOURITES_STORAGE_KEY, readFavourites, toggleFavourite, writeFavourites } from '../shared/favourites.js'
 
 const storage = {
   getItem: key => window.localStorage.getItem(key),

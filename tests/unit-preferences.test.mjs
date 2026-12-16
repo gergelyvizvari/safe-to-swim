@@ -1,9 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { DEFAULT_UNIT_PREFERENCES, readUnitPreferences, saveUnitPreferences, temperatureDisplayValue, formatTemperature } from '../src/unitPreferences.js'
-import { windUnit, formatWindSpeed, formatStationWind } from '../src/windUnits.js'
-import { LANGUAGES, loadLanguage, makeTranslator } from '../src/i18n.js'
-import { getSafety, WIND_THRESHOLDS } from '../src/safety.js'
+import { DEFAULT_UNIT_PREFERENCES, readUnitPreferences, saveUnitPreferences, temperatureDisplayValue, formatTemperature } from '../shared/unitPreferences.js'
+import { windUnit, formatWindSpeed, formatStationWind } from '../shared/windUnits.js'
+import { LANGUAGES, loadLanguage, makeTranslator } from '../shared/i18n.js'
+import { getSafety, WIND_THRESHOLDS } from '../shared/safety.js'
 
 await Promise.all(LANGUAGES.map(({ code }) => loadLanguage(code)))
 

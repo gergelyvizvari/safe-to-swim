@@ -1,5 +1,5 @@
 import { Star } from 'lucide-react'
-import { locationDisplayName } from './locationNames.js'
+import { locationDisplayName } from '../shared/locationNames.js'
 import { useFavourites } from './FavouritesContext.js'
 
 export default function FavouriteButton({ location, locale, t, className = '' }) {
