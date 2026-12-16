@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "status": "completed; publication pending",
+  "status": "completed-and-published",
   "catalogueOrigin": "https://safe-to-swim.vercel.app",
   "databaseProject": "zpqhqdndaloivnyzoigb",
   "counts": {
@@ -610,5 +610,13 @@
     "state": "Weather/marine/wind/LHMT/UiRaS checks continue advancing today. Existing persistent failed temperature/storm/quality/annual sources unchanged; no new outage inferred. HTTP model health is only a sample-point probe,not catalogue-wide coverage."
   },
   "nextCountry": "Italy",
-  "nextReviewAt": "2027-01-15"
+  "nextReviewAt": "2027-01-15",
+  "publication": {
+    "commit": "4f1e9a83073d07169ee4cab8d967c0c4e708ba76",
+    "commitUrl": "https://github.com/gergelyvizvari/safe-to-swim/commit/4f1e9a83073d07169ee4cab8d967c0c4e708ba76",
+    "vercelState": "success",
+    "deployment": "https://vercel.com/gergely-s-projects/safe-to-swim/7ByUTCEqb63tCpPhCf1CDFxRhMwp",
+    "production": "https://safe-to-swim.vercel.app",
+    "evidence": "After commit Vercel success, public data asset contains641bearings/14Shom records; production page reloaded and AGOSTA displays Blowing onshore without missing orientation. All14authoritative details and wind assessment also verified."
+  }
 }
