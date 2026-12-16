@@ -72,6 +72,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const port = Number(process.env.PORT ?? 8080)
   createApiServer().listen(port, () => {
     console.log(`Safe to Swim API listening on ${port}`)
+    // New SQL from merged pull requests applies itself after a deploy; no manual psql step.
+    if (process.env.DATABASE_URL) import('./sqlRunner.js').then(m => m.runPendingSql(process.env.DATABASE_URL))
+      .then(r => { if (r.failed) console.error(`sql runner stopped at ${r.failed}`) })
+      .catch(error => console.error(`sql runner: ${error.message}`))
     if (!process.env.CRON_SECRET) return
     const sourceSeconds = Number(process.env.SOURCE_CHECK_INTERVAL_SECONDS ?? 0)
     if (sourceSeconds > 0) startTimer(port, '/api/source-checks', sourceSeconds)

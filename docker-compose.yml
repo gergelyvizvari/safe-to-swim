@@ -41,6 +41,8 @@ services:
     environment:
       PORT: "8080"
       DATABASE_REST_URL: http://postgrest:3000
+      # Direct connection for the SQL runner only (applies new migrations/imports after a deploy).
+      DATABASE_URL: postgres://postgres:${SERVICE_PASSWORD_POSTGRES}@db:5432/safetoswim
       PGRST_JWT_SECRET: ${SERVICE_PASSWORD_64_JWT}
       CRON_SECRET: ${SERVICE_PASSWORD_CRON}
       SOURCE_CHECK_INTERVAL_SECONDS: "60"
@@ -48,7 +50,10 @@ services:
       RESEND_API_KEY: ${RESEND_API_KEY:-}
       RESEND_FROM_EMAIL: ${RESEND_FROM_EMAIL:-}
     depends_on:
-      - postgrest
+      db:
+        condition: service_healthy
+      postgrest:
+        condition: service_started
     restart: unless-stopped
 
 volumes:

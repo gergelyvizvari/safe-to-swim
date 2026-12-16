@@ -19,18 +19,17 @@ The API and the catalogue database run as one Docker Compose stack (`docker-comp
 The init scripts run only when the `db` volume is empty. They create the Supabase-style roles
 (`anon`, `authenticated`, `service_role`, `authenticator`) and put PostGIS/unaccent in the `extensions` schema.
 
-## Applying a new migration to the running database
+## New migrations and data imports
 
-Init scripts only run on an empty volume, so a migration added later is applied once by hand.
-Every migration in `supabase/migrations/` is written to be safe to rerun. In Coolify, open a terminal
-on the `db` container and run, for example:
+Init scripts only run on an empty volume. Everything added later to `supabase/migrations/` or
+`supabase/imports/` is applied by the API itself when it starts after a deploy (`server/sqlRunner.js`):
+each file once, in name order, recorded in `public.applied_sql`, then PostgREST reloads its schema. A file
+that fails is logged (`sql runner: ... failed`) and stops the run; fix it in a new commit. The files that
+existed before the runner (2026-12-16) are listed in `server/sqlBaseline.js` and are only recorded, not
+run again. The API reaches PostgreSQL directly for this through `DATABASE_URL` in the compose file.
 
-```bash
-psql -U postgres -d safetoswim -f - < supabase/migrations/202612160001_webcam_state.sql
-```
-
-(or paste the file's contents into `psql -U postgres -d safetoswim`). The same goes for data imports in
-`supabase/imports/` that the daily research PRs prepare.
+For a merged pull request to reach the server without a click, turn on Auto Deploy for this resource in
+Coolify (it deploys on every push to `main`).
 
 ## Webcam checks
 

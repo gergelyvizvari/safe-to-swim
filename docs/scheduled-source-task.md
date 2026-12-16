@@ -32,21 +32,27 @@ mappához ne nyúlj. Ha már van nyitott, be nem olvasztott napi kutatási PR, n
 helyszínekkel: folytasd azt, vagy válassz más országot.
 
 **Infrastruktúra.** Az API és a PostgreSQL a Hetzner Coolify szerveren fut, a `main` ágból települ.
-Az adatbázist közvetlenül nem éred el, és nem is kell. Sémaváltozást verziózott, idempotens
-migrációként a `supabase/migrations/` mappába írj, és vedd fel a `deploy/db/Dockerfile` init
-listájába is. Adatváltozást (helyszín, forrás, célpont, parttájolás) tranzakciós, újrafuttatható SQL
-importként a `supabase/imports/` mappába írj. Ezeket a tulajdonos futtatja le: a PR leírásában
-sorold fel őket, és a run-naplóban „előkészített” állapotban számold, ne „élesként”. Titkot ne
-kérj, ne használj, ne commitolj. A cron végpontokat ne hívd.
+Az adatbázist közvetlenül nem éred el, és nem is kell. Sémaváltozást verziózott, idempotens migrációként
+a `supabase/migrations/` mappába, adatváltozást (helyszín, forrás, célpont, parttájolás, új adatfajta)
+tranzakciós, újrafuttatható SQL importként a `supabase/imports/` mappába írj, dátummal kezdődő fájlnévvel.
+Ezeket az API a PR beolvasztása utáni deploykor magától lefuttatja (`server/sqlRunner.js`), egyszer,
+sorrendben. A tulajdonost soha ne kérd SQL futtatására. Titkot ne kérj, ne használj, ne commitolj. A
+cron végpontokat ne hívd.
 
-**Napi adag.** 15 új helyszín (10–20 elfogadható) a teljes tavi és tengeri katalógusból, országok
-között rotálva a `registry.json` `nextCountry` mezője szerint. Keress és ellenőrizz API-t a hiányzó
-vízhőmérséklethez, friss vízminőségi eredményekhez és riasztásokhoz, algásodási jelzésekhez,
-hivatalos viharjelzéshez, és ahol van, helyi hullámzáshoz és áramláshoz. Ugyanezeknél a
-helyszíneknél keress nyilvános webkamerát, és pótold a hiányzó parttájolást. Országos és
-víztestenként közös szolgáltatót egyszer vizsgálj, és hasznosíts újra. A sikertelen keresést új
-bizonyíték nélkül 30 napig ne ismételd. Ha elfogynak az új helyszínek, folytasd az esedékes
-felülvizsgálatokkal.
+**Napi adag.** 15 helyszín (10–20 elfogadható) a teljes tavi és tengeri katalógusból. Minden helyszínen
+ebben a sorrendben dolgozz, és egyik lépést se hagyd ki azért, hogy egy későbbire több idő jusson:
+1. a biztonsági adatfajták (lásd lent, 1–5. pont) hivatalos forrásainak keresése és ellenőrzése,
+2. nyilvános webkamera keresése,
+3. a szolgáltatások, medúza és UV (6–7. pont),
+4. végül a hiányzó parttájolás, csak ha a fentiek után marad rá idő.
+Országos és víztestenként közös szolgáltatót egyszer vizsgálj, és hasznosíts újra: egy országos forrás
+egyszerre sok helyszínnek ad adatot, ez többet ér, mint egy-egy helyszín parttájolása. A sikertelen
+keresést új bizonyíték nélkül 30 napig ne ismételd.
+
+**Ország és napi futások.** Az országot a katalógus-ellenőrzés alapján válaszd: ahol a legkevesebb a
+biztonsági adat és a kutatott helyszín, és a `registry.json` `nextCountry` mezője ezt jelölje ki a
+következő futásra, indoklással. Naponta egy adag fut. Ha a `docs/data-sources/runs/` mappában már van mai
+napló, ne kezdj új országot: folytasd a mai adag nyitott lépéseit, és a meglévő mai naplót bővítsd.
 
 **Prioritás a katalógus-ellenőrzésből.** Futtasd a `node scripts/audit-catalogue.mjs` szkriptet (csak
 olvas, kb. 4 perc). A kimenete (`docs/data-sources/audits/catalogue-audit-<dátum>.md` és `.json`) megmutatja
@@ -106,19 +112,24 @@ ugyanabban a futásban vedd fel a `shared/webcamSources.js` listába; a szerver 
 partvonalból számold, a helyi partszakaszból, a víz és a szárazföld oldalának ellenőrzésével; az irány a
 partról a víz felé mutasson. Forrást, módszert, dátumot és becsült/kézzel ellenőrzött jelleget rögzíts.
 Az értéket `supabase/imports/` alatti idempotens importtal add át, amely nem írja felül a meglévő,
-kézzel ellenőrzött értéket.
+kézzel ellenőrzött értéket. A parttájolás a napi lista utolsó lépése.
 
 **Nyilvántartás.** Vezesd a `docs/data-sources/registry.json` és `docs/data-sources/runs/<dátum>.json`
 fájlokat a meglévő szerkezetben: stabil helyszín-, forrás-, célpont- és kamera-azonosítók, bizonyíték,
 vizsgálati és újraellenőrzési dátum, státusz (integrált, jelölt, nem talált, hozzáférésre vár, hibás).
-A nyilvántartás ne legyen a katalógus párhuzamos másolata. Külön számold a megvizsgált, az előkészített
+A nyilvántartás ne legyen a katalógus párhuzamos másolata. Külön számold a megvizsgált
 és a valódi új lefedettséget kapott helyszíneket, az igazolt és a bekötött kamerákat, a meghatározott és
 az importba tett parttájolásokat. Lezárt futás számait ne módosítsd utólag.
 
 **Ellenőrzés és PR.** Írj érdemi teszteket a hozzárendelésre, normalizálásra, hiányzó/elavult adatra és
 szolgáltatói hibára. Futtasd: `npm test`, `npm run lint`, `npm run build`. Csak sikeres ellenőrzés után
-commitolj. Nyiss egy PR-t a `main` ágra „Napi kutatás <dátum>: <ország>” címmel. A leírás magyarul
-tartalmazza: feldolgozott és ténylegesen integrált helyszínek száma, igazolt és bekötött kamerák száma,
-a tulajdonos által lefuttatandó migrációk/importok listája, és minden szükséges kézi lépés. Ha a futás
-nem hozott változást, a run-naplót akkor is PR-ben add le. Félbeszakadt adagot a következő futás a
-run-naplóban rögzített következő lépéstől folytasson.
+commitolj. Nyiss egy PR-t a `main` ágra „Napi kutatás <dátum>: <ország>” címmel.
+
+A PR leírása rövid, közérthető magyar szöveg legyen, legfeljebb 10 sor, szakzsargon nélkül:
+- **Mi lett jobb:** hány strandnál és milyen új, használható adat jelenik meg a beolvasztás után
+  (pl. „12 ligur strandnál napi vízminőség és lezárási jelzés”). Ha semmi, írd le egy mondatban, miért.
+- **Kamerák:** hány új, ellenőrzött kamera került be.
+- **Teendőd:** alapesetben csak ennyi: „Olvaszd be a PR-t.” Más teendőt csak akkor írj, ha valóban a
+  tulajdonos döntése kell (pl. fizetős forrás, licencfeltétel); SQL-t soha ne kérj tőle.
+A technikai részletek (forrás-URL-ek, módszerek, eldöntetlen helyszínek) a run-naplóba kerüljenek, ne a
+PR leírásába. Félbeszakadt adagot a következő futás a run-naplóban rögzített következő lépéstől folytasson.
