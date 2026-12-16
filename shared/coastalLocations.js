@@ -1,3 +1,4 @@
+import { isInlandWater } from './waterTypes.js'
 import { withShoreOrientation } from './shoreOrientations.js'
 import { EUROPEAN_BATHING_WATERS } from './europeanBathingWaters.generated.js'
 import { OFFICIAL_BATHING_WATERS } from './bathingWaters.generated.js'
@@ -127,7 +128,7 @@ export const OFFICIAL_LOCATIONS = OFFICIAL_BATHING_WATERS.map((location) => ({
   // SEPA lists this Loch Ness bathing site only as Dores.
   name: location.id === 'sepa-200305' ? 'Loch Ness – Dores' : location.name,
   waterType: INLAND_BATHING_WATER_IDS.has(location.id) ? 'lake' : (location.waterType ?? 'coastal'),
-  marineModelSupported: location.waterType !== 'lake' && !INLAND_BATHING_WATER_IDS.has(location.id),
+  marineModelSupported: !isInlandWater(location) && !INLAND_BATHING_WATER_IDS.has(location.id),
 }))
 
 export const COASTAL_LOCATIONS = [...FEATURED_LOCATIONS, ...OFFICIAL_LOCATIONS, ...EUROPEAN_BATHING_WATERS].map(location => withShoreOrientation(location))

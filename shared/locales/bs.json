@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Škotska",
       "ni": "Sjeverna Irska"
+    },
+    "notDesignatedTitle": "{name} nije određeno kupalište.",
+    "notDesignated": {
+      "protected": "Riječ je o zaštićenom prirodnom području bez praćenja kvaliteta vode i bez spasilaca. Kupanje se ne preporučuje; odaberite obližnje zvanično kupalište."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Svježi vremenski podaci nisu dostupni.",
     "futureWarnings": "Trenutna službena upozorenja i uzorci ne utvrđuju uslove u ovo buduće vrijeme.",
     "warningsLoading": "Službena opažanja još se učitavaju.",
-    "warningsUnknown": "Za ovo kupalište nije potvrđena aktualna pokrivenost upozorenjima na oluju."
+    "warningsUnknown": "Za ovo kupalište nije potvrđena aktualna pokrivenost upozorenjima na oluju.",
+    "riverLabel": "Kupanje u rijeci · podaci i ograničenja",
+    "riverFlow": "Struja, vodostaj i plutajući predmeti nisu procijenjeni. Plivajte samo unutar označenog područja za kupanje."
   },
   "timeline": {
     "eyebrow": "Uslovi po satima",
@@ -536,7 +542,9 @@
     "title": "Provjeri uslove na jezeru na licu mjesta.",
     "description": "Prije ulaska provjeri lokalne uslove. Službena jezerska opažanja prikazuju se zasebno s izvorom i datumom; ne predstavljaju preporuku za plivanje.",
     "forecast": "Vremenska prognoza",
-    "air": "Temperatura zraka"
+    "air": "Temperatura zraka",
+    "river": "Rijeka",
+    "riverLabel": "Riječno kupalište"
   },
   "balaton": {
     "title": "Balaton · službena opažanja",

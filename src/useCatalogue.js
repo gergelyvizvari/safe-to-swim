@@ -13,5 +13,5 @@ export function useCatalogue(params) {
     }, 180)
     return () => { clearTimeout(timer); controller.abort() }
   }, [key])
-  return state.key === key ? { ...state, loading: false } : { items: [], total: 0, nations: state.nations, error: false, loading: true }
+  return state.key === key ? { notices: [], ...state, loading: false } : { items: [], total: 0, nations: state.nations, notices: [], error: false, loading: true }
 }

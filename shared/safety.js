@@ -1,3 +1,4 @@
+import { isInlandWater } from './waterTypes.js'
 import { formatWindSpeed } from './windUnits.js'
 export { formatWindSpeed } from './windUnits.js'
 import { activeWeatherWarning, weatherAlertMessages } from './weatherAlertMessages.js'
@@ -43,7 +44,7 @@ export function getSafety(conditions, location, t, locale, options = {}) {
 }
 
 function baseSafety(conditions, location, t, locale, { source, quality = getWaterQualityForLocation(location), observations, now, isNow = true, windUnit: windPreference } = {}) {
-  if (location.waterType === 'lake' || location.marineModelSupported === false) {
+  if (isInlandWater(location) || location.marineModelSupported === false) {
     const wind = getWindAssessment(conditions, location, source)
     const evidence = assessLake(conditions, location, { source, quality, observations, now, isNow, wind, thresholds: WIND_THRESHOLDS })
     const known = [...evidence.reasons, ...evidence.known].map(key => t(`lakeDecision.${key}`))
@@ -51,7 +52,7 @@ function baseSafety(conditions, location, t, locale, { source, quality = getWate
     const description = wind.availability === 'available' ? readings
       : wind.availability !== 'unavailable' ? `${windDataLabel(wind, t)}: ${readings}.` : windDataLabel(wind, t)
     const action = t(`lakeDecision.${evidence.key}Action`)
-    return { level: evidence.level, eyebrow: t('lakeDecision.label'), title: t(`lakeDecision.${evidence.key}`), description,
+    return { level: evidence.level, eyebrow: t(location.waterType === 'river' ? 'lakeDecision.riverLabel' : 'lakeDecision.label'), title: t(`lakeDecision.${evidence.key}`), description,
       heroDescription: wind.availability === 'available' ? '' : windDataLabel(wind, t),
       reason: `${t(`lakeDecision.${evidence.key}`)} ${evidence.reasons.map(key => t(`lakeDecision.${key}`)).join(' ')} ${description}`, action, known, gaps: evidence.gaps.map(key => t(`lakeDecision.${key}`)),
       icon: evidence.level === 'danger' ? 'shield-alert' : evidence.level === 'caution' ? 'alert-triangle' : 'circle-help' }

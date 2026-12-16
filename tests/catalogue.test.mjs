@@ -9,7 +9,7 @@ import { SOURCES } from '../server/sourceRegistry.js'
 import { getSafety } from '../shared/safety.js'
 
 test('catalogue validates bounded pagination, paired coordinates and viewport bounds', () => {
-  for (const query of ['kind=river','limit=501','offset=-1','limit=2.5','west=0','west=10&east=0&south=0&north=10','lat=42','lat=&lon=0','lat=91&lon=0']) {
+  for (const query of ['kind=pond','limit=501','offset=-1','limit=2.5','west=0','west=10&east=0&south=0&north=10','lat=42','lat=&lon=0','lat=91&lon=0']) {
     assert.throws(() => parseSearch(new URLSearchParams(query)), query)
   }
   assert.equal(parseSearch(new URLSearchParams('kind=lake&limit=20')).page_size,20)

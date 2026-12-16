@@ -65,6 +65,10 @@
       "wales": "Cambria",
       "scotland": "Scotia",
       "ni": "Hibernia Septentrionalis"
+    },
+    "notDesignatedTitle": "{name} non est locus lavandi designatus.",
+    "notDesignated": {
+      "protected": "Regio naturalis tutata est sine custodia qualitatis aquae et sine servatoribus. Natare ibi non suadetur; elige locum lavandi publicum propinquum."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Data tempestatis recentia desunt.",
     "futureWarnings": "Monita publica praesentia et specimina condiciones huius temporis futuri non confirmant.",
     "warningsLoading": "Observationes publicae adhuc onerantur.",
-    "warningsUnknown": "Nulla comprehensio recens monitorum tempestatis huic loco natandi confirmata est."
+    "warningsUnknown": "Nulla comprehensio recens monitorum tempestatis huic loco natandi confirmata est.",
+    "riverLabel": "Natatio in flumine · indicia et fines",
+    "riverFlow": "Fluxus, altitudo aquae et res innatantes non aestimantur. Nata tantum intra spatium lavandi signatum."
   },
   "timeline": {
     "eyebrow": "Condiciones per horas",
@@ -536,7 +542,9 @@
     "title": "Condiciones lacus in loco inspice.",
     "description": "Condiciones locales ante ingressum inspice. Observationes publicae lacus separatim cum fonte et die monstrantur; consilium natandi non praebent.",
     "forecast": "Praedictio tempestatis",
-    "air": "Temperatura aeris"
+    "air": "Temperatura aeris",
+    "river": "Flumen",
+    "riverLabel": "Locus lavandi fluvialis"
   },
   "balaton": {
     "title": "Balaton · observationes publicae",

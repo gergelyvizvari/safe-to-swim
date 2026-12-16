@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Škótsko",
       "ni": "Severné Írsko"
+    },
+    "notDesignatedTitle": "{name} nie je určené miesto na kúpanie.",
+    "notDesignated": {
+      "protected": "Ide o chránené prírodné územie bez kontroly kvality vody a bez plavčíkov. Kúpanie sa neodporúča; vyberte si oficiálne kúpalisko v okolí."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Aktuálne údaje o počasí nie sú dostupné.",
     "futureWarnings": "Aktuálne oficiálne varovania a vzorky neurčujú podmienky v tomto budúcom čase.",
     "warningsLoading": "Oficiálne pozorovania sa ešte načítavajú.",
-    "warningsUnknown": "Pre túto oblasť kúpania nie je potvrdené aktuálne pokrytie búrkovými varovaniami."
+    "warningsUnknown": "Pre túto oblasť kúpania nie je potvrdené aktuálne pokrytie búrkovými varovaniami.",
+    "riverLabel": "Kúpanie v rieke · údaje a obmedzenia",
+    "riverFlow": "Prúd, výška hladiny a plávajúce predmety sa nehodnotia. Plávajte len vo vyznačenom priestore na kúpanie."
   },
   "timeline": {
     "eyebrow": "Podmienky po hodinách",
@@ -536,7 +542,9 @@
     "title": "Overte stav jazera na mieste.",
     "description": "Pred vstupom overte miestne podmienky. Oficiálne pozorovania jazera sa zobrazujú samostatne so zdrojom a dátumom; neposkytujú odporúčanie na kúpanie.",
     "forecast": "Predpoveď počasia",
-    "air": "Teplota vzduchu"
+    "air": "Teplota vzduchu",
+    "river": "Rieka",
+    "riverLabel": "Riečne kúpalisko"
   },
   "balaton": {
     "title": "Balaton · oficiálne pozorovania",

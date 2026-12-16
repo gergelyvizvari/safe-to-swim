@@ -65,6 +65,10 @@
       "wales": "Țara Galilor",
       "scotland": "Scoția",
       "ni": "Irlanda de Nord"
+    },
+    "notDesignatedTitle": "{name} nu este o zonă de îmbăiere desemnată.",
+    "notDesignated": {
+      "protected": "Este o arie naturală protejată, fără monitorizarea calității apei și fără salvamari. Îmbăierea nu este recomandată; alegeți o zonă de îmbăiere oficială din apropiere."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Datele meteo actuale sunt indisponibile.",
     "futureWarnings": "Avertizările și probele oficiale actuale nu stabilesc condițiile pentru acest moment viitor.",
     "warningsLoading": "Observațiile oficiale încă se încarcă.",
-    "warningsUnknown": "Nu este confirmată acoperirea actuală a avertizărilor de furtună pentru această zonă."
+    "warningsUnknown": "Nu este confirmată acoperirea actuală a avertizărilor de furtună pentru această zonă.",
+    "riverLabel": "Înot în râu · date și limite",
+    "riverFlow": "Curentul, nivelul apei și obiectele plutitoare nu sunt evaluate. Înotați doar în zona de îmbăiere marcată."
   },
   "timeline": {
     "eyebrow": "Condiții oră de oră",
@@ -536,7 +542,9 @@
     "title": "Verifică starea lacului la fața locului.",
     "description": "Verifică condițiile locale înainte să intri. Observațiile oficiale despre lac sunt afișate separat cu sursă și dată; nu oferă o recomandare de înot.",
     "forecast": "Prognoză meteo",
-    "air": "Temperatura aerului"
+    "air": "Temperatura aerului",
+    "river": "Râu",
+    "riverLabel": "Zonă de îmbăiere pe râu"
   },
   "balaton": {
     "title": "Balaton · observații oficiale",

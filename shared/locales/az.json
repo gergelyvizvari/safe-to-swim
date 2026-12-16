@@ -65,6 +65,10 @@
       "wales": "Uels",
       "scotland": "Şotlandiya",
       "ni": "Şimali İrlandiya"
+    },
+    "notDesignatedTitle": "{name} təyin edilmiş çimərlik yeri deyil.",
+    "notDesignated": {
+      "protected": "Bu, suyun keyfiyyətinə nəzarət və xilasedicilər olmayan qorunan təbii ərazidir. Orada çimmək tövsiyə edilmir; yaxınlıqdakı rəsmi çimərlik yerini seçin."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Yeni hava məlumatları əlçatan deyil.",
     "futureWarnings": "Cari rəsmi xəbərdarlıqlar və nümunələr bu gələcək vaxtın şəraitini müəyyən etmir.",
     "warningsLoading": "Rəsmi müşahidələr hələ yüklənir.",
-    "warningsUnknown": "Bu çimmə yeri üçün cari fırtına xəbərdarlığı əhatəsi təsdiqlənməyib."
+    "warningsUnknown": "Bu çimmə yeri üçün cari fırtına xəbərdarlığı əhatəsi təsdiqlənməyib.",
+    "riverLabel": "Çayda üzmə · məlumatlar və məhdudiyyətlər",
+    "riverFlow": "Axın, su səviyyəsi və üzən əşyalar qiymətləndirilmir. Yalnız işarələnmiş çimərlik zonasında üzün."
   },
   "timeline": {
     "eyebrow": "Saatbasaat şərait",
@@ -536,7 +542,9 @@
     "title": "Göl şəraitini yerində yoxla.",
     "description": "Girməzdən əvvəl yerli şəraiti yoxla. Rəsmi göl müşahidələri mənbə və tarixlə ayrıca göstərilir; üzmə tövsiyəsi vermir.",
     "forecast": "Hava proqnozu",
-    "air": "Havanın temperaturu"
+    "air": "Havanın temperaturu",
+    "river": "Çay",
+    "riverLabel": "Çayda çimərlik yeri"
   },
   "balaton": {
     "title": "Balaton · rəsmi müşahidələr",

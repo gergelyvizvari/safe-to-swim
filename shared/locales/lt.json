@@ -65,6 +65,10 @@
       "wales": "Velsas",
       "scotland": "Škotija",
       "ni": "Šiaurės Airija"
+    },
+    "notDesignatedTitle": "{name} nėra nustatyta maudykla.",
+    "notDesignated": {
+      "protected": "Tai saugoma gamtinė teritorija, kurioje nestebima vandens kokybė ir nėra gelbėtojų. Maudytis nerekomenduojama; rinkitės netoliese esančią oficialią maudyklą."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Nauji orų duomenys nepasiekiami.",
     "futureWarnings": "Dabartiniai oficialūs įspėjimai ir mėginiai nenustato sąlygų šiuo būsimu laiku.",
     "warningsLoading": "Oficialūs stebėjimai dar įkeliami.",
-    "warningsUnknown": "Šiai maudyklai nepatvirtinta dabartinė audros įspėjimų aprėptis."
+    "warningsUnknown": "Šiai maudyklai nepatvirtinta dabartinė audros įspėjimų aprėptis.",
+    "riverLabel": "Plaukimas upėje · duomenys ir ribos",
+    "riverFlow": "Srovė, vandens lygis ir plaukiojantys daiktai nevertinami. Plaukite tik pažymėtoje maudymosi zonoje."
   },
   "timeline": {
     "eyebrow": "Sąlygos kas valandą",
@@ -536,7 +542,9 @@
     "title": "Patikrink ežero sąlygas vietoje.",
     "description": "Prieš lipant į vandenį patikrink vietos sąlygas. Oficialūs ežero stebėjimai rodomi atskirai su šaltiniu ir data; jie nesuteikia maudymosi rekomendacijos.",
     "forecast": "Orų prognozė",
-    "air": "Oro temperatūra"
+    "air": "Oro temperatūra",
+    "river": "Upė",
+    "riverLabel": "Maudykla upėje"
   },
   "balaton": {
     "title": "Balaton · oficialūs stebėjimai",

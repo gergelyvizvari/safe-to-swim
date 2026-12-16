@@ -1,3 +1,5 @@
+import NotDesignatedNotice from './NotDesignatedNotice.jsx'
+import { WATER_TYPES, isInlandWater } from '../shared/waterTypes.js'
 import { locationDisplayName } from '../shared/locationNames.js'
 import { useState } from 'react'
 import { ChevronRight, MapPin, Waves } from 'lucide-react'
@@ -17,10 +19,11 @@ export function UKCoastExplorer({ selectedLocation, onSelect, t }) {
     <div className="uk-explorer-grid"><div className="beach-finder">
       <label className="beach-search"><span className="sr-only">{t('explorer.searchLabel')}</span><input type="search" value={query} onChange={event => { setQuery(event.target.value); setOffset(0) }} placeholder={t('explorer.searchPlaceholder')} /></label>
       <label className="catalogue-country"><span className="sr-only">{copy.country}</span><select value={country} onChange={event => { setCountry(event.target.value); setOffset(0) }}><option value="">{copy.country}</option>{result.nations.map(n => <option key={n}>{n}</option>)}</select></label>
-      <div className="nation-filters" role="group" aria-label={t('lake.filter')}>{['all','coastal','lake'].map(type => <button key={type} type="button" aria-pressed={waterType === type} className={waterType === type ? 'is-active' : ''} onClick={() => { setWaterType(type); setOffset(0) }}>{t(`lake.${type}`)}</button>)}</div>
+      <div className="nation-filters" role="group" aria-label={t('lake.filter')}>{['all', ...WATER_TYPES].map(type => <button key={type} type="button" aria-pressed={waterType === type} className={waterType === type ? 'is-active' : ''} onClick={() => { setWaterType(type); setOffset(0) }}>{t(`lake.${type}`)}</button>)}</div>
       <p className="beach-results-meta" role="status">{result.loading ? copy.loading : result.error ? copy.error : t('explorer.results', { count: result.total.toLocaleString(locale) })}</p>
+      <NotDesignatedNotice notices={result.notices} t={t} />
       <div className="beach-results" aria-busy={result.loading}>{result.items.map(location => <button type="button" key={location.id} className={selectedLocation.id === location.id ? 'is-selected' : ''} aria-pressed={selectedLocation.id === location.id} onClick={() => onSelect(location.id)}>
-        <span className="result-pin">{location.waterType === 'lake' ? <Waves size={16} /> : <MapPin size={16} />}</span>
+        <span className="result-pin">{isInlandWater(location) ? <Waves size={16} /> : <MapPin size={16} />}</span>
         <span><strong>{locationDisplayName(location, locale)}</strong><small>{[location.area, location.nation].filter((value, index, values) => value && values.indexOf(value) === index).join(' · ')}</small></span>
         <ChevronRight size={14} />
       </button>)}</div>

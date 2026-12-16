@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skotland",
       "ni": "Norður-Írland"
+    },
+    "notDesignatedTitle": "{name} er ekki tilnefndur baðstaður.",
+    "notDesignated": {
+      "protected": "Þetta er friðlýst náttúrusvæði án eftirlits með vatnsgæðum og án björgunarfólks. Ekki er mælt með sundi þar; veldu opinberan baðstað í nágrenninu."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Ný veðurgögn eru ekki tiltæk.",
     "futureWarnings": "Núverandi opinberar viðvaranir og sýni staðfesta ekki aðstæður á þessum framtíðartíma.",
     "warningsLoading": "Opinberar athuganir eru enn að hlaðast.",
-    "warningsUnknown": "Engin ný staðfest þekja stormviðvarana er fyrir þetta baðsvæði."
+    "warningsUnknown": "Engin ný staðfest þekja stormviðvarana er fyrir þetta baðsvæði.",
+    "riverLabel": "Sund í á · gögn og takmarkanir",
+    "riverFlow": "Straumur, vatnshæð og rekald eru ekki metin. Syntu aðeins innan merkta baðsvæðisins."
   },
   "timeline": {
     "eyebrow": "Aðstæður klukkustund fyrir klukkustund",
@@ -536,7 +542,9 @@
     "title": "Athugaðu aðstæður vatnsins á staðnum.",
     "description": "Athugaðu staðbundnar aðstæður áður en þú ferð í vatnið. Opinberar vatnsathuganir eru sýndar sérstaklega með heimild og dagsetningu; þær veita ekki sundráðleggingu.",
     "forecast": "Veðurspá",
-    "air": "Lofthiti"
+    "air": "Lofthiti",
+    "river": "Á",
+    "riverLabel": "Baðstaður við á"
   },
   "balaton": {
     "title": "Balaton · opinberar athuganir",

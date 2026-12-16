@@ -65,6 +65,10 @@
       "wales": "Walia",
       "scotland": "Szkocja",
       "ni": "Irlandia Północna"
+    },
+    "notDesignatedTitle": "{name} nie jest wyznaczonym kąpieliskiem.",
+    "notDesignated": {
+      "protected": "To chroniony obszar przyrodniczy bez kontroli jakości wody i ratowników. Kąpiel nie jest zalecana; wybierz pobliskie oficjalne kąpielisko."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Aktualne dane pogodowe są niedostępne.",
     "futureWarnings": "Aktualne oficjalne ostrzeżenia i próbki nie ustalają warunków w tym przyszłym czasie.",
     "warningsLoading": "Oficjalne obserwacje nadal się wczytują.",
-    "warningsUnknown": "Nie potwierdzono aktualnego zasięgu ostrzeżeń burzowych dla tego kąpieliska."
+    "warningsUnknown": "Nie potwierdzono aktualnego zasięgu ostrzeżeń burzowych dla tego kąpieliska.",
+    "riverLabel": "Pływanie w rzece · dane i ograniczenia",
+    "riverFlow": "Nurt, poziom wody i pływające przedmioty nie są oceniane. Pływaj tylko w oznaczonej strefie kąpieliska."
   },
   "timeline": {
     "eyebrow": "Warunki godzina po godzinie",
@@ -536,7 +542,9 @@
     "title": "Sprawdź warunki jeziora na miejscu.",
     "description": "Przed wejściem sprawdź lokalne warunki. Oficjalne obserwacje jeziora są pokazywane oddzielnie ze źródłem i datą; nie stanowią zalecenia kąpieli.",
     "forecast": "Prognoza pogody",
-    "air": "Temperatura powietrza"
+    "air": "Temperatura powietrza",
+    "river": "Rzeka",
+    "riverLabel": "Kąpielisko rzeczne"
   },
   "balaton": {
     "title": "Balaton · oficjalne obserwacje",
