@@ -50,6 +50,7 @@ import TideCurve from './TideCurve.jsx'
 import { SafetyIcon } from './safetyIcons.jsx'
 import SwimAssessment from './SwimAssessment.jsx'
 import { findCalmestWindow } from '../shared/swimOutlook.js'
+import { isInlandWater } from '../shared/waterTypes.js'
 
 const ObservationsPanel = lazy(() => import('./ObservationsPanel.jsx'))
 const WaterQualityPanel = lazy(() => import('./WaterQualityPanel.jsx'))
@@ -346,7 +347,7 @@ function SwimDecision({ current, forecast, location, source, loading, language, 
     const timer = window.setInterval(() => setNow(Date.now()), 60000)
     return () => window.clearInterval(timer)
   }, [])
-  const inland = location.waterType === 'lake' || location.marineModelSupported === false
+  const inland = isInlandWater(location) || location.marineModelSupported === false
   const bestWindow = findCalmestWindow(forecast, location, { now, source, quality, weatherAlerts })
   const [selectedTime, setSelectedTime] = useState(current.time)
   const forecastDays = buildForecastDays(current, forecast, bestWindow?.start.time, selectedTime)
@@ -380,7 +381,7 @@ function SwimDecision({ current, forecast, location, source, loading, language, 
       <section className="panel decision-panel" aria-labelledby="decision-title">
         <div className="section-heading decision-heading">
           <div>
-            <span className="eyebrow">{t(inland ? 'lake.label' : 'decision.eyebrow')}</span>
+            <span className="eyebrow">{t(inland ? (location.waterType === 'river' ? 'lake.riverLabel' : 'lake.label') : 'decision.eyebrow')}</span>
             <h2 id="decision-title">{t(inland ? 'lake.forecast' : 'decision.title')}</h2>
           </div>
           <span className="decision-hint">{t('decision.hint')}</span>
@@ -455,7 +456,7 @@ function SwimDecision({ current, forecast, location, source, loading, language, 
 }
 
 function DetailedConditions({ data, selected, location, language, locale, t, onLocationChange }) {
-  const inland = location.waterType === 'lake' || location.marineModelSupported === false
+  const inland = isInlandWater(location) || location.marineModelSupported === false
   const [hasOpened, setHasOpened] = useState(false)
   const isNow = selected.time === data.current.time
   return (
@@ -720,7 +721,7 @@ export default function App({ location, onSelectLocation: setLocationId, languag
   const t = useMemo(() => makeTranslator(language), [language])
   const selectionKey = `${location.id}-${data.current.time}`
   const selectedConditions = selectedSnapshot?.key === selectionKey ? selectedSnapshot.conditions : data.current
-  const hasTides = location.waterType !== 'lake' && location.marineModelSupported !== false
+  const hasTides = !isInlandWater(location) && location.marineModelSupported !== false
   const safety = getSafety(selectedConditions, location, t, locale, { source: data.source, observations, weatherAlerts, now: observations.now, isNow: selectedConditions.time === data.current.time })
   const waterQuality = getWaterQualityForLocation(location)
   const handleSelectedChange = useCallback((conditions) => {

@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skottland",
       "ni": "Nordirland"
+    },
+    "notDesignatedTitle": "{name} är inte en utsedd badplats.",
+    "notDesignated": {
+      "protected": "Det är ett skyddat naturområde utan kontroll av vattenkvaliteten och utan livräddare. Bad avråds; välj en officiell badplats i närheten."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Aktuella väderdata saknas.",
     "futureWarnings": "Aktuella officiella varningar och prover fastställer inte förhållandena vid denna framtida tid.",
     "warningsLoading": "Officiella observationer laddas fortfarande.",
-    "warningsUnknown": "Ingen aktuell täckning av stormvarningar är bekräftad för badområdet."
+    "warningsUnknown": "Ingen aktuell täckning av stormvarningar är bekräftad för badområdet.",
+    "riverLabel": "Simning i flod · underlag och begränsningar",
+    "riverFlow": "Ström, vattennivå och drivande föremål bedöms inte. Simma bara inom det markerade badområdet."
   },
   "timeline": {
     "eyebrow": "Förhållanden timme för timme",
@@ -536,7 +542,9 @@
     "title": "Kontrollera sjöförhållandena på plats.",
     "description": "Kontrollera lokala förhållanden innan du går i. Officiella sjöobservationer visas separat med källa och datum; de ger ingen badrekommendation.",
     "forecast": "Väderprognos",
-    "air": "Lufttemperatur"
+    "air": "Lufttemperatur",
+    "river": "Flod",
+    "riverLabel": "Badplats vid flod"
   },
   "balaton": {
     "title": "Balaton · officiella observationer",

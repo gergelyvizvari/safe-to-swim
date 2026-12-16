@@ -65,6 +65,10 @@
       "wales": "Gal·les",
       "scotland": "Escòcia",
       "ni": "Irlanda del Nord"
+    },
+    "notDesignatedTitle": "{name} no és una zona de bany designada.",
+    "notDesignated": {
+      "protected": "És un espai natural protegit sense control de la qualitat de l’aigua ni socorristes. No es recomana banyar-s’hi; tria una zona de bany oficial propera."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "No hi ha dades meteorològiques actuals.",
     "futureWarnings": "Els avisos i les mostres oficials actuals no determinen les condicions d'aquesta hora futura.",
     "warningsLoading": "Les observacions oficials encara s'estan carregant.",
-    "warningsUnknown": "No es confirma cobertura actual d'avisos de tempesta per a aquesta zona de bany."
+    "warningsUnknown": "No es confirma cobertura actual d'avisos de tempesta per a aquesta zona de bany.",
+    "riverLabel": "Bany al riu · dades i límits",
+    "riverFlow": "No s’avaluen el corrent, el nivell de l’aigua ni els objectes flotants. Neda només dins la zona de bany senyalitzada."
   },
   "timeline": {
     "eyebrow": "Condicions hora a hora",
@@ -536,7 +542,9 @@
     "title": "Comprova les condicions del llac al lloc.",
     "description": "Comprova les condicions locals abans d'entrar. Les observacions oficials del llac es mostren separadament amb font i data; no ofereixen una recomanació de bany.",
     "forecast": "Previsió meteorològica",
-    "air": "Temperatura de l'aire"
+    "air": "Temperatura de l'aire",
+    "river": "Riu",
+    "riverLabel": "Zona de bany fluvial"
   },
   "balaton": {
     "title": "Balaton · observacions oficials",

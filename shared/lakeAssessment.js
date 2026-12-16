@@ -6,7 +6,8 @@ export function assessLake(conditions, location, { source, quality, observations
   const weatherFresh = source !== 'stale' && source !== 'unavailable'
   const reasons = []
   const known = []
-  const gaps = ['localWater']
+  // Flow and water level are not modelled: a river assessment always says so.
+  const gaps = location.waterType === 'river' ? ['riverFlow', 'localWater'] : ['localWater']
   let level = 'unknown'
   const addRisk = (key, severity) => {
     reasons.push(key)

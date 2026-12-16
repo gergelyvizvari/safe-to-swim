@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skócia",
       "ni": "Észak-Írország"
+    },
+    "notDesignatedTitle": "{name}: nem kijelölt fürdőhely.",
+    "notDesignated": {
+      "protected": "Védett természeti terület, ahol nincs vízminőség-ellenőrzés és vízimentő. A fürdés nem ajánlott; válassz egy közeli hivatalos fürdőhelyet."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Nincs friss időjárási adat.",
     "futureWarnings": "A jelenlegi hivatalos jelzések és vízminták nem igazolják ennek a későbbi időpontnak az állapotát.",
     "warningsLoading": "A hivatalos megfigyelések még töltődnek.",
-    "warningsUnknown": "Ehhez a fürdőhelyhez nincs megerősített, friss viharjelzési lefedettség."
+    "warningsUnknown": "Ehhez a fürdőhelyhez nincs megerősített, friss viharjelzési lefedettség.",
+    "riverLabel": "Folyami fürdés · adatok és korlátok",
+    "riverFlow": "A sodrást, a vízállást és az uszadékot nem értékeljük. Csak a kijelölt fürdőterületen ússz."
   },
   "timeline": {
     "eyebrow": "Körülmények óráról órára",
@@ -536,7 +542,9 @@
     "title": "Ellenőrizd a tó állapotát a helyszínen.",
     "description": "Vízbe lépés előtt ellenőrizd a helyi körülményeket. Az elérhető hivatalos tavi méréseket külön, forrással és dátummal mutatjuk; ezek nem jelentenek úszási ajánlást.",
     "forecast": "Időjárás-előrejelzés",
-    "air": "Levegő hőmérséklete"
+    "air": "Levegő hőmérséklete",
+    "river": "Folyó",
+    "riverLabel": "Folyami fürdőhely"
   },
   "balaton": {
     "title": "Balaton · hivatalos mérések",

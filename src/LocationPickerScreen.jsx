@@ -1,3 +1,5 @@
+import NotDesignatedNotice from './NotDesignatedNotice.jsx'
+import { WATER_TYPES } from '../shared/waterTypes.js'
 import FavouriteButton from './FavouriteButton.jsx'
 import { useFavourites } from './FavouritesContext.js'
 import { filterFavourites } from '../shared/favourites.js'
@@ -119,7 +121,7 @@ export function LocationPickerScreen({ location, userPosition, onClose, onSelect
         </div>
 
         <div className="nation-filters" role="group" aria-label={t('lake.filter')}>
-          {['all', 'coastal', 'lake'].map((type) => <button key={type} type="button" className={waterType === type ? 'is-active' : ''} aria-pressed={waterType === type} onClick={() => { setWaterType(type); setOffset(0) }}>{t(`lake.${type}`)}</button>)}
+          {['all', ...WATER_TYPES].map((type) => <button key={type} type="button" className={waterType === type ? 'is-active' : ''} aria-pressed={waterType === type} onClick={() => { setWaterType(type); setOffset(0) }}>{t(`lake.${type}`)}</button>)}
         </div>
         <div className="location-search-controls">
         <label className="catalogue-country"><span className="sr-only">{copy.country}</span><select value={country} onChange={event => { setCountry(event.target.value); setOffset(0) }}><option value="">{copy.country}</option>{nations.map(nation => <option key={nation} value={nation}>{nation}</option>)}</select></label>
@@ -175,6 +177,7 @@ export function LocationPickerScreen({ location, userPosition, onClose, onSelect
               <div className="location-list-heading">
                 <h2 id="location-results-title">{t('locationPicker.results', { count: result.total })}</h2>
               </div>
+              {!result.loading && <NotDesignatedNotice notices={result.notices} t={t} />}
               {result.loading ? <p role="status">{copy.loading}</p> : result.error ? <p role="alert">{copy.error}</p> : visibleResults.length ? (
                 <div className="location-card-grid">
                   {visibleResults.map((item) => (

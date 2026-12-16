@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Skottland",
       "ni": "Nord-Irland"
+    },
+    "notDesignatedTitle": "{name} er ikke en utpekt badeplass.",
+    "notDesignated": {
+      "protected": "Det er et vernet naturområde uten kontroll av vannkvaliteten og uten livvakter. Bading frarådes; velg en offisiell badeplass i nærheten."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Oppdaterte værdata er utilgjengelige.",
     "futureWarnings": "Nåværende offisielle varsler og prøver fastslår ikke forholdene på dette fremtidige tidspunktet.",
     "warningsLoading": "Offisielle observasjoner lastes fortsatt.",
-    "warningsUnknown": "Ingen oppdatert stormvarseldekning er bekreftet for dette badeområdet."
+    "warningsUnknown": "Ingen oppdatert stormvarseldekning er bekreftet for dette badeområdet.",
+    "riverLabel": "Bading i elv · data og begrensninger",
+    "riverFlow": "Strøm, vannstand og drivgods vurderes ikke. Svøm bare innenfor det merkede badeområdet."
   },
   "timeline": {
     "eyebrow": "Forhold time for time",
@@ -536,7 +542,9 @@
     "title": "Sjekk innsjøforholdene på stedet.",
     "description": "Sjekk lokale forhold før du går uti. Offisielle innsjøobservasjoner vises separat med kilde og dato; de gir ingen badeanbefaling.",
     "forecast": "Værvarsel",
-    "air": "Lufttemperatur"
+    "air": "Lufttemperatur",
+    "river": "Elv",
+    "riverLabel": "Badeplass i elv"
   },
   "balaton": {
     "title": "Balaton · offisielle observasjoner",

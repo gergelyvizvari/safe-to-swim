@@ -65,6 +65,10 @@
       "wales": "Uells",
       "scotland": "Skoci",
       "ni": "Irlandë e Veriut"
+    },
+    "notDesignatedTitle": "{name} nuk është vend larjeje i caktuar.",
+    "notDesignated": {
+      "protected": "Është zonë natyrore e mbrojtur pa monitorim të cilësisë së ujit dhe pa shpëtimtarë. Larja nuk këshillohet; zgjidhni një vend larjeje zyrtar aty pranë."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Të dhënat e reja të motit mungojnë.",
     "futureWarnings": "Paralajmërimet dhe mostrat aktuale zyrtare nuk përcaktojnë kushtet në këtë kohë të ardhshme.",
     "warningsLoading": "Vëzhgimet zyrtare ende po ngarkohen.",
-    "warningsUnknown": "Nuk është konfirmuar mbulim aktual me paralajmërime stuhie për këtë zonë larjeje."
+    "warningsUnknown": "Nuk është konfirmuar mbulim aktual me paralajmërime stuhie për këtë zonë larjeje.",
+    "riverLabel": "Not në lumë · të dhëna dhe kufizime",
+    "riverFlow": "Rryma, niveli i ujit dhe objektet pluskuese nuk vlerësohen. Notoni vetëm brenda zonës së shënuar të larjes."
   },
   "timeline": {
     "eyebrow": "Kushtet orë pas ore",
@@ -536,7 +542,9 @@
     "title": "Kontrollo kushtet e liqenit në vend.",
     "description": "Kontrollo kushtet vendore para hyrjes. Vëzhgimet zyrtare të liqenit shfaqen veçmas me burimin dhe datën; nuk japin rekomandim për not.",
     "forecast": "Parashikimi i motit",
-    "air": "Temperatura e ajrit"
+    "air": "Temperatura e ajrit",
+    "river": "Lumë",
+    "riverLabel": "Vend larjeje në lumë"
   },
   "balaton": {
     "title": "Balaton · vëzhgime zyrtare",

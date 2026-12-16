@@ -65,6 +65,10 @@
       "wales": "Wales",
       "scotland": "Schottland",
       "ni": "Nordirland"
+    },
+    "notDesignatedTitle": "{name} ist keine ausgewiesene Badestelle.",
+    "notDesignated": {
+      "protected": "Es ist ein Naturschutzgebiet ohne Wasserqualitätskontrolle und Badeaufsicht. Vom Baden wird abgeraten; wähle eine offizielle Badestelle in der Nähe."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Aktuelle Wetterdaten sind nicht verfügbar.",
     "futureWarnings": "Aktuelle offizielle Warnungen und Proben bestätigen die Bedingungen zu diesem zukünftigen Zeitpunkt nicht.",
     "warningsLoading": "Offizielle Beobachtungsdaten werden noch geladen.",
-    "warningsUnknown": "Für diesen Badebereich ist keine aktuelle Sturmwarnabdeckung bestätigt."
+    "warningsUnknown": "Für diesen Badebereich ist keine aktuelle Sturmwarnabdeckung bestätigt.",
+    "riverLabel": "Schwimmen im Fluss · Daten und Grenzen",
+    "riverFlow": "Strömung, Wasserstand und Treibgut werden nicht bewertet. Schwimme nur im markierten Badebereich."
   },
   "timeline": {
     "eyebrow": "Stündliche Bedingungen",
@@ -536,7 +542,9 @@
     "title": "Prüfe die Bedingungen am See vor Ort.",
     "description": "Prüfe vor dem Einstieg die örtlichen Bedingungen. Verfügbare offizielle Beobachtungen am See werden separat mit Quelle und Datum angezeigt; sie stellen keine Schwimmempfehlung dar.",
     "forecast": "Wettervorhersage",
-    "air": "Lufttemperatur"
+    "air": "Lufttemperatur",
+    "river": "Fluss",
+    "riverLabel": "Badestelle am Fluss"
   },
   "balaton": {
     "title": "Balaton · offizielle Beobachtungen",

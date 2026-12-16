@@ -65,6 +65,10 @@
       "wales": "País de Gales",
       "scotland": "Escócia",
       "ni": "Irlanda do Norte"
+    },
+    "notDesignatedTitle": "{name} não é uma zona balnear designada.",
+    "notDesignated": {
+      "protected": "É uma área natural protegida sem controlo da qualidade da água nem nadadores-salvadores. Não se recomenda nadar; escolha uma zona balnear oficial próxima."
     }
   },
   "waterQuality": {
@@ -502,7 +506,9 @@
     "weatherStale": "Os dados meteorológicos atuais estão indisponíveis.",
     "futureWarnings": "Os avisos e amostras oficiais atuais não estabelecem as condições nesta hora futura.",
     "warningsLoading": "As observações oficiais ainda estão a carregar.",
-    "warningsUnknown": "Não está confirmada uma cobertura atual de avisos de tempestade para esta zona balnear."
+    "warningsUnknown": "Não está confirmada uma cobertura atual de avisos de tempestade para esta zona balnear.",
+    "riverLabel": "Natação no rio · dados e limites",
+    "riverFlow": "A corrente, o nível da água e os detritos flutuantes não são avaliados. Nade apenas dentro da zona balnear sinalizada."
   },
   "timeline": {
     "eyebrow": "Condições hora a hora",
@@ -536,7 +542,9 @@
     "title": "Verifica as condições do lago no local.",
     "description": "Verifica as condições locais antes de entrares. As observações oficiais do lago são apresentadas separadamente com fonte e data; não constituem uma recomendação para nadar.",
     "forecast": "Previsão meteorológica",
-    "air": "Temperatura do ar"
+    "air": "Temperatura do ar",
+    "river": "Rio",
+    "riverLabel": "Zona balnear fluvial"
   },
   "balaton": {
     "title": "Balaton · observações oficiais",
