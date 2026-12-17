@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Wyślij wiadomość",
-    "intro": "Masz pomysł, zauważony problem albo chcesz się przywitać?",
-    "name": "Imię (opcjonalnie)",
-    "email": "Twój e-mail",
-    "message": "Wiadomość",
-    "hint": "10–5 000 znaków. E-mail pozwoli Gergelyemu odpowiedzieć.",
-    "send": "Wyślij wiadomość",
-    "sending": "Wysyłanie…",
-    "success": "Dziękujemy! Wiadomość została wysłana.",
     "done": "Gotowe",
-    "close": "Zamknij",
-    "privacy": "Twoja wiadomość i e-mail zostaną przekazane Gergelyemu przez Resend.",
-    "invalid": "Sprawdź e-mail i wpisz wiadomość o długości 10–5 000 znaków.",
-    "unavailable": "Nie udało się wysłać wiadomości. Tekst nadal tu jest — spróbuj później.",
-    "rateLimit": "Zbyt wiele prób. Odczekaj 10 minut przed ponowną próbą."
+    "close": "Zamknij"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Brakuje miejsca? Zaproponuj je",
     "title": "Zaproponuj brakujące miejsce",
-    "intro": "Pokazujemy tylko oficjalne kąpieliska. Napisz, którego brakuje, a sprawdzimy to.",
     "place": "Nazwa miejsca",
     "locality": "Miejscowość lub okolica",
     "waterType": "Rodzaj wody",
-    "types": {
-      "coastal": "Morze",
-      "lake": "Jezioro",
-      "river": "Rzeka",
-      "other": "Inne"
-    },
-    "note": "Coś jeszcze? (opcjonalnie)",
-    "email": "Twój e-mail (opcjonalnie)",
-    "hint": "Podaj e-mail, jeśli chcesz otrzymać odpowiedź.",
-    "send": "Wyślij propozycję",
-    "success": "Dziękujemy! Sprawdzimy, czy to oficjalne kąpielisko.",
-    "invalid": "Podaj nazwę miejsca i miejscowość (co najmniej 2 znaki każde).",
-    "privacy": "Twoja propozycja zostanie przekazana Gergelyowi przez Resend."
+    "note": "Coś jeszcze? (opcjonalnie)"
   },
   "app": {
     "forecastTab": "Prognoza",

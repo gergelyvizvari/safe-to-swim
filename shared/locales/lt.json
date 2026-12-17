@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Siųsti žinutę",
-    "intro": "Turi idėją, pastebėjai problemą ar nori pasisveikinti?",
-    "name": "Vardas (neprivalomas)",
-    "email": "Tavo el. paštas",
-    "message": "Žinutė",
-    "hint": "10–5 000 ženklų. El. paštas leis Gergely atsakyti.",
-    "send": "Siųsti žinutę",
-    "sending": "Siunčiama…",
-    "success": "Ačiū! Tavo žinutė išsiųsta.",
     "done": "Baigta",
-    "close": "Užverti",
-    "privacy": "Tavo žinutė ir el. paštas bus perduoti Gergely per Resend.",
-    "invalid": "Patikrink el. paštą ir įrašyk 10–5 000 ženklų žinutę.",
-    "unavailable": "Žinutės nepavyko išsiųsti. Tekstas tebėra čia — bandyk vėliau.",
-    "rateLimit": "Per daug bandymų. Prieš bandydamas dar kartą palauk 10 minučių."
+    "close": "Užverti"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Trūksta vietos? Pasiūlykite",
     "title": "Pasiūlyti trūkstamą vietą",
-    "intro": "Rodome tik oficialias maudyklas. Praneškite, kurios trūksta, ir patikrinsime.",
     "place": "Vietos pavadinimas",
     "locality": "Miestas ar vietovė",
     "waterType": "Vandens tipas",
-    "types": {
-      "coastal": "Jūra",
-      "lake": "Ežeras",
-      "river": "Upė",
-      "other": "Kita"
-    },
-    "note": "Dar kas nors? (neprivaloma)",
-    "email": "Jūsų el. paštas (neprivaloma)",
-    "hint": "Nurodykite el. paštą, jei norite atsakymo.",
-    "send": "Siųsti pasiūlymą",
-    "success": "Ačiū! Patikrinsime, ar tai oficiali maudykla.",
-    "invalid": "Įveskite vietos pavadinimą ir miestą (kiekvienas bent 2 simboliai).",
-    "privacy": "Jūsų pasiūlymas per Resend persiunčiamas Gergely."
+    "note": "Dar kas nors? (neprivaloma)"
   },
   "app": {
     "forecastTab": "Prognozė",

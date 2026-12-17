@@ -995,18 +995,9 @@ footer a:focus-visible { outline: 3px solid var(--ocean); outline-offset: 4px; b
 .location-screen-shell > .catalogue-country,
 .location-screen-shell > .nation-filters { margin-inline: clamp(20px, 4vw, 34px); }
 
-.contact-trigger { padding: 6px 0; border: 0; background: none; color: var(--ocean); font: inherit; font-weight: 650; cursor: pointer; }
+.contact-trigger { padding: 6px 0; color: var(--ocean); font-weight: 650; text-decoration: none; }
+.contact-trigger:focus-visible { outline: 3px solid var(--ocean-line); outline-offset: 2px; }
 .contact-trigger:hover { text-decoration: underline; }
-.contact-sheet { width: min(500px, 100%); max-height: calc(100dvh - 36px); overflow-y: auto; }
-.contact-form { display: grid; gap: 14px; margin-top: 22px; }
-.contact-form label { display: grid; gap: 7px; font-size: 13px; font-weight: 650; }
-.contact-form input, .contact-form textarea, .contact-form select { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; color: var(--ink); background: white; font: inherit; font-size: 16px; font-weight: 400; }
-.contact-form textarea { resize: vertical; min-height: 105px; }
-.contact-form :focus-visible, .contact-trigger:focus-visible { outline: 3px solid var(--ocean-line); outline-offset: 2px; }
-.contact-form .contact-hint { font-size: 12px; }
-.contact-form .contact-error { padding: 12px; border-radius: 10px; color: var(--danger-dark); background: var(--danger-soft); }
-.contact-form .install-done { margin: 0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-.contact-form :disabled { opacity: .65; cursor: wait; }
 
 /* Give the explorer a real map canvas, independent of the results column. */
 .uk-explorer .location-map-view { min-height: 0; box-shadow: none; }
@@ -1148,7 +1139,7 @@ footer a:focus-visible { outline: 3px solid var(--ocean); outline-offset: 4px; b
 
 .location-search-feedback { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 12px; }
 
-.suggest-place-trigger { display: flex; width: fit-content; align-items: center; gap: 8px; margin: 22px auto 4px; padding: 10px 16px; border: 1px dashed rgba(var(--ocean-rgb),.45); border-radius: 999px; background: rgba(255,255,255,.6); color: var(--ink); font: inherit; font-size: 14px; font-weight: 650; cursor: pointer; }
+.suggest-place-trigger { display: flex; width: fit-content; align-items: center; gap: 8px; margin: 22px auto 4px; padding: 10px 16px; border: 1px dashed rgba(var(--ocean-rgb),.45); border-radius: 999px; background: rgba(255,255,255,.6); color: var(--ink); font-size: 14px; font-weight: 650; text-decoration: none; }
 .suggest-place-trigger:hover { background: white; }
 .suggest-place-trigger:focus-visible { outline: 3px solid var(--ocean-line); outline-offset: 2px; }
 .location-picker-map-marker.not-designated span { width: 16px; height: 16px; display: grid; place-items: center; border-radius: 5px; background: var(--amber); color: white; font-size: 11px; font-weight: 800; line-height: 1; }

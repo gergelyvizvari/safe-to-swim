@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Seol teachtaireacht",
-    "intro": "An bhfuil smaoineamh agat, ar thug tú fadhb faoi deara, nó ar mhaith leat dia duit a rá?",
-    "name": "Ainm (roghnach)",
-    "email": "Do ríomhphost",
-    "message": "Teachtaireacht",
-    "hint": "10–5,000 carachtar. Ligeann do ríomhphost do Gergely freagra a thabhairt.",
-    "send": "Seol an teachtaireacht",
-    "sending": "Á seoladh…",
-    "success": "Go raibh maith agat! Seoladh do theachtaireacht.",
     "done": "Déanta",
-    "close": "Dún",
-    "privacy": "Seolfar do theachtaireacht agus ríomhphost chuig Gergely trí Resend.",
-    "invalid": "Seiceáil do ríomhphost agus scríobh teachtaireacht 10–5,000 carachtar.",
-    "unavailable": "Níorbh fhéidir an teachtaireacht a sheoladh. Tá do théacs fós anseo — bain triail eile as níos déanaí.",
-    "rateLimit": "An iomarca iarrachtaí. Fan 10 nóiméad sula ndéanann tú iarracht eile."
+    "close": "Dún"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Áit in easnamh? Mol í",
     "title": "Mol áit atá in easnamh",
-    "intro": "Ní thaispeánaimid ach láithreacha snámha oifigiúla. Inis dúinn cén ceann atá in easnamh agus seiceálfaimid é.",
     "place": "Ainm na háite",
     "locality": "Baile nó ceantar",
     "waterType": "Cineál uisce",
-    "types": {
-      "coastal": "Farraige",
-      "lake": "Loch",
-      "river": "Abhainn",
-      "other": "Eile"
-    },
-    "note": "Aon rud eile? (roghnach)",
-    "email": "Do ríomhphost (roghnach)",
-    "hint": "Cuir do ríomhphost isteach más mian leat freagra.",
-    "send": "Seol an moladh",
-    "success": "Go raibh maith agat! Seiceálfaimid an láthair snámha oifigiúil í.",
-    "invalid": "Cuir isteach ainm na háite agus an baile (2 charachtar ar a laghad an ceann).",
-    "privacy": "Seoltar do mholadh ar aghaidh chuig Gergely trí Resend."
+    "note": "Aon rud eile? (roghnach)"
   },
   "app": {
     "forecastTab": "Réamhaisnéis",

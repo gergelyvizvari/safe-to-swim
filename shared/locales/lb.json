@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Noriicht schécken",
-    "intro": "Hues du eng Iddi, e Problem gemierkt oder wëlls du Moie soen?",
-    "name": "Numm (fräiwëlleg)",
-    "email": "Deng E-Mail",
-    "message": "Noriicht",
-    "hint": "10–5.000 Zeechen. Deng E-Mail erlaabt dem Gergely ze äntweren.",
-    "send": "Noriicht schécken",
-    "sending": "Gëtt geschéckt…",
-    "success": "Merci! Deng Noriicht gouf geschéckt.",
     "done": "Fäerdeg",
-    "close": "Zoumaachen",
-    "privacy": "Deng Noriicht an E-Mail ginn iwwer Resend un de Gergely weidergeleet.",
-    "invalid": "Kontrolléier deng E-Mail a schreiw eng Noriicht mat 10–5.000 Zeechen.",
-    "unavailable": "D'Noriicht konnt net geschéckt ginn. Däin Text ass nach hei — probéier méi spéit nach eng Kéier.",
-    "rateLimit": "Ze vill Versich. Waart 10 Minutte virum nächste Versuch."
+    "close": "Zoumaachen"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Feelt eng Plaz? Proposéier se",
     "title": "Eng feelend Plaz proposéieren",
-    "intro": "Mir weisen nëmmen offiziell Schwammplazen. Sot eis, wéi eng feelt, a mir kucken no.",
     "place": "Numm vun der Plaz",
     "locality": "Uertschaft oder Géigend",
     "waterType": "Zort Waasser",
-    "types": {
-      "coastal": "Mier",
-      "lake": "Séi",
-      "river": "Floss",
-      "other": "Anescht"
-    },
-    "note": "Nach eppes? (fakultativ)",
-    "email": "Är E-Mail (fakultativ)",
-    "hint": "Gitt Är E-Mail un, wann Dir eng Äntwert wëllt.",
-    "send": "Propos schécken",
-    "success": "Merci! Mir kucken no, ob et eng offiziell Schwammplaz ass.",
-    "invalid": "Gitt den Numm vun der Plaz an d'Uertschaft un (all mindestens 2 Zeechen).",
-    "privacy": "Äre Propos gëtt iwwer Resend un de Gergely weidergeleet."
+    "note": "Nach eppes? (fakultativ)"
   },
   "app": {
     "forecastTab": "Previsioun",

@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Stuur een bericht",
-    "intro": "Heb je een idee, een probleem ontdekt of wil je gewoon hallo zeggen?",
-    "name": "Naam (optioneel)",
-    "email": "Je e-mailadres",
-    "message": "Bericht",
-    "hint": "10–5.000 tekens. Met je e-mailadres kan Gergely je antwoorden.",
-    "send": "Bericht versturen",
-    "sending": "Versturen…",
-    "success": "Bedankt! Je bericht is ingediend.",
     "done": "Klaar",
-    "close": "Sluiten",
-    "privacy": "Je bericht en e-mailadres worden via Resend doorgestuurd naar Gergely.",
-    "invalid": "Controleer je e-mailadres en schrijf een bericht van 10–5.000 tekens.",
-    "unavailable": "Je bericht kon niet worden verstuurd. Je tekst staat er nog — probeer het later opnieuw.",
-    "rateLimit": "Te veel pogingen. Wacht 10 minuten voordat je het opnieuw probeert."
+    "close": "Sluiten"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Mis je een plek? Stel hem voor",
     "title": "Ontbrekende plek voorstellen",
-    "intro": "We tonen alleen officiële zwemlocaties. Laat ons weten welke ontbreekt, dan controleren we het.",
     "place": "Naam van de plek",
     "locality": "Plaats of gebied",
     "waterType": "Soort water",
-    "types": {
-      "coastal": "Zee",
-      "lake": "Meer",
-      "river": "Rivier",
-      "other": "Anders"
-    },
-    "note": "Nog iets? (optioneel)",
-    "email": "Je e-mail (optioneel)",
-    "hint": "Vul je e-mail in als je een antwoord wilt.",
-    "send": "Voorstel versturen",
-    "success": "Bedankt! We controleren of het een officiële zwemlocatie is.",
-    "invalid": "Vul de naam van de plek en de plaats in (elk minstens 2 tekens).",
-    "privacy": "Je voorstel wordt via Resend doorgestuurd naar Gergely."
+    "note": "Nog iets? (optioneel)"
   },
   "app": {
     "forecastTab": "Verwachting",

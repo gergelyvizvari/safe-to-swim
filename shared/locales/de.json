@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Nachricht senden",
-    "intro": "Hast du eine Idee, einen Fehler entdeckt oder möchtest du Hallo sagen?",
-    "name": "Name (optional)",
-    "email": "Deine E-Mail-Adresse",
-    "message": "Nachricht",
-    "hint": "10–5.000 Zeichen. Über deine E-Mail-Adresse kann Gergely dir antworten.",
-    "send": "Nachricht senden",
-    "sending": "Wird gesendet…",
-    "success": "Danke! Deine Nachricht wurde übermittelt.",
     "done": "Fertig",
-    "close": "Schließen",
-    "privacy": "Deine Nachricht und E-Mail-Adresse werden über Resend an Gergely weitergeleitet.",
-    "invalid": "Prüfe deine E-Mail-Adresse und gib eine Nachricht mit 10–5.000 Zeichen ein.",
-    "unavailable": "Deine Nachricht konnte nicht gesendet werden. Der Text ist noch vorhanden – versuche es später erneut.",
-    "rateLimit": "Zu viele Versuche. Bitte warte vor dem nächsten Versuch 10 Minuten."
+    "close": "Schließen"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Fehlt ein Ort? Schlag ihn vor",
     "title": "Fehlenden Ort vorschlagen",
-    "intro": "Wir zeigen nur offizielle Badestellen. Nenne uns eine fehlende, wir prüfen sie.",
     "place": "Name des Ortes",
     "locality": "Ort oder Gegend",
     "waterType": "Art des Gewässers",
-    "types": {
-      "coastal": "Meer",
-      "lake": "See",
-      "river": "Fluss",
-      "other": "Sonstiges"
-    },
-    "note": "Noch etwas? (optional)",
-    "email": "Deine E-Mail (optional)",
-    "hint": "Gib deine E-Mail an, wenn du eine Antwort möchtest.",
-    "send": "Vorschlag senden",
-    "success": "Danke! Wir prüfen, ob es eine offizielle Badestelle ist.",
-    "invalid": "Gib den Namen und den Ort ein (je mindestens 2 Zeichen).",
-    "privacy": "Dein Vorschlag wird über Resend an Gergely weitergeleitet."
+    "note": "Noch etwas? (optional)"
   },
   "app": {
     "forecastTab": "Vorhersage",

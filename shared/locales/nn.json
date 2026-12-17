@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Send ei melding",
-    "intro": "Har du ein idé, oppdaga eit problem eller vil du si hei?",
-    "name": "Navn (valgfritt)",
-    "email": "E-postadressen din",
-    "message": "Melding",
-    "hint": "10–5 000 teikn. E-postadressa gjer at Gergely kan svare deg.",
-    "send": "Send melding",
-    "sending": "Sender…",
-    "success": "Takk! Meldinga di er send inn.",
     "done": "Ferdig",
-    "close": "Lukk",
-    "privacy": "Meldinga og e-postadressa di blir sende vidare til Gergely via Resend.",
-    "invalid": "Sjekk e-postadressa og skriv ei melding på 10–5 000 teikn.",
-    "unavailable": "Meldinga kunne ikkje sendast. Teksten er framleis her — prøv att seinare.",
-    "rateLimit": "For mange forsøk. Vent 10 minutter før du prøver att."
+    "close": "Lukk"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Manglar ein stad? Føreslå han",
     "title": "Føreslå ein stad som manglar",
-    "intro": "Vi viser berre offisielle badeplassar. Fortel oss kva for ein som manglar, så sjekkar vi han.",
     "place": "Namn på staden",
     "locality": "By eller område",
     "waterType": "Type vatn",
-    "types": {
-      "coastal": "Hav",
-      "lake": "Innsjø",
-      "river": "Elv",
-      "other": "Anna"
-    },
-    "note": "Noko meir? (valfritt)",
-    "email": "E-posten din (valfritt)",
-    "hint": "Legg inn e-post om du vil ha svar.",
-    "send": "Send forslag",
-    "success": "Takk! Vi sjekkar om det er ein offisiell badeplass.",
-    "invalid": "Skriv inn namnet på staden og byen (minst 2 teikn kvar).",
-    "privacy": "Forslaget ditt vert sendt vidare til Gergely via Resend."
+    "note": "Noko meir? (valfritt)"
   },
   "app": {
     "forecastTab": "Prognose",

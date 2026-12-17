@@ -13,7 +13,6 @@ The API and the catalogue database run as one Docker Compose stack (`docker-comp
 1. New resource → Docker Compose, from this repository, branch `main`, compose file `docker-compose.yml`.
 2. Secrets: none to type. Coolify generates `SERVICE_PASSWORD_POSTGRES`, `SERVICE_PASSWORD_AUTHENTICATOR`,
    `SERVICE_PASSWORD_64_JWT` and `SERVICE_PASSWORD_CRON` from the compose file; the API signs its PostgREST token from the JWT secret.
-   Optional, entered by the owner: `RESEND_API_KEY`, `RESEND_FROM_EMAIL` for the contact form.
 3. Domain on the `api` service only (port 8080), e.g. `safetoswim-api.gregsolutions.dev`; an A record in Vercel DNS points it at the server.
 
 The init scripts run only when the `db` volume is empty. They create the Supabase-style roles

@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Envia un missatge",
-    "intro": "Tens una idea, has detectat un problema o vols saludar?",
-    "name": "Nom (opcional)",
-    "email": "El teu correu electrònic",
-    "message": "Missatge",
-    "hint": "10–5.000 caràcters. El correu permet que en Gergely et respongui.",
-    "send": "Envia el missatge",
-    "sending": "Enviant…",
-    "success": "Gràcies! S'ha enviat el missatge.",
     "done": "Fet",
-    "close": "Tanca",
-    "privacy": "El missatge i el correu es transmetran a en Gergely mitjançant Resend.",
-    "invalid": "Comprova el correu i escriu un missatge de 10–5.000 caràcters.",
-    "unavailable": "No s'ha pogut enviar el missatge. El text continua aquí; torna-ho a provar més tard.",
-    "rateLimit": "Massa intents. Espera 10 minuts abans de tornar-ho a provar."
+    "close": "Tanca"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Falta un lloc? Suggereix-lo",
     "title": "Suggereix un lloc que falta",
-    "intro": "Només mostrem zones de bany oficials. Digues-nos quina falta i ho comprovarem.",
     "place": "Nom del lloc",
     "locality": "Població o zona",
     "waterType": "Tipus d'aigua",
-    "types": {
-      "coastal": "Mar",
-      "lake": "Llac",
-      "river": "Riu",
-      "other": "Altres"
-    },
-    "note": "Alguna cosa més? (opcional)",
-    "email": "El teu correu (opcional)",
-    "hint": "Afegeix el correu si vols resposta.",
-    "send": "Envia el suggeriment",
-    "success": "Gràcies! Comprovarem si és una zona de bany oficial.",
-    "invalid": "Indica el nom del lloc i la població (com a mínim 2 caràcters cadascun).",
-    "privacy": "El teu suggeriment s'envia a Gergely a través de Resend."
+    "note": "Alguna cosa més? (opcional)"
   },
   "app": {
     "forecastTab": "Previsió",

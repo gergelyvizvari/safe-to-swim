@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Envía un mensaje",
-    "intro": "¿Tienes una idea, has encontrado un problema o quieres saludar?",
-    "name": "Nombre (opcional)",
-    "email": "Tu correo electrónico",
-    "message": "Mensaje",
-    "hint": "10–5.000 caracteres. Gergely podrá responder a tu correo.",
-    "send": "Enviar mensaje",
-    "sending": "Enviando…",
-    "success": "¡Gracias! Tu mensaje se ha enviado.",
     "done": "Listo",
-    "close": "Cerrar",
-    "privacy": "Tu mensaje y tu correo se enviarán a Gergely a través de Resend.",
-    "invalid": "Comprueba tu correo y escribe un mensaje de 10–5.000 caracteres.",
-    "unavailable": "No se pudo enviar. Tu texto sigue aquí; inténtalo más tarde.",
-    "rateLimit": "Demasiados intentos. Espera 10 minutos antes de volver a intentarlo."
+    "close": "Cerrar"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "¿Falta un lugar? Sugiérelo",
     "title": "Sugerir un lugar que falta",
-    "intro": "Solo mostramos zonas de baño oficiales. Cuéntanos cuál falta y lo comprobaremos.",
     "place": "Nombre del lugar",
     "locality": "Localidad o zona",
     "waterType": "Tipo de agua",
-    "types": {
-      "coastal": "Mar",
-      "lake": "Lago",
-      "river": "Río",
-      "other": "Otro"
-    },
-    "note": "¿Algo más? (opcional)",
-    "email": "Tu correo (opcional)",
-    "hint": "Añade tu correo si quieres respuesta.",
-    "send": "Enviar sugerencia",
-    "success": "¡Gracias! Comprobaremos si es una zona de baño oficial.",
-    "invalid": "Indica el nombre del lugar y la localidad (al menos 2 caracteres cada uno).",
-    "privacy": "Tu sugerencia se envía a Gergely mediante Resend."
+    "note": "¿Algo más? (opcional)"
   },
   "app": {
     "forecastTab": "Previsión",

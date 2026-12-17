@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Pošalji poruku",
-    "intro": "Imaš ideju, primijetio si problem ili želiš pozdraviti?",
-    "name": "Ime (neobavezno)",
-    "email": "Tvoja e-adresa",
-    "message": "Poruka",
-    "hint": "10–5.000 znakova. E-adresa omogućuje Gergelyju da ti odgovori.",
-    "send": "Pošalji poruku",
-    "sending": "Slanje…",
-    "success": "Hvala! Tvoja je poruka poslana.",
     "done": "Gotovo",
-    "close": "Zatvori",
-    "privacy": "Tvoja poruka i e-adresa bit će proslijeđene Gergelyju putem usluge Resend.",
-    "invalid": "Provjeri e-adresu i upiši poruku od 10–5.000 znakova.",
-    "unavailable": "Poruku nije moguće poslati. Tekst je još ovdje — pokušaj ponovo kasnije.",
-    "rateLimit": "Previše pokušaja. Pričekaj 10 minuta prije ponovog pokušaja."
+    "close": "Zatvori"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Nedostaje mjesto? Predložite ga",
     "title": "Predloži mjesto koje nedostaje",
-    "intro": "Prikazujemo samo zvanična kupališta. Javite nam koje nedostaje i provjerićemo.",
     "place": "Naziv mjesta",
     "locality": "Grad ili područje",
     "waterType": "Vrsta vode",
-    "types": {
-      "coastal": "More",
-      "lake": "Jezero",
-      "river": "Rijeka",
-      "other": "Ostalo"
-    },
-    "note": "Još nešto? (neobavezno)",
-    "email": "Vaš e-mail (neobavezno)",
-    "hint": "Upišite e-mail ako želite odgovor.",
-    "send": "Pošalji prijedlog",
-    "success": "Hvala! Provjerićemo da li je to zvanično kupalište.",
-    "invalid": "Upišite naziv mjesta i grad (svako najmanje 2 znaka).",
-    "privacy": "Vaš prijedlog se prosljeđuje Gergelyju putem Resenda."
+    "note": "Još nešto? (neobavezno)"
   },
   "app": {
     "forecastTab": "Prognoza",
