@@ -2,6 +2,7 @@ import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { isObservationStale } from '../../../shared/balaton.js';
 import { balatonMessages } from '../../../shared/balatonMessages.js';
+import { catalogueMessages } from '../../../shared/catalogueMessages.js';
 import { formatStationWind } from '../../../shared/windUnits.js';
 import { colors, fonts } from '../theme';
 import { Card } from './Card';
@@ -9,8 +10,9 @@ import { Icon } from './Icon';
 
 const ORDER = ['storm', 'quality', 'temperature', 'wind', 'windForecast', 'waveForecast'];
 
-// Native version of the website's official-observations panel (HungaroMet storm signals,
-// measured water temperature and wind, NNGYK water samples, forecast links).
+// Native version of the website's official-observations panel (ObservationsPanel.jsx): HungaroMet
+// storm signals, measured water temperature and wind, NNGYK / Environment Agency water samples,
+// forecast links. Used for every bound location, so the title must not name a single lake.
 export function ObservationsCard({ state, language, locale, windPreference }: { state: any; language: string; locale: string; windPreference?: string }) {
   const copy: any = balatonMessages(language);
   if (!state.enabled) return null;
@@ -19,7 +21,7 @@ export function ObservationsCard({ state, language, locale, windPreference }: { 
 
   return (
     <Card style={{ padding: 14, gap: 4 }}>
-      <Text style={styles.title}>{copy.title}</Text>
+      <Text style={styles.title}>{(catalogueMessages(language) as any).title}</Text>
       {state.loading && !items.length ? <Text style={styles.note}>{copy.loading}</Text> : null}
       {state.error ? <Text style={styles.note}>{copy.unavailable}</Text> : null}
       {items.map((item: any, index: number) => {
@@ -32,8 +34,14 @@ export function ObservationsCard({ state, language, locale, windPreference }: { 
             {item.status === 'unmatched' ? <Text style={styles.body}>{copy.unmatched}</Text> : null}
             {item.sample ? (
               <>
-                <Text style={[styles.value, item.sample.result === 'fail' && { color: colors.danger }]}>{copy[item.sample.result ?? 'unknown']}</Text>
+                {!item.sample.counts ? <Text style={[styles.value, item.sample.result === 'fail' && { color: colors.danger }]}>{copy[item.sample.result ?? 'unknown']}</Text> : null}
                 <Text style={styles.body}>{item.sample.name} · {copy.sampled}: {item.sample.sampledOn ?? '—'}</Text>
+                {item.sample.counts ? item.sample.counts.map((count: any) => (
+                  <View key={count.key} style={styles.station}>
+                    <Text style={styles.body}>{count.key === 'escherichiaColi' ? 'Escherichia coli' : 'Intestinal enterococci'}</Text>
+                    <Text style={styles.stationValue}>{count.qualifier} {new Intl.NumberFormat(locale).format(count.value)} / 100 ml</Text>
+                  </View>
+                )) : null}
                 <Text style={styles.note}>{copy.sampleNote}</Text>
               </>
             ) : null}
@@ -63,6 +71,7 @@ export function ObservationsCard({ state, language, locale, windPreference }: { 
             )) : null}
             {item.publishedAt && item.type !== 'quality' ? <Text style={styles.note}>{copy.published}: {date(item.publishedAt)}</Text> : null}
             {stale && item.status !== 'unavailable' && item.status !== 'unmatched' ? <Text style={[styles.note, { color: colors.caution }]}>{copy.stale}</Text> : null}
+            {item.checkedAt ? <Text style={styles.note}>{copy.checked}: {date(item.checkedAt)}</Text> : null}
             <Pressable onPress={() => Linking.openURL(item.url)} style={styles.link} accessibilityRole="link">
               <Text style={styles.linkText}>{copy.open}</Text><Icon name="chevronRight" size={14} color={colors.sea} />
             </Pressable>
