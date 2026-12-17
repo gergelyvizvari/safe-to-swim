@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Küldj egy üzenetet",
-    "intro": "Van egy ötleted, hibát találtál, vagy csak köszönnél?",
-    "name": "Név (nem kötelező)",
-    "email": "E-mail-címed",
-    "message": "Üzenet",
-    "hint": "10–5000 karakter. Az e-mail-címedre tud Gergely válaszolni.",
-    "send": "Üzenet küldése",
-    "sending": "Küldés…",
-    "success": "Köszönöm! Az üzenetedet továbbítottuk.",
     "done": "Kész",
-    "close": "Bezárás",
-    "privacy": "Az üzenetedet és az e-mail-címedet a Resenden keresztül továbbítjuk Gergelynek.",
-    "invalid": "Ellenőrizd az e-mail-címedet, és írj 10–5000 karakteres üzenetet.",
-    "unavailable": "Nem sikerült elküldeni az üzenetet. A szöveged megmaradt — próbáld újra később.",
-    "rateLimit": "Túl sok próbálkozás. Várj 10 percet az újraküldés előtt."
+    "close": "Bezárás"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Hiányzik egy hely? Javasold",
     "title": "Hiányzó hely javaslása",
-    "intro": "Csak hivatalos fürdőhelyeket mutatunk. Írd meg, melyik hiányzik, és utánanézünk.",
     "place": "A hely neve",
     "locality": "Település vagy környék",
     "waterType": "A víz típusa",
-    "types": {
-      "coastal": "Tenger",
-      "lake": "Tó",
-      "river": "Folyó",
-      "other": "Egyéb"
-    },
-    "note": "Megjegyzés (nem kötelező)",
-    "email": "E-mail-címed (nem kötelező)",
-    "hint": "Add meg az e-mail-címedet, ha választ szeretnél.",
-    "send": "Javaslat küldése",
-    "success": "Köszönjük! Megnézzük, hivatalos fürdőhely-e.",
-    "invalid": "Add meg a hely nevét és a települést (legalább 2-2 karakter).",
-    "privacy": "A javaslatodat a Resenden keresztül továbbítjuk Gergelynek."
+    "note": "Megjegyzés (nem kötelező)"
   },
   "app": {
     "forecastTab": "Előrejelzés",

@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Ibgħat messaġġ",
-    "intro": "Għandek idea, innutajt problema jew trid issellem?",
-    "name": "Isem (mhux obbligatorju)",
-    "email": "L-email tiegħek",
-    "message": "Messaġġ",
-    "hint": "10–5,000 karattru. L-email tippermetti lil Gergely jwieġbek.",
-    "send": "Ibgħat il-messaġġ",
-    "sending": "Qed jintbagħat…",
-    "success": "Grazzi! Il-messaġġ intbagħat.",
     "done": "Lest",
-    "close": "Agħlaq",
-    "privacy": "Il-messaġġ u l-email tiegħek jintbagħtu lil Gergely permezz ta' Resend.",
-    "invalid": "Iċċekkja l-email u ikteb messaġġ ta' 10–5,000 karattru.",
-    "unavailable": "Ma stajniex nibagħtu l-messaġġ. It-test għadu hawn — erġa' pprova aktar tard.",
-    "rateLimit": "Wisq tentattivi. Stenna 10 minuti qabel terġa' tipprova."
+    "close": "Agħlaq"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Hemm post nieqes? Issuġġerih",
     "title": "Issuġġerixxi post nieqes",
-    "intro": "Nuru biss żoni uffiċjali tal-għawm. Għidilna liema waħda nieqsa u nivverifikawha.",
     "place": "Isem il-post",
     "locality": "Lokalità jew żona",
     "waterType": "Tip ta' ilma",
-    "types": {
-      "coastal": "Baħar",
-      "lake": "Lag",
-      "river": "Xmara",
-      "other": "Oħra"
-    },
-    "note": "Xi ħaġa oħra? (mhux obbligatorju)",
-    "email": "L-email tiegħek (mhux obbligatorja)",
-    "hint": "Żid l-email tiegħek jekk trid tweġiba.",
-    "send": "Ibgħat is-suġġeriment",
-    "success": "Grazzi! Se nivverifikaw jekk hix żona uffiċjali tal-għawm.",
-    "invalid": "Daħħal l-isem tal-post u l-lokalità (mill-inqas 2 karattri kull wieħed).",
-    "privacy": "Is-suġġeriment tiegħek jintbagħat lil Gergely permezz ta' Resend."
+    "note": "Xi ħaġa oħra? (mhux obbligatorju)"
   },
   "app": {
     "forecastTab": "Tbassir",

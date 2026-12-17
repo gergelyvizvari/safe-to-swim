@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Send a message",
-    "intro": "Have an idea, spotted a problem, or want to say hello?",
-    "name": "Name (optional)",
-    "email": "Your email",
-    "message": "Message",
-    "hint": "10–5,000 characters. Your email lets Gergely reply to you.",
-    "send": "Send message",
-    "sending": "Sending…",
-    "success": "Thank you! Your message has been submitted.",
     "done": "Done",
-    "close": "Close",
-    "privacy": "Your message and email will be forwarded to Gergely via Resend.",
-    "invalid": "Check your email and enter a message of 10–5,000 characters.",
-    "unavailable": "We couldn’t send your message. Your text is still here — please try again later.",
-    "rateLimit": "Too many attempts. Please wait 10 minutes before trying again."
+    "close": "Close"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Missing a place? Suggest it",
     "title": "Suggest a missing place",
-    "intro": "We only list official bathing sites. Tell us about one we're missing and we'll check it.",
     "place": "Name of the place",
     "locality": "Town or area",
     "waterType": "Type of water",
-    "types": {
-      "coastal": "Sea",
-      "lake": "Lake",
-      "river": "River",
-      "other": "Other"
-    },
-    "note": "Anything else? (optional)",
-    "email": "Your email (optional)",
-    "hint": "Add your email if you'd like to hear back.",
-    "send": "Send suggestion",
-    "success": "Thank you! We'll check whether it's an official bathing site.",
-    "invalid": "Enter the place name and the town (at least 2 characters each).",
-    "privacy": "Your suggestion is forwarded to Gergely via Resend."
+    "note": "Anything else? (optional)"
   },
   "app": {
     "forecastTab": "Forecast",

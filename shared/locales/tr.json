@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Mesaj gönder",
-    "intro": "Bir fikrin mi var, sorun mu gördün, yoksa merhaba mı demek istiyorsun?",
-    "name": "Ad (isteğe bağlı)",
-    "email": "E-posta adresin",
-    "message": "Mesaj",
-    "hint": "10–5.000 karakter. E-posta adresin Gergely'nin yanıt vermesini sağlar.",
-    "send": "Mesajı gönder",
-    "sending": "Gönderiliyor…",
-    "success": "Teşekkürler! Mesajın gönderildi.",
     "done": "Tamam",
-    "close": "Kapat",
-    "privacy": "Mesajın ve e-posta adresin Resend aracılığıyla Gergely'ye iletilir.",
-    "invalid": "E-posta adresini kontrol et ve 10–5.000 karakterlik mesaj yaz.",
-    "unavailable": "Mesaj gönderilemedi. Metnin hâlâ burada — daha sonra tekrar dene.",
-    "rateLimit": "Çok fazla deneme. Tekrar denemeden önce 10 dakika bekle."
+    "close": "Kapat"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Bir yer mi eksik? Öner",
     "title": "Eksik bir yer öner",
-    "intro": "Yalnızca resmî yüzme alanlarını gösteriyoruz. Eksik olanı bize bildirin, kontrol edelim.",
     "place": "Yerin adı",
     "locality": "Şehir veya bölge",
     "waterType": "Su türü",
-    "types": {
-      "coastal": "Deniz",
-      "lake": "Göl",
-      "river": "Nehir",
-      "other": "Diğer"
-    },
-    "note": "Başka bir şey? (isteğe bağlı)",
-    "email": "E-postanız (isteğe bağlı)",
-    "hint": "Yanıt almak isterseniz e-postanızı ekleyin.",
-    "send": "Öneriyi gönder",
-    "success": "Teşekkürler! Resmî bir yüzme alanı olup olmadığını kontrol edeceğiz.",
-    "invalid": "Yerin adını ve şehri girin (her biri en az 2 karakter).",
-    "privacy": "Öneriniz Resend aracılığıyla Gergely'ye iletilir."
+    "note": "Başka bir şey? (isteğe bağlı)"
   },
   "app": {
     "forecastTab": "Tahmin",

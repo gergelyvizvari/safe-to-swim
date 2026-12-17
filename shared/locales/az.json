@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Mesaj göndər",
-    "intro": "İdeyan var, problem gördün, yoxsa salam vermək istəyirsən?",
-    "name": "Ad (istəyə bağlı)",
-    "email": "E-poçtun",
-    "message": "Mesaj",
-    "hint": "10–5 000 simvol. E-poçt Gergely-nin cavab verməsinə imkan verir.",
-    "send": "Mesajı göndər",
-    "sending": "Göndərilir…",
-    "success": "Təşəkkürlər! Mesajın göndərildi.",
     "done": "Hazırdır",
-    "close": "Bağla",
-    "privacy": "Mesajın və e-poçtun Resend vasitəsilə Gergely-yə ötürüləcək.",
-    "invalid": "E-poçtu yoxla və 10–5 000 simvolluq mesaj yaz.",
-    "unavailable": "Mesaj göndərilmədi. Mətn hələ buradadır — sonra yenidən cəhd et.",
-    "rateLimit": "Çox sayda cəhd. Yenidən cəhd etməzdən əvvəl 10 dəqiqə gözlə."
+    "close": "Bağla"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Bir yer çatışmır? Təklif edin",
     "title": "Çatışmayan yeri təklif et",
-    "intro": "Yalnız rəsmi çimərlik yerlərini göstəririk. Hansının çatışmadığını bildirin, yoxlayacağıq.",
     "place": "Yerin adı",
     "locality": "Şəhər və ya ərazi",
     "waterType": "Suyun növü",
-    "types": {
-      "coastal": "Dəniz",
-      "lake": "Göl",
-      "river": "Çay",
-      "other": "Digər"
-    },
-    "note": "Başqa nəsə? (istəyə bağlı)",
-    "email": "E-poçtunuz (istəyə bağlı)",
-    "hint": "Cavab istəyirsinizsə, e-poçtunuzu əlavə edin.",
-    "send": "Təklifi göndər",
-    "success": "Təşəkkürlər! Bunun rəsmi çimərlik yeri olub-olmadığını yoxlayacağıq.",
-    "invalid": "Yerin adını və şəhəri daxil edin (hər biri ən azı 2 simvol).",
-    "privacy": "Təklifiniz Resend vasitəsilə Gergelyə göndərilir."
+    "note": "Başqa nəsə? (istəyə bağlı)"
   },
   "app": {
     "forecastTab": "Proqnoz",

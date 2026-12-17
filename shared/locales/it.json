@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Invia un messaggio",
-    "intro": "Hai un’idea, hai trovato un problema o vuoi salutare?",
-    "name": "Nome (facoltativo)",
-    "email": "La tua email",
-    "message": "Messaggio",
-    "hint": "10–5.000 caratteri. Gergely potrà rispondere alla tua email.",
-    "send": "Invia messaggio",
-    "sending": "Invio…",
-    "success": "Grazie! Il tuo messaggio è stato inoltrato.",
     "done": "Fatto",
-    "close": "Chiudi",
-    "privacy": "Il messaggio e la tua email saranno inoltrati a Gergely tramite Resend.",
-    "invalid": "Controlla l’email e scrivi un messaggio di 10–5.000 caratteri.",
-    "unavailable": "Invio non riuscito. Il testo è conservato: riprova più tardi.",
-    "rateLimit": "Troppi tentativi. Attendi 10 minuti prima di riprovare."
+    "close": "Chiudi"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Manca un luogo? Suggeriscilo",
     "title": "Suggerisci un luogo mancante",
-    "intro": "Mostriamo solo acque di balneazione ufficiali. Segnalaci quella che manca e la verificheremo.",
     "place": "Nome del luogo",
     "locality": "Località o zona",
     "waterType": "Tipo di acqua",
-    "types": {
-      "coastal": "Mare",
-      "lake": "Lago",
-      "river": "Fiume",
-      "other": "Altro"
-    },
-    "note": "Altro da aggiungere? (facoltativo)",
-    "email": "La tua email (facoltativa)",
-    "hint": "Lascia l'email se vuoi una risposta.",
-    "send": "Invia suggerimento",
-    "success": "Grazie! Verificheremo se è un'area di balneazione ufficiale.",
-    "invalid": "Inserisci il nome del luogo e la località (almeno 2 caratteri ciascuno).",
-    "privacy": "Il tuo suggerimento viene inoltrato a Gergely tramite Resend."
+    "note": "Altro da aggiungere? (facoltativo)"
   },
   "app": {
     "forecastTab": "Previsioni",

@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Envoyer un message",
-    "intro": "Une idée, un problème ou simplement envie de dire bonjour ?",
-    "name": "Nom (facultatif)",
-    "email": "Votre e-mail",
-    "message": "Message",
-    "hint": "10 à 5 000 caractères. Votre e-mail permet à Gergely de vous répondre.",
-    "send": "Envoyer",
-    "sending": "Envoi…",
-    "success": "Merci ! Votre message a été transmis.",
     "done": "Terminé",
-    "close": "Fermer",
-    "privacy": "Votre message et votre e-mail seront transmis à Gergely via Resend.",
-    "invalid": "Vérifiez votre e-mail et saisissez un message de 10 à 5 000 caractères.",
-    "unavailable": "Envoi impossible. Votre texte est conservé ; réessayez plus tard.",
-    "rateLimit": "Trop de tentatives. Veuillez patienter 10 minutes."
+    "close": "Fermer"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Un lieu manque ? Proposez-le",
     "title": "Proposer un lieu manquant",
-    "intro": "Nous ne listons que les sites de baignade officiels. Signalez-en un qui manque, nous vérifierons.",
     "place": "Nom du lieu",
     "locality": "Ville ou secteur",
     "waterType": "Type d'eau",
-    "types": {
-      "coastal": "Mer",
-      "lake": "Lac",
-      "river": "Rivière",
-      "other": "Autre"
-    },
-    "note": "Autre chose ? (facultatif)",
-    "email": "Votre e-mail (facultatif)",
-    "hint": "Indiquez votre e-mail si vous souhaitez une réponse.",
-    "send": "Envoyer la suggestion",
-    "success": "Merci ! Nous vérifierons s'il s'agit d'un site de baignade officiel.",
-    "invalid": "Indiquez le nom du lieu et la ville (au moins 2 caractères chacun).",
-    "privacy": "Votre suggestion est transmise à Gergely via Resend."
+    "note": "Autre chose ? (facultatif)"
   },
   "app": {
     "forecastTab": "Prévisions",

@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Trametter in messadi",
-    "intro": "Has ti in'idea, chattà in problem u vuls salidar?",
-    "name": "Num (facultativ)",
-    "email": "Tia e-mail",
-    "message": "Messadi",
-    "hint": "10–5.000 segns. L'e-mail permetta a Gergely da respunder.",
-    "send": "Trametter il messadi",
-    "sending": "Trametter…",
-    "success": "Grazia! Il messadi è vegnì tramess.",
     "done": "Finì",
-    "close": "Serrar",
-    "privacy": "Tes messadi e tia e-mail vegnan tramess a Gergely via Resend.",
-    "invalid": "Controllescha l'e-mail e scriva in messadi da 10–5.000 segns.",
-    "unavailable": "Il messadi n'ha betg pudì vegnir tramess. Il text è anc qua — emprova pli tard.",
-    "rateLimit": "Memia bleras emprovas. Spetga 10 minutas avant d'emprovar puspè."
+    "close": "Serrar"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Manca in lieu? Propona el",
     "title": "Proponer in lieu che manca",
-    "intro": "Nus mussain mo lieus da bogn uffizials. Di a nus tge che manca e nus controllain.",
     "place": "Num dal lieu",
     "locality": "Lieu u regiun",
     "waterType": "Tip d'aua",
-    "types": {
-      "coastal": "Mar",
-      "lake": "Lai",
-      "river": "Flum",
-      "other": "Auter"
-    },
-    "note": "Insatge auter? (facultativ)",
-    "email": "Tia e-mail (facultativ)",
-    "hint": "Inditgescha tia e-mail sche ti vuls ina resposta.",
-    "send": "Trametter la proposta",
-    "success": "Grazia! Nus controllain sch'i sa tracta d'in lieu da bogn uffizial.",
-    "invalid": "Endatescha il num dal lieu e la vischnanca (mintgamai almain 2 caracters).",
-    "privacy": "Tia proposta vegn tramessa a Gergely via Resend."
+    "note": "Insatge auter? (facultativ)"
   },
   "app": {
     "forecastTab": "Prognosa",

@@ -4,8 +4,6 @@ import { createServer } from 'node:http'
 import { gzipSync } from 'node:zlib'
 import process from 'node:process'
 import weatherAlertsHandler from '../api/weather-alerts.js'
-import contactHandler from '../api/contact.js'
-import suggestPlaceHandler from '../api/suggest-place.js'
 import balatonHandler from '../api/balaton.js'
 import catalogueHandler from '../api/catalogue.js'
 import observationsHandler from '../api/observations.js'
@@ -15,8 +13,6 @@ import webcamsHandler from '../api/webcams.js'
 
 export const ROUTES = {
   '/api/weather-alerts': weatherAlertsHandler,
-  '/api/contact': contactHandler,
-  '/api/suggest-place': suggestPlaceHandler,
   '/api/balaton': balatonHandler,
   '/api/catalogue': catalogueHandler,
   '/api/observations': observationsHandler,

@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Nosūtīt ziņu",
-    "intro": "Vai tev ir ideja, pamanīta problēma vai vēlies sasveicināties?",
-    "name": "Vārds (neobligāti)",
-    "email": "Tavs e-pasts",
-    "message": "Ziņa",
-    "hint": "10–5000 rakstzīmes. E-pasts ļauj Gergely atbildēt.",
-    "send": "Nosūtīt ziņu",
-    "sending": "Sūta…",
-    "success": "Paldies! Tava ziņa ir nosūtīta.",
     "done": "Gatavs",
-    "close": "Aizvērt",
-    "privacy": "Tava ziņa un e-pasts tiks pārsūtīti Gergely ar Resend.",
-    "invalid": "Pārbaudi e-pastu un ievadi 10–5000 rakstzīmju ziņu.",
-    "unavailable": "Ziņu neizdevās nosūtīt. Teksts joprojām ir šeit — mēģini vēlāk.",
-    "rateLimit": "Pārāk daudz mēģinājumu. Pirms nākamā mēģinājuma pagaidi 10 minūtes."
+    "close": "Aizvērt"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Trūkst vietas? Iesaki to",
     "title": "Ieteikt trūkstošu vietu",
-    "intro": "Mēs rādām tikai oficiālas peldvietas. Pastāsti, kuras trūkst, un mēs pārbaudīsim.",
     "place": "Vietas nosaukums",
     "locality": "Apdzīvota vieta vai apkaime",
     "waterType": "Ūdens veids",
-    "types": {
-      "coastal": "Jūra",
-      "lake": "Ezers",
-      "river": "Upe",
-      "other": "Cits"
-    },
-    "note": "Vēl kaut kas? (neobligāti)",
-    "email": "Tavs e-pasts (neobligāti)",
-    "hint": "Pievieno e-pastu, ja vēlies atbildi.",
-    "send": "Sūtīt ieteikumu",
-    "success": "Paldies! Pārbaudīsim, vai tā ir oficiāla peldvieta.",
-    "invalid": "Ievadi vietas nosaukumu un apdzīvoto vietu (katrā vismaz 2 rakstzīmes).",
-    "privacy": "Tavs ieteikums tiek pārsūtīts Gergelijam ar Resend starpniecību."
+    "note": "Vēl kaut kas? (neobligāti)"
   },
   "app": {
     "forecastTab": "Prognoze",

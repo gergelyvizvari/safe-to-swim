@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Dërgo mesazh",
-    "intro": "Ke një ide, vure re problem apo do të përshëndesësh?",
-    "name": "Emri (opsional)",
-    "email": "Emaili yt",
-    "message": "Mesazhi",
-    "hint": "10–5.000 karaktere. Emaili lejon që Gergely të të përgjigjet.",
-    "send": "Dërgo mesazhin",
-    "sending": "Po dërgohet…",
-    "success": "Faleminderit! Mesazhi u dërgua.",
     "done": "U krye",
-    "close": "Mbyll",
-    "privacy": "Mesazhi dhe emaili yt do t'i përcillen Gergely-t përmes Resend.",
-    "invalid": "Kontrollo emailin dhe shkruaj një mesazh me 10–5.000 karaktere.",
-    "unavailable": "Mesazhi nuk u dërgua. Teksti është ende këtu — provo më vonë.",
-    "rateLimit": "Shumë përpjekje. Prit 10 minuta para se të provosh sërish."
+    "close": "Mbyll"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Mungon një vend? Propozoje",
     "title": "Propozo një vend që mungon",
-    "intro": "Shfaqim vetëm zona zyrtare larjeje. Na trego cila mungon dhe do ta kontrollojmë.",
     "place": "Emri i vendit",
     "locality": "Qyteti ose zona",
     "waterType": "Lloji i ujit",
-    "types": {
-      "coastal": "Det",
-      "lake": "Liqen",
-      "river": "Lumë",
-      "other": "Tjetër"
-    },
-    "note": "Diçka tjetër? (opsionale)",
-    "email": "Email-i yt (opsional)",
-    "hint": "Shto email-in nëse do përgjigje.",
-    "send": "Dërgo propozimin",
-    "success": "Faleminderit! Do të kontrollojmë nëse është zonë zyrtare larjeje.",
-    "invalid": "Shkruaj emrin e vendit dhe qytetin (të paktën 2 karaktere secili).",
-    "privacy": "Propozimi yt i përcillet Gergelyt përmes Resend."
+    "note": "Diçka tjetër? (opsionale)"
   },
   "app": {
     "forecastTab": "Parashikimi",

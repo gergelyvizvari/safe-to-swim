@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Poslat zprávu",
-    "intro": "Máte nápad, našli jste problém nebo chcete pozdravit?",
-    "name": "Jméno (nepovinné)",
-    "email": "Váš e-mail",
-    "message": "Zpráva",
-    "hint": "10–5 000 znaků. E-mail umožní Gergelymu odpovědět.",
-    "send": "Odeslat zprávu",
-    "sending": "Odesílám…",
-    "success": "Děkujeme! Zpráva byla odeslána.",
     "done": "Hotovo",
-    "close": "Zavřít",
-    "privacy": "Vaše zpráva a e-mail budou předány Gergelymu prostřednictvím Resend.",
-    "invalid": "Zkontrolujte e-mail a napište zprávu o 10–5 000 znacích.",
-    "unavailable": "Zprávu se nepodařilo odeslat. Text zůstává zde — zkuste to později.",
-    "rateLimit": "Příliš mnoho pokusů. Před dalším pokusem počkejte 10 minut."
+    "close": "Zavřít"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Chybí místo? Navrhněte ho",
     "title": "Navrhnout chybějící místo",
-    "intro": "Zobrazujeme jen oficiální koupací místa. Napište nám, které chybí, a ověříme ho.",
     "place": "Název místa",
     "locality": "Obec nebo oblast",
     "waterType": "Typ vody",
-    "types": {
-      "coastal": "Moře",
-      "lake": "Jezero",
-      "river": "Řeka",
-      "other": "Jiné"
-    },
-    "note": "Ještě něco? (nepovinné)",
-    "email": "Váš e-mail (nepovinné)",
-    "hint": "Uveďte e-mail, pokud chcete odpověď.",
-    "send": "Odeslat návrh",
-    "success": "Děkujeme! Ověříme, zda jde o oficiální koupací místo.",
-    "invalid": "Zadejte název místa a obec (každé alespoň 2 znaky).",
-    "privacy": "Váš návrh bude předán Gergelymu přes Resend."
+    "note": "Ještě něco? (nepovinné)"
   },
   "app": {
     "forecastTab": "Předpověď",

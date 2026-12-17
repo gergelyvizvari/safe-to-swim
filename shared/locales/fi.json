@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Lähetä viesti",
-    "intro": "Onko sinulla idea, havaittu ongelma tai haluatko tervehtiä?",
-    "name": "Nimi (valinnainen)",
-    "email": "Sähköpostisi",
-    "message": "Viesti",
-    "hint": "10–5 000 merkkiä. Sähköpostisi avulla Gergely voi vastata.",
-    "send": "Lähetä viesti",
-    "sending": "Lähetetään…",
-    "success": "Kiitos! Viestisi on lähetetty.",
     "done": "Valmis",
-    "close": "Sulje",
-    "privacy": "Viestisi ja sähköpostisi välitetään Gergelylle Resendin kautta.",
-    "invalid": "Tarkista sähköpostisi ja kirjoita 10–5 000 merkin viesti.",
-    "unavailable": "Viestiä ei voitu lähettää. Tekstisi on yhä tässä — yritä myöhemmin uudelleen.",
-    "rateLimit": "Liian monta yritystä. Odota 10 minuuttia ennen uutta yritystä."
+    "close": "Sulje"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Puuttuuko paikka? Ehdota sitä",
     "title": "Ehdota puuttuvaa paikkaa",
-    "intro": "Näytämme vain virallisia uimarantoja. Kerro, mikä puuttuu, niin tarkistamme sen.",
     "place": "Paikan nimi",
     "locality": "Kunta tai alue",
     "waterType": "Vesistön tyyppi",
-    "types": {
-      "coastal": "Meri",
-      "lake": "Järvi",
-      "river": "Joki",
-      "other": "Muu"
-    },
-    "note": "Jotain muuta? (valinnainen)",
-    "email": "Sähköpostisi (valinnainen)",
-    "hint": "Lisää sähköpostisi, jos haluat vastauksen.",
-    "send": "Lähetä ehdotus",
-    "success": "Kiitos! Tarkistamme, onko kyseessä virallinen uimaranta.",
-    "invalid": "Anna paikan nimi ja kunta (kumpikin vähintään 2 merkkiä).",
-    "privacy": "Ehdotuksesi välitetään Gergelylle Resendin kautta."
+    "note": "Jotain muuta? (valinnainen)"
   },
   "app": {
     "forecastTab": "Ennuste",

@@ -40,7 +40,7 @@ import { useObservations } from './useObservations.js'
 import { compassFor, LANGUAGES, localeFor, makeTranslator } from '../shared/i18n.js'
 import { LocationPickerScreen } from './LocationPickerScreen.jsx'
 import { InstallGuide } from './InstallGuide.jsx'
-import { ContactForm } from './ContactForm.jsx'
+import { mailtoHref } from './mailto.js'
 import { SupportPrompt } from './SupportPrompt.jsx'
 import { usePWAInstall } from './usePWAInstall.js'
 import { getWebcamsForLocation } from '../shared/webcamSources.js'
@@ -709,7 +709,6 @@ export default function App({ location, onSelectLocation: setLocationId, languag
   const [locationPickerOpen, setLocationPickerOpen] = useState(false)
   const [actionsOpen, setActionsOpen] = useState(false)
   const [unitsOpen, setUnitsOpen] = useState(false)
-  const [contactOpen, setContactOpen] = useState(false)
   const [supportOpen, setSupportOpen] = useState(false)
   const [installGuideOpen, setInstallGuideOpen] = useState(false)
   const [selectedSnapshot, setSelectedSnapshot] = useState(null)
@@ -824,7 +823,6 @@ export default function App({ location, onSelectLocation: setLocationId, languag
         </div>
       </AppModal>}
       {unitsOpen && <UnitSettings locale={locale} t={t} onClose={() => setUnitsOpen(false)} />}
-      {contactOpen && <ContactForm onClose={() => setContactOpen(false)} t={t} />}
       {supportOpen && <SupportPrompt onClose={() => setSupportOpen(false)} t={t} />}
       {installGuideOpen && <InstallGuide isIOS={isIOS} onClose={() => setInstallGuideOpen(false)} t={t} />}
       <main>
@@ -849,7 +847,7 @@ export default function App({ location, onSelectLocation: setLocationId, languag
         <span>safe<span>to</span>swim</span>
         <p>{t('footer.tagline')}</p>
         <div className="footer-links">
-          <button type="button" className="contact-trigger" onClick={() => setContactOpen(true)}>{t('contact.title')}</button>
+          <a className="contact-trigger" href={mailtoHref({ subject: 'Safe to Swim' })}>{t('contact.title')}</a>
           <a href="#top">{t('footer.back')} <ArrowUpRight size={14} /></a>
         </div>
       </footer>

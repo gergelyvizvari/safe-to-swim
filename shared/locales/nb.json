@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Send en melding",
-    "intro": "Har du en idé, oppdaget et problem eller vil du si hei?",
-    "name": "Navn (valgfritt)",
-    "email": "E-postadressen din",
-    "message": "Melding",
-    "hint": "10–5 000 tegn. E-postadressen gjør at Gergely kan svare deg.",
-    "send": "Send melding",
-    "sending": "Sender…",
-    "success": "Takk! Meldingen din er sendt inn.",
     "done": "Ferdig",
-    "close": "Lukk",
-    "privacy": "Meldingen og e-postadressen din videresendes til Gergely via Resend.",
-    "invalid": "Sjekk e-postadressen og skriv en melding på 10–5 000 tegn.",
-    "unavailable": "Meldingen kunne ikke sendes. Teksten er fortsatt her — prøv igjen senere.",
-    "rateLimit": "For mange forsøk. Vent 10 minutter før du prøver igjen."
+    "close": "Lukk"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Mangler et sted? Foreslå det",
     "title": "Foreslå et manglende sted",
-    "intro": "Vi viser bare offisielle badeplasser. Fortell oss hvilken som mangler, så sjekker vi den.",
     "place": "Navn på stedet",
     "locality": "By eller område",
     "waterType": "Type vann",
-    "types": {
-      "coastal": "Hav",
-      "lake": "Innsjø",
-      "river": "Elv",
-      "other": "Annet"
-    },
-    "note": "Noe mer? (valgfritt)",
-    "email": "E-posten din (valgfritt)",
-    "hint": "Legg inn e-post hvis du vil ha svar.",
-    "send": "Send forslag",
-    "success": "Takk! Vi sjekker om det er en offisiell badeplass.",
-    "invalid": "Skriv inn navnet på stedet og byen (minst 2 tegn hver).",
-    "privacy": "Forslaget ditt sendes videre til Gergely via Resend."
+    "note": "Noe mer? (valgfritt)"
   },
   "app": {
     "forecastTab": "Prognose",

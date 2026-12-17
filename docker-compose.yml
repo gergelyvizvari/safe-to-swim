@@ -2,7 +2,6 @@
 # Only the api service gets a public domain; db and postgrest stay on the internal network.
 # Coolify generates the SERVICE_PASSWORD_* secrets itself; nobody has to type them.
 # Outside Coolify, set those variables (the JWT one with 64 characters) in an env file.
-# Optional, entered by the owner in Coolify: RESEND_API_KEY, RESEND_FROM_EMAIL (contact form).
 services:
   db:
     build:
@@ -47,8 +46,6 @@ services:
       CRON_SECRET: ${SERVICE_PASSWORD_CRON}
       SOURCE_CHECK_INTERVAL_SECONDS: "60"
       WEBCAM_CHECK_INTERVAL_SECONDS: "600"
-      RESEND_API_KEY: ${RESEND_API_KEY:-}
-      RESEND_FROM_EMAIL: ${RESEND_FROM_EMAIL:-}
     depends_on:
       db:
         condition: service_healthy

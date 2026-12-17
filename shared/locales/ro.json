@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Trimite un mesaj",
-    "intro": "Ai o idee, ai observat o problemă sau vrei să saluți?",
-    "name": "Nume (opțional)",
-    "email": "E-mailul tău",
-    "message": "Mesaj",
-    "hint": "10–5.000 de caractere. E-mailul îi permite lui Gergely să îți răspundă.",
-    "send": "Trimite mesajul",
-    "sending": "Se trimite…",
-    "success": "Mulțumim! Mesajul tău a fost trimis.",
     "done": "Gata",
-    "close": "Închide",
-    "privacy": "Mesajul și e-mailul tău vor fi transmise lui Gergely prin Resend.",
-    "invalid": "Verifică e-mailul și scrie un mesaj de 10–5.000 de caractere.",
-    "unavailable": "Mesajul nu a putut fi trimis. Textul este încă aici — încearcă din nou mai târziu.",
-    "rateLimit": "Prea multe încercări. Așteaptă 10 minute înainte să încerci din nou."
+    "close": "Închide"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Lipsește un loc? Propune-l",
     "title": "Propune un loc care lipsește",
-    "intro": "Afișăm doar zone de îmbăiere oficiale. Spune-ne care lipsește și vom verifica.",
     "place": "Numele locului",
     "locality": "Localitate sau zonă",
     "waterType": "Tipul apei",
-    "types": {
-      "coastal": "Mare",
-      "lake": "Lac",
-      "river": "Râu",
-      "other": "Altul"
-    },
-    "note": "Altceva? (opțional)",
-    "email": "E-mailul tău (opțional)",
-    "hint": "Adaugă e-mailul dacă vrei un răspuns.",
-    "send": "Trimite propunerea",
-    "success": "Mulțumim! Vom verifica dacă este o zonă de îmbăiere oficială.",
-    "invalid": "Introdu numele locului și localitatea (cel puțin 2 caractere fiecare).",
-    "privacy": "Propunerea ta este trimisă lui Gergely prin Resend."
+    "note": "Altceva? (opțional)"
   },
   "app": {
     "forecastTab": "Prognoză",

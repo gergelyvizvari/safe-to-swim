@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Skicka ett meddelande",
-    "intro": "Har du en idé, hittat ett problem eller vill säga hej?",
-    "name": "Namn (valfritt)",
-    "email": "Din e-postadress",
-    "message": "Meddelande",
-    "hint": "10–5 000 tecken. E-postadressen låter Gergely svara.",
-    "send": "Skicka meddelande",
-    "sending": "Skickar…",
-    "success": "Tack! Ditt meddelande har skickats.",
     "done": "Klart",
-    "close": "Stäng",
-    "privacy": "Ditt meddelande och din e-postadress vidarebefordras till Gergely via Resend.",
-    "invalid": "Kontrollera e-postadressen och skriv ett meddelande på 10–5 000 tecken.",
-    "unavailable": "Meddelandet kunde inte skickas. Texten finns kvar — försök igen senare.",
-    "rateLimit": "För många försök. Vänta 10 minuter innan du försöker igen."
+    "close": "Stäng"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Saknas en plats? Föreslå den",
     "title": "Föreslå en plats som saknas",
-    "intro": "Vi visar bara officiella badplatser. Berätta vilken som saknas så kontrollerar vi den.",
     "place": "Platsens namn",
     "locality": "Ort eller område",
     "waterType": "Typ av vatten",
-    "types": {
-      "coastal": "Hav",
-      "lake": "Sjö",
-      "river": "Älv/å",
-      "other": "Annat"
-    },
-    "note": "Något mer? (valfritt)",
-    "email": "Din e-post (valfritt)",
-    "hint": "Ange din e-post om du vill ha svar.",
-    "send": "Skicka förslag",
-    "success": "Tack! Vi kontrollerar om det är en officiell badplats.",
-    "invalid": "Ange platsens namn och orten (minst 2 tecken vardera).",
-    "privacy": "Ditt förslag skickas vidare till Gergely via Resend."
+    "note": "Något mer? (valfritt)"
   },
   "app": {
     "forecastTab": "Prognos",

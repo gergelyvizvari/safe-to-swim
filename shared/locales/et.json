@@ -416,20 +416,8 @@
   },
   "contact": {
     "title": "Saada sõnum",
-    "intro": "Kas sul on idee, leidsid vea või soovid tervitada?",
-    "name": "Nimi (valikuline)",
-    "email": "Sinu e-post",
-    "message": "Sõnum",
-    "hint": "10–5000 märki. E-post võimaldab Gergelyl vastata.",
-    "send": "Saada sõnum",
-    "sending": "Saatmine…",
-    "success": "Aitäh! Sinu sõnum on saadetud.",
     "done": "Valmis",
-    "close": "Sulge",
-    "privacy": "Sinu sõnum ja e-post edastatakse Gergelyle Resendi kaudu.",
-    "invalid": "Kontrolli e-posti ja kirjuta 10–5000 märgiga sõnum.",
-    "unavailable": "Sõnumit ei saanud saata. Tekst on alles — proovi hiljem uuesti.",
-    "rateLimit": "Liiga palju katseid. Oota 10 minutit enne uut katset."
+    "close": "Sulge"
   },
   "windAdvice": {
     "data": {
@@ -647,23 +635,10 @@
   "suggestPlace": {
     "trigger": "Koht on puudu? Soovita seda",
     "title": "Soovita puuduvat kohta",
-    "intro": "Näitame ainult ametlikke supluskohti. Anna teada, mis on puudu, ja me kontrollime.",
     "place": "Koha nimi",
     "locality": "Asula või piirkond",
     "waterType": "Veekogu tüüp",
-    "types": {
-      "coastal": "Meri",
-      "lake": "Järv",
-      "river": "Jõgi",
-      "other": "Muu"
-    },
-    "note": "Midagi veel? (valikuline)",
-    "email": "Sinu e-post (valikuline)",
-    "hint": "Lisa e-post, kui soovid vastust.",
-    "send": "Saada soovitus",
-    "success": "Aitäh! Kontrollime, kas see on ametlik supluskoht.",
-    "invalid": "Sisesta koha nimi ja asula (kumbki vähemalt 2 märki).",
-    "privacy": "Sinu soovitus edastatakse Gergelyle Resendi kaudu."
+    "note": "Midagi veel? (valikuline)"
   },
   "app": {
     "forecastTab": "Prognoos",

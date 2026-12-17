@@ -44,10 +44,6 @@ Sources:
 
 The parsers depend on these public pages' structure. Sanitized HTML fixture tests cover missing values, source schema changes, date handling, station identity and independent source outages. If a layout changes, the affected source fails closed and its official link remains available.
 
-## Contact form
+## Contact
 
-The footer opens a translated contact form. `POST /api/contact` forwards messages to `vizvari.gergely@gmail.com` through Resend, with the visitor's address as Reply-To. The recipient is fixed on the server.
-
-Set `RESEND_API_KEY` and `RESEND_FROM_EMAIL` in `.env.local` for development and in the Vercel project's environment variables for deployment. Restart Vite after editing environment files. `RESEND_FROM_EMAIL` must be a sender on a domain verified in Resend, for example `Safe to Swim <hello@your-domain.com>`. Resend's `onboarding@resend.dev` test sender can only send to the Resend account owner's registered address. Neither variable should have a `VITE_` prefix. `.env.supabase.local` is not loaded by the default Vite development mode.
-
-The handler uses bounded JSON input, server validation, a honeypot, a 10-second provider timeout, and Resend idempotency keys for retries. It includes a best-effort limit of five attempts per IP per ten minutes in each running instance; configure deployment-wide edge rate limiting if abuse requires a shared limit. Provider acceptance is shown as successful submission, not confirmed inbox delivery. Missing configuration or a provider failure preserves the form text and shows an error. The API tests mock Resend and do not send real email.
+The footer's contact link and the location picker's "suggest a missing place" link open the visitor's own mail app with a `mailto:` address (`src/mailto.js`). The place suggestion prefills the subject and a short translated template with the searched name. Nothing is sent through the API, so no mail provider or keys are needed.
