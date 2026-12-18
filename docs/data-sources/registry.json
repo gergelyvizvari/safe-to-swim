@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-16",
+  "lastRun": "2026-12-18",
   "nextCountry": "Spain",
   "entries": [
     {
@@ -19856,6 +19856,186 @@
       "nextReviewAt": "2027-12-16",
       "evidence": "runs/2026-12-16-italy.json",
       "scope": "Shore orientation 88 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0110116500000A01",
+      "name": "DAWRET IX-XATT TAN-NISA",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0120125200000B06",
+      "name": "IL-BAJJA SPINOLA CLOSE TO HOTEL CAVALLIERI",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0120125900000B12",
+      "name": "FONT GHADIR",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0130131500000A12",
+      "name": "IL-BAJJA TA SAN GORG",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0130133500000A05",
+      "name": "QUAY ON TRIQ IS-SALINI",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0130136700000A16",
+      "name": "WIED IZ-ZURRIEQ",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0150153700000C10",
+      "name": "IR-RAMLA TAT-TORRI LITTLE ARMIER",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0150153800000C01",
+      "name": "IL-BAJJA TAL-GNEJNA",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0150155500000C17",
+      "name": "IL-BAJJA TAL-MISTRA LH SIDE OF BAY",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0150155500000C23",
+      "name": "TA L-GHAZZENIN",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0150155500000C29",
+      "name": "IL-BAJJA TAS-SALINA OPP TRIQ IT-TURISTI",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0260262200000D21",
+      "name": "BLUE LAGOON",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0260264200000D07",
+      "name": "IL-BAJJA TAX-XLENDI RH SIDE OF BAY",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0260266300000D16",
+      "name": "IR-RAMLA L-HAMRA RIGHT SIDE OF BAY",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "not-found",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-01-17",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation deferred: complex local coastline (rocky/inlet geometry) needs map review. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-MT0260266600000D12",
+      "name": "IL-BAJJA TA MARSALFORN LH SIDE OF BAY",
+      "country": "Malta",
+      "waterType": "coastal",
+      "provider": "osm-coastline-malta",
+      "status": "candidate",
+      "checkedAt": "2026-12-18",
+      "nextReviewAt": "2027-12-18",
+      "evidence": "runs/2026-12-18.json",
+      "scope": "Shore orientation 90 deg estimated automatically from OSM coastline (data/shorelines/2026-12-18-malta-osm.json); not map-reviewed; import prepared in supabase/imports/20261218_malta_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
     }
   ]
 }

@@ -22731,6 +22731,43 @@
         "sourceTimestamp": "2026-12-16",
         "snapshotFile": "2026-12-16-italy-liguria-osm.json"
       }
+    },
+    {
+      "locationId": "eea-MT0260266600000D12",
+      "latitude": 36.07266,
+      "longitude": 14.25798,
+      "seaBearing": 90,
+      "shoreOrientation": {
+        "seaBearing": 90,
+        "distanceMetres": 4,
+        "radiusMetres": 60,
+        "wayIds": [
+          518601057
+        ],
+        "nearestSegment": 87,
+        "nearestWayId": 518601057,
+        "shorePoint": {
+          "latitude": 36.072664855947224,
+          "longitude": 14.258021977443107
+        },
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatic length-weighted local right normal (OSM: land left, water right); not reviewed on a map plot. Catalogue point may be landward of the mapped shore; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 518601057,
+            "version": 18
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-18",
+        "sourceTimestamp": "2026-12-18",
+        "snapshotFile": "2026-12-18-malta-osm.json"
+      }
     }
   ],
   "licenses": [
