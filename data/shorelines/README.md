@@ -119,3 +119,8 @@ the directed coastline. Baia Garavano, Pennello Ponente Aregai, Cantiere Patrone
 Conca Verde stay unresolved (bays, port structures or a hook at the point); review
 2027-01-15. Values are estimates. The SQL import
 `supabase/imports/20261216_italy_liguria_shore_orientations.sql` is prepared, not applied.
+
+2026-12-18 Malta snapshot: 15 OSM API map extracts (`api.openstreetmap.org/api/0.6/map.json`,
+bbox ±0.004° around each catalogue point; Overpass was rate limited). Only one site passed the automatic
+estimator (Marsalforn, not map-reviewed, `reviewed: false`); 14 rocky/inlet shores were complex and stay
+without a bearing.
