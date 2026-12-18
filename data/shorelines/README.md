@@ -119,3 +119,7 @@ the directed coastline. Baia Garavano, Pennello Ponente Aregai, Cantiere Patrone
 Conca Verde stay unresolved (bays, port structures or a hook at the point); review
 2027-01-15. Values are estimates. The SQL import
 `supabase/imports/20261216_italy_liguria_shore_orientations.sql` is prepared, not applied.
+
+## Spain, Málaga — 2026-12-17
+
+`2026-12-17-spain-malaga-osm.json`: fifteen bounded OSM API map extracts (±0.004°), © OpenStreetMap contributors, ODbL-1.0. Ten simple straight shores were accepted automatically (water right of the directed coastline; nearest coastline ≤150 m, direction spread ≤20°) and are NOT individually plot-reviewed (`reviewed: false`). Five (Algarrobo, Mezquitilla, La Yuca, Torremuelle, Saladillo) are deferred: bays/groynes or no coastline near the point; review 2027-01-16. Values are estimates. The SQL import `supabase/imports/20261217_spain_malaga_shore_orientations.sql` is prepared, not applied.
