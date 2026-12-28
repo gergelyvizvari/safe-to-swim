@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28",
+  "status": "completed-no-change",
+  "summary": "Az 5 nyitott, beolvasztatlan napi PR (#9, #12, #13, #14, #15) miatt új adag továbbra sem indult. Nincs új kamerajelzés-vizsgálat: a 12-27-i állapothoz képest nincs új bizonyíték.",
+  "counts": {
+    "newLocationsReviewed": 0,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "newCamerasVerified": 0,
+    "newCamerasIntegrated": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0
+  },
+  "webcamServerSignals": {
+    "note": "Nem frissítve; lásd 2026-12-26.json (3 jelzett kamera változatlan, 14 egymás utáni hiba)."
+  },
+  "nextStep": "Előbb a #9, #12, #13, #14, #15 PR beolvasztása; utána új adag a registry nextCountry (Spain) szerint.",
+  "blockers": [
+    "Öt nyitott, beolvasztatlan napi PR."
+  ]
+}
