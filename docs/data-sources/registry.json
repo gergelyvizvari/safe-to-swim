@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-16",
+  "lastRun": "2026-12-17",
   "nextCountry": "Spain",
   "entries": [
     {
@@ -19856,6 +19856,186 @@
       "nextReviewAt": "2027-12-16",
       "evidence": "runs/2026-12-16-italy.json",
       "scope": "Shore orientation 88 deg estimated from OSM coastline (data/shorelines/2026-12-16-italy-liguria-osm.json); import prepared in supabase/imports/20261216_italy_liguria_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0251502",
+      "name": "PLAYA BIL BIL - ARROYO DE LA MIEL PM2",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 129 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0251503",
+      "name": "PLAYA BIL BIL - ARROYO DE LA MIEL PM3",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 121 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0251505",
+      "name": "PLAYA TORREVIGIA - TORREQUEBRADA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 149 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0251506",
+      "name": "PLAYA FUENTE DE LA SALUD PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 116 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0251507",
+      "name": "PLAYA MALAPESQUERA - SANTA ANA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 144 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0411509",
+      "name": "PLAYA LA PALOMA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 123 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0411510",
+      "name": "PLAYA ANCHA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 118 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0511512",
+      "name": "PLAYA LA RADA PM2",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 134 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0511513",
+      "name": "PLAYA LA RADA PM3",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 164 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0511514",
+      "name": "PLAYA LA GALERA-DORADA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "candidate",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-12-17",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation 117 deg estimated from OSM coastline (data/shorelines/2026-12-17-spain-malaga-osm.json); import prepared in supabase/imports/20261217_spain_malaga_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0051501",
+      "name": "PLAYA ALGARROBO PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-01-16",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation deferred: not a simple straight shore (dist 11 m, spread 129°, resultant 0.37). No bearing assigned. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0052409",
+      "name": "PLAYA MEZQUITILLA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-01-16",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation deferred: not a simple straight shore (dist 3 m, spread 118°, resultant 0.66). No bearing assigned. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0251504",
+      "name": "PLAYA LA YUCA - ARROYOHONDO PM2",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-01-16",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation deferred: not a simple straight shore (dist 6 m, spread 84°, resultant 0.90). No bearing assigned. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0251508",
+      "name": "PLAYA TORREMUELLE - CARVAJAL PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-01-16",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation deferred: not a simple straight shore (dist 0 m, spread 60°, resultant 0.94). No bearing assigned. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES617M0511511",
+      "name": "PLAYA DEL SALADILLO PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-malaga",
+      "status": "not_found",
+      "checkedAt": "2026-12-17",
+      "nextReviewAt": "2027-01-16",
+      "evidence": "runs/2026-12-17.json",
+      "scope": "Shore orientation deferred: not a simple straight shore (dist 311 m, spread 6°, resultant 1.00). No bearing assigned. No live data source, camera or warning source researched yet."
     }
   ]
 }

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-17",
+  "status": "prepared-awaiting-pr",
+  "note": "Scheduled run. Reduced scope: Spain (Málaga province, EEA ES617M0 bathing waters) shore orientations only. Provider/camera/warning research was NOT performed this run; those remain open for the next run.",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "locationsPrepared": 10,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "cameraSourcePagesBrowserReviewed": 0,
+    "newCamerasVerified": 0,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 0,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 10,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsPreparedInImport": 10,
+    "shoreOrientationsDeferred": 5,
+    "locationsWithNewCoverage": 0
+  },
+  "serverSignals": {
+    "webcamsChecked": 71,
+    "flagged": 0,
+    "note": "GET /api/webcams: 71 entries, none flagged; no camera changes."
+  },
+  "audit": "docs/data-sources/audits/catalogue-audit-2026-12-17.md (21100 locations, 0 errors, 14241 missing bearings, 455 unavailable sources; the 455 unavailable-source locations were not investigated this run).",
+  "providers": [
+    {
+      "sourceId": "osm-coastline-spain-malaga",
+      "status": "prepared",
+      "license": "ODbL-1.0",
+      "evidence": "15 bounded OSM API map extracts (HTTP 200). Directed coastline (land left, water right); automatic acceptance only for simple straight shores (nearest coastline <=150 m, >=30 m segments within 60 m, direction spread <=20 deg, resultant >=0.97). Not individually plot-reviewed, so records carry reviewed:false.",
+      "snapshot": "data/shorelines/2026-12-17-spain-malaga-osm.json",
+      "import": "supabase/imports/20261217_spain_malaga_shore_orientations.sql"
+    }
+  ],
+  "shoreReview": {
+    "determined": [
+      {
+        "locationId": "eea-ES617M0251502",
+        "seaBearing": 129
+      },
+      {
+        "locationId": "eea-ES617M0251503",
+        "seaBearing": 121
+      },
+      {
+        "locationId": "eea-ES617M0251505",
+        "seaBearing": 149
+      },
+      {
+        "locationId": "eea-ES617M0251506",
+        "seaBearing": 116
+      },
+      {
+        "locationId": "eea-ES617M0251507",
+        "seaBearing": 144
+      },
+      {
+        "locationId": "eea-ES617M0411509",
+        "seaBearing": 123
+      },
+      {
+        "locationId": "eea-ES617M0411510",
+        "seaBearing": 118
+      },
+      {
+        "locationId": "eea-ES617M0511512",
+        "seaBearing": 134
+      },
+      {
+        "locationId": "eea-ES617M0511513",
+        "seaBearing": 164
+      },
+      {
+        "locationId": "eea-ES617M0511514",
+        "seaBearing": 117
+      }
+    ],
+    "deferred": [
+      {
+        "locationId": "eea-ES617M0051501",
+        "name": "PLAYA ALGARROBO PM1",
+        "reason": "not a simple straight shore (dist 11 m, spread 129°, resultant 0.37)",
+        "nextReviewAt": "2027-01-16"
+      },
+      {
+        "locationId": "eea-ES617M0052409",
+        "name": "PLAYA MEZQUITILLA PM1",
+        "reason": "not a simple straight shore (dist 3 m, spread 118°, resultant 0.66)",
+        "nextReviewAt": "2027-01-16"
+      },
+      {
+        "locationId": "eea-ES617M0251504",
+        "name": "PLAYA LA YUCA - ARROYOHONDO PM2",
+        "reason": "not a simple straight shore (dist 6 m, spread 84°, resultant 0.90)",
+        "nextReviewAt": "2027-01-16"
+      },
+      {
+        "locationId": "eea-ES617M0251508",
+        "name": "PLAYA TORREMUELLE - CARVAJAL PM1",
+        "reason": "not a simple straight shore (dist 0 m, spread 60°, resultant 0.94)",
+        "nextReviewAt": "2027-01-16"
+      },
+      {
+        "locationId": "eea-ES617M0511511",
+        "name": "PLAYA DEL SALADILLO PM1",
+        "reason": "not a simple straight shore (dist 311 m, spread 6°, resultant 1.00)",
+        "nextReviewAt": "2027-01-16"
+      }
+    ]
+  },
+  "nextCountry": "Spain",
+  "nextStep": "Continue ES617M0 (Málaga/Cádiz) remaining coastal sites, then provider research for Spain (PlatgesCat/Meteocat reuse terms, AEMET warnings) and the 455 unavailable-source locations from the audit.",
+  "nextReviewAt": "2027-01-16"
+}

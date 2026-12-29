@@ -22731,6 +22731,316 @@
         "sourceTimestamp": "2026-12-16",
         "snapshotFile": "2026-12-16-italy-liguria-osm.json"
       }
+    },
+    {
+      "locationId": "eea-ES617M0251502",
+      "latitude": 36.5897,
+      "longitude": -4.5271,
+      "seaBearing": 129,
+      "shoreOrientation": {
+        "seaBearing": 129,
+        "distanceMetres": 14,
+        "radiusMetres": 60,
+        "wayIds": [
+          165552654
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 165552654,
+            "version": 16
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0251503",
+      "latitude": 36.5867,
+      "longitude": -4.5319,
+      "seaBearing": 121,
+      "shoreOrientation": {
+        "seaBearing": 121,
+        "distanceMetres": 56,
+        "radiusMetres": 60,
+        "wayIds": [
+          165552654
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 165552654,
+            "version": 16
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0251505",
+      "latitude": 36.5808,
+      "longitude": -4.5385,
+      "seaBearing": 149,
+      "shoreOrientation": {
+        "seaBearing": 149,
+        "distanceMetres": 3,
+        "radiusMetres": 60,
+        "wayIds": [
+          85763854
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 85763854,
+            "version": 20
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0251506",
+      "latitude": 36.6011,
+      "longitude": -4.5086,
+      "seaBearing": 116,
+      "shoreOrientation": {
+        "seaBearing": 116,
+        "distanceMetres": 1,
+        "radiusMetres": 60,
+        "wayIds": [
+          85763851
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 85763851,
+            "version": 17
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0251507",
+      "latitude": 36.5941,
+      "longitude": -4.5197,
+      "seaBearing": 144,
+      "shoreOrientation": {
+        "seaBearing": 144,
+        "distanceMetres": 22,
+        "radiusMetres": 60,
+        "wayIds": [
+          165552654
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 165552654,
+            "version": 16
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0411509",
+      "latitude": 36.3808,
+      "longitude": -5.2108,
+      "seaBearing": 123,
+      "shoreOrientation": {
+        "seaBearing": 123,
+        "distanceMetres": 11,
+        "radiusMetres": 60,
+        "wayIds": [
+          85763852
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 85763852,
+            "version": 10
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0411510",
+      "latitude": 36.3756,
+      "longitude": -5.2204,
+      "seaBearing": 118,
+      "shoreOrientation": {
+        "seaBearing": 118,
+        "distanceMetres": 45,
+        "radiusMetres": 60,
+        "wayIds": [
+          85763852
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 85763852,
+            "version": 10
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0511512",
+      "latitude": 36.4218,
+      "longitude": -5.1476,
+      "seaBearing": 134,
+      "shoreOrientation": {
+        "seaBearing": 134,
+        "distanceMetres": 20,
+        "radiusMetres": 60,
+        "wayIds": [
+          85763858
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 85763858,
+            "version": 56
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0511513",
+      "latitude": 36.4273,
+      "longitude": -5.1369,
+      "seaBearing": 164,
+      "shoreOrientation": {
+        "seaBearing": 164,
+        "distanceMetres": 14,
+        "radiusMetres": 60,
+        "wayIds": [
+          85763858
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 85763858,
+            "version": 56
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
+    },
+    {
+      "locationId": "eea-ES617M0511514",
+      "latitude": 36.3994,
+      "longitude": -5.1927,
+      "seaBearing": 117,
+      "shoreOrientation": {
+        "seaBearing": 117,
+        "distanceMetres": 10,
+        "radiusMetres": 60,
+        "wayIds": [
+          85763858
+        ],
+        "method": "length-weighted-local-coastline-right-normal",
+        "precision": "estimated",
+        "reviewNote": "Automatically accepted: simple straight directed OSM coastline within 60 m (land left, Mediterranean water right; spread ≤20°). Catalogue sampling point may be landward; no location coordinate changed.",
+        "wayVersions": [
+          {
+            "id": 85763858,
+            "version": 56
+          }
+        ],
+        "source": "OpenStreetMap contributors",
+        "sourceUrl": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "estimated": true,
+        "reviewed": false,
+        "checkedAt": "2026-12-17",
+        "sourceTimestamp": "2026-12-17",
+        "snapshotFile": "2026-12-17-spain-malaga-osm.json"
+      }
     }
   ],
   "licenses": [

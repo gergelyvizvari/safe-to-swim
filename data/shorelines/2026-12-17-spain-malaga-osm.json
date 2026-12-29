@@ -1,0 +1,390 @@
+{
+ "retrievedAt": "2026-12-17",
+ "method": "Automated directed-coastline analysis, accepted only for simple straight shores (nearest coastline ≤150 m, ≥30 m of segments within 60 m, max direction spread ≤20°, resultant ≥0.97); water lies to the right of OSM natural=coastline. Everything else is deferred.",
+ "requests": [
+  {
+   "locationId": "eea-ES617M0051501",
+   "name": "PLAYA ALGARROBO PM1",
+   "latitude": 36.7453,
+   "longitude": -4.0532,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.05874,36.74130,-4.04766,36.74930",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0052409",
+   "name": "PLAYA MEZQUITILLA PM1",
+   "latitude": 36.7443,
+   "longitude": -4.0458,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.05134,36.74030,-4.04026,36.74830",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0251502",
+   "name": "PLAYA BIL BIL - ARROYO DE LA MIEL PM2",
+   "latitude": 36.5897,
+   "longitude": -4.5271,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.53264,36.58570,-4.52156,36.59370",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0251503",
+   "name": "PLAYA BIL BIL - ARROYO DE LA MIEL PM3",
+   "latitude": 36.5867,
+   "longitude": -4.5319,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.53744,36.58270,-4.52636,36.59070",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0251504",
+   "name": "PLAYA LA YUCA - ARROYOHONDO PM2",
+   "latitude": 36.5802,
+   "longitude": -4.5563,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.56184,36.57620,-4.55076,36.58420",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0251505",
+   "name": "PLAYA TORREVIGIA - TORREQUEBRADA PM1",
+   "latitude": 36.5808,
+   "longitude": -4.5385,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.54404,36.57680,-4.53296,36.58480",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0251506",
+   "name": "PLAYA FUENTE DE LA SALUD PM1",
+   "latitude": 36.6011,
+   "longitude": -4.5086,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.51414,36.59710,-4.50306,36.60510",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0251507",
+   "name": "PLAYA MALAPESQUERA - SANTA ANA PM1",
+   "latitude": 36.5941,
+   "longitude": -4.5197,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.52524,36.59010,-4.51416,36.59810",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0251508",
+   "name": "PLAYA TORREMUELLE - CARVAJAL PM1",
+   "latitude": 36.5754,
+   "longitude": -4.5768,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-4.58234,36.57140,-4.57126,36.57940",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0411509",
+   "name": "PLAYA LA PALOMA PM1",
+   "latitude": 36.3808,
+   "longitude": -5.2108,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-5.21634,36.37680,-5.20526,36.38480",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0411510",
+   "name": "PLAYA ANCHA PM1",
+   "latitude": 36.3756,
+   "longitude": -5.2204,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-5.22594,36.37160,-5.21486,36.37960",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0511511",
+   "name": "PLAYA DEL SALADILLO PM1",
+   "latitude": 36.455,
+   "longitude": -5.0412,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-5.04674,36.45100,-5.03566,36.45900",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0511512",
+   "name": "PLAYA LA RADA PM2",
+   "latitude": 36.4218,
+   "longitude": -5.1476,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-5.15314,36.41780,-5.14206,36.42580",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0511513",
+   "name": "PLAYA LA RADA PM3",
+   "latitude": 36.4273,
+   "longitude": -5.1369,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-5.14244,36.42330,-5.13136,36.43130",
+   "status": 200
+  },
+  {
+   "locationId": "eea-ES617M0511514",
+   "name": "PLAYA LA GALERA-DORADA PM1",
+   "latitude": 36.3994,
+   "longitude": -5.1927,
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-5.19824,36.39540,-5.18716,36.40340",
+   "status": 200
+  }
+ ],
+ "results": [
+  {
+   "locationId": "eea-ES617M0251502",
+   "name": "PLAYA BIL BIL - ARROYO DE LA MIEL PM2",
+   "latitude": 36.5897,
+   "longitude": -4.5271,
+   "distanceMetres": 14,
+   "segments": 4,
+   "lengthMetres": 135,
+   "maxSpreadDeg": 18,
+   "seaBearing": 129,
+   "wayVersions": [
+    {
+     "id": 165552654,
+     "version": 16
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0251503",
+   "name": "PLAYA BIL BIL - ARROYO DE LA MIEL PM3",
+   "latitude": 36.5867,
+   "longitude": -4.5319,
+   "distanceMetres": 56,
+   "segments": 3,
+   "lengthMetres": 142,
+   "maxSpreadDeg": 14,
+   "seaBearing": 121,
+   "wayVersions": [
+    {
+     "id": 165552654,
+     "version": 16
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0251505",
+   "name": "PLAYA TORREVIGIA - TORREQUEBRADA PM1",
+   "latitude": 36.5808,
+   "longitude": -4.5385,
+   "distanceMetres": 3,
+   "segments": 3,
+   "lengthMetres": 83,
+   "maxSpreadDeg": 5,
+   "seaBearing": 149,
+   "wayVersions": [
+    {
+     "id": 85763854,
+     "version": 20
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0251506",
+   "name": "PLAYA FUENTE DE LA SALUD PM1",
+   "latitude": 36.6011,
+   "longitude": -4.5086,
+   "distanceMetres": 1,
+   "segments": 4,
+   "lengthMetres": 128,
+   "maxSpreadDeg": 10,
+   "seaBearing": 116,
+   "wayVersions": [
+    {
+     "id": 85763851,
+     "version": 17
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0251507",
+   "name": "PLAYA MALAPESQUERA - SANTA ANA PM1",
+   "latitude": 36.5941,
+   "longitude": -4.5197,
+   "distanceMetres": 22,
+   "segments": 3,
+   "lengthMetres": 148,
+   "maxSpreadDeg": 15,
+   "seaBearing": 144,
+   "wayVersions": [
+    {
+     "id": 165552654,
+     "version": 16
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0411509",
+   "name": "PLAYA LA PALOMA PM1",
+   "latitude": 36.3808,
+   "longitude": -5.2108,
+   "distanceMetres": 11,
+   "segments": 2,
+   "lengthMetres": 129,
+   "maxSpreadDeg": 1,
+   "seaBearing": 123,
+   "wayVersions": [
+    {
+     "id": 85763852,
+     "version": 10
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0411510",
+   "name": "PLAYA ANCHA PM1",
+   "latitude": 36.3756,
+   "longitude": -5.2204,
+   "distanceMetres": 45,
+   "segments": 3,
+   "lengthMetres": 123,
+   "maxSpreadDeg": 1,
+   "seaBearing": 118,
+   "wayVersions": [
+    {
+     "id": 85763852,
+     "version": 10
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0511512",
+   "name": "PLAYA LA RADA PM2",
+   "latitude": 36.4218,
+   "longitude": -5.1476,
+   "distanceMetres": 20,
+   "segments": 2,
+   "lengthMetres": 127,
+   "maxSpreadDeg": 2,
+   "seaBearing": 134,
+   "wayVersions": [
+    {
+     "id": 85763858,
+     "version": 56
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0511513",
+   "name": "PLAYA LA RADA PM3",
+   "latitude": 36.4273,
+   "longitude": -5.1369,
+   "distanceMetres": 14,
+   "segments": 4,
+   "lengthMetres": 121,
+   "maxSpreadDeg": 12,
+   "seaBearing": 164,
+   "wayVersions": [
+    {
+     "id": 85763858,
+     "version": 56
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES617M0511514",
+   "name": "PLAYA LA GALERA-DORADA PM1",
+   "latitude": 36.3994,
+   "longitude": -5.1927,
+   "distanceMetres": 10,
+   "segments": 4,
+   "lengthMetres": 134,
+   "maxSpreadDeg": 11,
+   "seaBearing": 117,
+   "wayVersions": [
+    {
+     "id": 85763858,
+     "version": 56
+    }
+   ]
+  }
+ ],
+ "deferred": [
+  {
+   "locationId": "eea-ES617M0051501",
+   "name": "PLAYA ALGARROBO PM1",
+   "latitude": 36.7453,
+   "longitude": -4.0532,
+   "distanceMetres": 11,
+   "segments": 5,
+   "lengthMetres": 57,
+   "maxSpreadDeg": 129,
+   "seaBearing": 166,
+   "wayVersions": [
+    {
+     "id": 85763859,
+     "version": 6
+    }
+   ],
+   "reason": "not a simple straight shore (dist 11 m, spread 129°, resultant 0.37)"
+  },
+  {
+   "locationId": "eea-ES617M0052409",
+   "name": "PLAYA MEZQUITILLA PM1",
+   "latitude": 36.7443,
+   "longitude": -4.0458,
+   "distanceMetres": 3,
+   "segments": 7,
+   "lengthMetres": 76,
+   "maxSpreadDeg": 118,
+   "seaBearing": 148,
+   "wayVersions": [
+    {
+     "id": 85763859,
+     "version": 6
+    }
+   ],
+   "reason": "not a simple straight shore (dist 3 m, spread 118°, resultant 0.66)"
+  },
+  {
+   "locationId": "eea-ES617M0251504",
+   "name": "PLAYA LA YUCA - ARROYOHONDO PM2",
+   "latitude": 36.5802,
+   "longitude": -4.5563,
+   "distanceMetres": 6,
+   "segments": 10,
+   "lengthMetres": 136,
+   "maxSpreadDeg": 84,
+   "seaBearing": 176,
+   "wayVersions": [
+    {
+     "id": 85763854,
+     "version": 20
+    }
+   ],
+   "reason": "not a simple straight shore (dist 6 m, spread 84°, resultant 0.90)"
+  },
+  {
+   "locationId": "eea-ES617M0251508",
+   "name": "PLAYA TORREMUELLE - CARVAJAL PM1",
+   "latitude": 36.5754,
+   "longitude": -4.5768,
+   "distanceMetres": 0,
+   "segments": 6,
+   "lengthMetres": 141,
+   "maxSpreadDeg": 60,
+   "seaBearing": 139,
+   "wayVersions": [
+    {
+     "id": 85763854,
+     "version": 20
+    }
+   ],
+   "reason": "not a simple straight shore (dist 0 m, spread 60°, resultant 0.94)"
+  },
+  {
+   "locationId": "eea-ES617M0511511",
+   "name": "PLAYA DEL SALADILLO PM1",
+   "latitude": 36.455,
+   "longitude": -5.0412,
+   "distanceMetres": 311,
+   "segments": 2,
+   "lengthMetres": 117,
+   "maxSpreadDeg": 6,
+   "seaBearing": 147,
+   "wayVersions": [
+    {
+     "id": 85763858,
+     "version": 56
+    }
+   ],
+   "reason": "not a simple straight shore (dist 311 m, spread 6°, resultant 1.00)"
+  }
+ ]
+}
