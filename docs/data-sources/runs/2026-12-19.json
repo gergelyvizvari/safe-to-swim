@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-19",
+  "runId": "belgium-nl-source-screen",
+  "status": "closed",
+  "note": "Hálózati korlátok miatt szűk futás: a napi (nem éves) forrásokat nem sikerült igazolni, ezért nincs új integráció.",
+  "counts": {
+    "newLocationsReviewed": 0,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "cameraSourcePagesBrowserReviewed": 0,
+    "newCamerasVerified": 0,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 0,
+    "camerasRemoved": 1,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsPreparedInImport": 0,
+    "locationsWithNewCoverage": 0
+  },
+  "serverSignals": {
+    "webcamsChecked": 71,
+    "flagged": 3,
+    "details": [
+      {
+        "id": "aberdeen-beach",
+        "status": "gone",
+        "action": "removed from shared/webcamSources.js",
+        "evidence": "GET https://online.aberdeencity.gov.uk/services/Webcam/Default.aspx?cam=beach returned HTTP 404 'The resource cannot be found' on 2026-12-19; server flagged 'gone' (3 consecutive failures). No verified replacement found; no nearby substitute added."
+      },
+      {
+        "id": "tynemouth-longsands",
+        "status": "kept",
+        "evidence": "Server: unreachable x3, but the page returned HTTP 200 from the research environment on 2026-12-19 (title 'Weather and Surf – Longsands Lodge'); likely bot filtering. Not browser-reviewed; left unchanged."
+      },
+      {
+        "id": "llandudno-north-parade",
+        "status": "kept",
+        "evidence": "Server: unreachable x3; host did not connect from the research environment either (no HTTP response). Unresolved, re-check next run."
+      }
+    ]
+  },
+  "providers": [
+    {
+      "sourceId": "flanders-vlzwl-ogc",
+      "country": "Belgium",
+      "status": "candidate-annual-only",
+      "evidence": "geo.api.vlaanderen.be OGC API Features 'Vlzwl' reachable (HTTP 200): static EU-reporting bathing-water locations (CYEAR 2022). Not daily data; no closure/temperature fields seen. Daily Flemish advice site zwemwater.vlaanderen.be / zwemwater.be sit behind Cloudflare challenge, not machine-readable from here.",
+      "nextReviewAt": "2027-01-18"
+    },
+    {
+      "sourceId": "netherlands-zwemwater",
+      "country": "Netherlands",
+      "status": "not-found",
+      "evidence": "No public API for zwemwater.nl found (search + probe). Open data is Rijkswaterstaat/PDOK annual 'zwemwateronderzoek' sets only. api.zwemwater.nl no connection.",
+      "nextReviewAt": "2027-01-18"
+    },
+    {
+      "sourceId": "sepa-bathing-waters",
+      "country": "Scotland",
+      "status": "blocked",
+      "evidence": "apps.sepa.org.uk, api.sepa.org.uk: no connection; sepa.org.uk bathing pages 404 from the research environment. Daily SEPA forecast not verified.",
+      "nextReviewAt": "2027-01-18"
+    }
+  ],
+  "nextStep": "Spanyolország (PR #9) és Málta (PR #12) még nyitott; a következő futás olvassa be őket, és Hollandia/Belgium napi forrásait böngészős ellenőrzéssel nézze (Cloudflare mögött lévő oldalak)."
+}
