@@ -176,13 +176,6 @@ export const VERIFIED_WEBCAMS = [
     verification: 'verified', checkedOn: '2026-11-13', verifiedOn: '2026-11-13',
   },
   {
-    id: 'aberdeen-beach', name: 'Aberdeen Beach', latitude: 57.1552, longitude: -2.0797,
-    sourceName: 'Aberdeen City Council', pageUrl: 'https://online.aberdeencity.gov.uk/services/Webcam/Default.aspx?cam=beach',
-    waterType: 'coastal', coverage: 'nearby-shore',
-    locationIds: ['aberdeen', 'sepa-233616'],
-    verification: 'verified', checkedOn: '2026-11-13', verifiedOn: '2026-11-13',
-  },
-  {
     id: 'portrush-east-strand', name: 'Portrush East Strand', latitude: 55.2065, longitude: -6.6533,
     sourceName: 'Surf Forecast', pageUrl: 'https://www.surf-forecast.com/breaks/Portrush_East-Strand/webcams/latest',
     waterType: 'coastal', coverage: 'nearby-shore',

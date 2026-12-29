@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-18",
+  "status": "prepared-awaiting-pr",
+  "note": "Spain (Málaga) is covered by open PR #9 (2026-12-17), so this run took Malta (87 coastal sites, 0 researched, 0 bearings). nextCountry stays Spain until PR #9 is merged.",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "locationsPrepared": 1,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "cameraSourcePagesBrowserReviewed": 0,
+    "newCamerasVerified": 0,
+    "existingCamerasReverified": 1,
+    "newCamerasIntegrated": 0,
+    "camerasRemoved": 1,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 1,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsPreparedInImport": 1,
+    "shoreOrientationsDeferred": 14,
+    "locationsWithNewCoverage": 0
+  },
+  "serverSignals": {
+    "webcamsChecked": 71,
+    "flagged": 1,
+    "note": "GET /api/webcams: aberdeen-beach status gone (2 consecutive failures, checked 2026-12-17). The page path returns HTTP 404 (ASP.NET 'resource cannot be found') on 2026-12-18 though the host root returns 403 to our client. No verified replacement source found (web search only surfaced aggregators). Entry removed from shared/webcamSources.js; re-add only with a verified council page."
+  },
+  "providers": [
+    {
+      "sourceId": "osm-coastline-malta",
+      "status": "prepared",
+      "license": "ODbL-1.0",
+      "evidence": "15 OSM API 0.6 map extracts (bbox +-0.004 deg around each point), snapshot data/shorelines/2026-12-18-malta-osm.json. Overpass was rate limited (429/503). Estimator accepted 1 of 15; 14 complex local coastline.",
+      "import": "supabase/imports/20261218_malta_shore_orientations.sql"
+    }
+  ],
+  "shoreReview": {
+    "determined": [
+      {
+        "locationId": "eea-MT0260266600000D12",
+        "seaBearing": 90,
+        "reviewed": false
+      }
+    ],
+    "deferred": [
+      {
+        "locationId": "eea-MT0110116500000A01",
+        "name": "DAWRET IX-XATT TAN-NISA",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0120125200000B06",
+        "name": "IL-BAJJA SPINOLA CLOSE TO HOTEL CAVALLIERI",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0120125900000B12",
+        "name": "FONT GHADIR",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0130131500000A12",
+        "name": "IL-BAJJA TA SAN GORG",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0130133500000A05",
+        "name": "QUAY ON TRIQ IS-SALINI",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0130136700000A16",
+        "name": "WIED IZ-ZURRIEQ",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0150153700000C10",
+        "name": "IR-RAMLA TAT-TORRI LITTLE ARMIER",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0150153800000C01",
+        "name": "IL-BAJJA TAL-GNEJNA",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0150155500000C17",
+        "name": "IL-BAJJA TAL-MISTRA LH SIDE OF BAY",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0150155500000C23",
+        "name": "TA L-GHAZZENIN",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0150155500000C29",
+        "name": "IL-BAJJA TAS-SALINA OPP TRIQ IT-TURISTI",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0260262200000D21",
+        "name": "BLUE LAGOON",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0260264200000D07",
+        "name": "IL-BAJJA TAX-XLENDI RH SIDE OF BAY",
+        "reason": "complex-local-coastline"
+      },
+      {
+        "locationId": "eea-MT0260266300000D16",
+        "name": "IR-RAMLA L-HAMRA RIGHT SIDE OF BAY",
+        "reason": "complex-local-coastline"
+      }
+    ]
+  },
+  "audit": "docs/data-sources/audits/catalogue-audit-2026-12-18.md (21100 locations, 14241 missing bearing, 455 source_unavailable, 164 possible duplicate pairs)",
+  "nextStep": "Merge or continue PR #9 (Spain/Málaga). Malta: map-review the 14 deferred sites with plots; research Malta national provider (ERA/Environment and Resources Authority bathing water data) for live quality, then lakes-free Wales/Scotland/Bulgaria/Romania (0 researched). Investigate the 455 source_unavailable locations. Aberdeen beach camera: find a verified council or operator source."
+}
