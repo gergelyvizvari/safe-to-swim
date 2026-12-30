@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "status": "completed-no-change",
+  "summary": "Négy nyitott, beolvasztatlan napi kutatási PR (#9 Spanyolország, #12 Málta, #13 Belgium/Hollandia, #14 no-op napló) van, ezért új adagot nem nyitottam átfedő helyszínekkel. Csak a szerver kamerajelzéseit olvastam.",
+  "counts": {
+    "newLocationsReviewed": 0,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "newCamerasVerified": 0,
+    "newCamerasIntegrated": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0
+  },
+  "webcamServerSignals": {
+    "total": 71,
+    "flagged": [
+      {"id": "aberdeen-beach", "status": "gone", "consecutiveFailures": 9, "note": "Változatlan a 2026-12-20 naplóhoz képest; a #12/#13 PR kezeli."},
+      {"id": "llandudno-north-parade", "status": "unreachable", "consecutiveFailures": 9, "note": "Újraellenőrzés 2027-01-03."},
+      {"id": "tynemouth-longsands", "status": "unreachable", "consecutiveFailures": 9, "note": "Újraellenőrzés 2027-01-03."}
+    ]
+  },
+  "nextStep": "Előbb a #9, #12, #13, #14 PR beolvasztása; utána új adag a registry nextCountry szerint.",
+  "blockers": ["Négy nyitott, beolvasztatlan napi PR."]
+}
