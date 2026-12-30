@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-20",
+  "status": "completed-no-change",
+  "summary": "Három nyitott napi kutatási PR (#9 Spanyolország, #12 Málta, #13 Belgium/Hollandia) van beolvasztatlanul, ezért új adagot nem nyitottam átfedő helyszínekkel. Csak a szerver kamerajelzéseit és a katalógus-ellenőrzést futtattam.",
+  "counts": {
+    "newLocationsReviewed": 0,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "newCamerasVerified": 0,
+    "newCamerasIntegrated": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsApplied": 0
+  },
+  "webcamServerSignals": {
+    "total": 71,
+    "flagged": [
+      {"id": "aberdeen-beach", "status": "gone", "evidence": "A hivatalos oldal 404-et ad (2026-12-20). A #12/#13 PR már kiveszi a listából; itt nem nyúltam hozzá az ütközés elkerülésére."},
+      {"id": "llandudno-north-parade", "status": "unreachable", "evidence": "A forrásoldal a kutatókörnyezetből sem érhető el (nincs HTTP-válasz). Egy mérés nem bizonyít végleges megszűnést, ezért a listán maradt; újraellenőrzés 2027-01-03."},
+      {"id": "tynemouth-longsands", "status": "unreachable", "evidence": "Az oldal a kutatókörnyezetből HTTP 200, a szerver felől nem elérhető; élő kép nem igazolt. Újraellenőrzés 2027-01-03."}
+    ]
+  },
+  "audit": "docs/data-sources/audits/catalogue-audit-2026-12-20.md",
+  "auditHighlights": "21100 helyszín, 14241 hiányzó parttájolás, 455 nem elérhető forrású helyszín, 164 lehetséges duplikátum-pár; Magyarország 247 tavi helyszíne 0 kutatott a registryben; Albánia 119 helyszín 0 kutatott.",
+  "nextStep": "Előbb a #9, #12, #13 PR beolvasztása. Utána új adag: a registry nextCountry (Spain) a #9 után lépjen tovább; a biztonsági adatfajták (1–5.) forráskutatása a napi, géppel olvasható hivatalos forrásokra (pl. Albánia, Magyarország tavai).",
+  "blockers": ["Három nyitott, beolvasztatlan napi PR."]
+}
