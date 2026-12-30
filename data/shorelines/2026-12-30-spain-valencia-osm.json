@@ -1,0 +1,422 @@
+{
+ "retrievedAt": "2026-12-30",
+ "method": "Automated directed-coastline analysis (scripts/lib/shore-orientation.mjs, maxSpread 20°, radius 60 m, nearest coastline ≤150 m); water lies to the right of OSM natural=coastline. Everything not accepted is deferred.",
+ "requests": [
+  {
+   "locationId": "eea-ES523M2501075",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.33730,39.40350,-0.32630,39.41450",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 161272486,
+     "version": 6
+    },
+    {
+     "id": 1115008066,
+     "version": 4
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501074",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.31580,39.34190,-0.30480,39.35290",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501076",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32110,39.35380,-0.31010,39.36480",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501066",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32840,39.47170,-0.31740,39.48270",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 12097320,
+     "version": 14
+    },
+    {
+     "id": 1112380097,
+     "version": 2
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M0131012",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32900,39.48480,-0.31800,39.49580",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787602,
+     "version": 15
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501068",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.33880,39.41360,-0.32780,39.42460",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 12099889,
+     "version": 24
+    },
+    {
+     "id": 161272484,
+     "version": 5
+    },
+    {
+     "id": 161272486,
+     "version": 6
+    },
+    {
+     "id": 161272487,
+     "version": 5
+    },
+    {
+     "id": 1115008066,
+     "version": 4
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M0131010",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32670,39.50230,-0.31570,39.51330",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787602,
+     "version": 15
+    },
+    {
+     "id": 13967250,
+     "version": 7
+    },
+    {
+     "id": 13967252,
+     "version": 10
+    },
+    {
+     "id": 162046305,
+     "version": 5
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M0131011",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32490,39.50740,-0.31390,39.51840",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787602,
+     "version": 15
+    },
+    {
+     "id": 13967250,
+     "version": 7
+    },
+    {
+     "id": 13967252,
+     "version": 10
+    },
+    {
+     "id": 161272490,
+     "version": 8
+    },
+    {
+     "id": 162046305,
+     "version": 5
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501067",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32690,39.46230,-0.31590,39.47330",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 12097322,
+     "version": 28
+    },
+    {
+     "id": 1112380097,
+     "version": 2
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501072",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.29010,39.28950,-0.27910,39.30050",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 160701441,
+     "version": 11
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501073",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.29500,39.29840,-0.28400,39.30940",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 160701441,
+     "version": 11
+    },
+    {
+     "id": 1115008062,
+     "version": 1
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501069",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32860,39.37480,-0.31760,39.38580",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501070",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32660,39.36820,-0.31560,39.37920",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501071",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.33130,39.38250,-0.32030,39.39350",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M0132773",
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.32860,39.49320,-0.31760,39.50420",
+   "status": 200,
+   "coastlineWays": [
+    {
+     "id": 4787602,
+     "version": 15
+    }
+   ]
+  }
+ ],
+ "results": [
+  {
+   "locationId": "eea-ES523M2501075",
+   "latitude": 39.409,
+   "longitude": -0.3318,
+   "seaBearing": 77,
+   "distanceMetres": 111,
+   "wayVersions": [
+    {
+     "id": 1115008066,
+     "version": 4
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501074",
+   "latitude": 39.3474,
+   "longitude": -0.3103,
+   "seaBearing": 68,
+   "distanceMetres": 6,
+   "wayVersions": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501076",
+   "latitude": 39.3593,
+   "longitude": -0.3156,
+   "seaBearing": 74,
+   "distanceMetres": 35,
+   "wayVersions": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501066",
+   "latitude": 39.4772,
+   "longitude": -0.3229,
+   "seaBearing": 87,
+   "distanceMetres": 11,
+   "wayVersions": [
+    {
+     "id": 12097320,
+     "version": 14
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M0131012",
+   "latitude": 39.4903,
+   "longitude": -0.3235,
+   "seaBearing": 91,
+   "distanceMetres": 5,
+   "wayVersions": [
+    {
+     "id": 4787602,
+     "version": 15
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501068",
+   "latitude": 39.4191,
+   "longitude": -0.3333,
+   "seaBearing": 104,
+   "distanceMetres": 4,
+   "wayVersions": [
+    {
+     "id": 161272486,
+     "version": 6
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M0131011",
+   "latitude": 39.5129,
+   "longitude": -0.3194,
+   "seaBearing": 103,
+   "distanceMetres": 15,
+   "wayVersions": [
+    {
+     "id": 13967252,
+     "version": 10
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501067",
+   "latitude": 39.4678,
+   "longitude": -0.3214,
+   "seaBearing": 75,
+   "distanceMetres": 14,
+   "wayVersions": [
+    {
+     "id": 1112380097,
+     "version": 2
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501072",
+   "latitude": 39.295,
+   "longitude": -0.2846,
+   "seaBearing": 71,
+   "distanceMetres": 1,
+   "wayVersions": [
+    {
+     "id": 160701441,
+     "version": 11
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501069",
+   "latitude": 39.3803,
+   "longitude": -0.3231,
+   "seaBearing": 75,
+   "distanceMetres": 71,
+   "wayVersions": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501070",
+   "latitude": 39.3737,
+   "longitude": -0.3211,
+   "seaBearing": 76,
+   "distanceMetres": 78,
+   "wayVersions": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M2501071",
+   "latitude": 39.388,
+   "longitude": -0.3258,
+   "seaBearing": 80,
+   "distanceMetres": 84,
+   "wayVersions": [
+    {
+     "id": 4787659,
+     "version": 24
+    }
+   ]
+  },
+  {
+   "locationId": "eea-ES523M0132773",
+   "latitude": 39.4987,
+   "longitude": -0.3231,
+   "seaBearing": 96,
+   "distanceMetres": 13,
+   "wayVersions": [
+    {
+     "id": 4787602,
+     "version": 15
+    }
+   ]
+  }
+ ],
+ "deferred": [
+  {
+   "locationId": "eea-ES523M0131010",
+   "name": "PLAYA DE PORT SAPLAYA PM1",
+   "latitude": 39.5078,
+   "longitude": -0.3212,
+   "reason": "complex-local-coastline",
+   "distanceMetres": 17,
+   "nextReviewAt": "2027-01-29"
+  },
+  {
+   "locationId": "eea-ES523M2501073",
+   "name": "PLAYA DEL RECATI PM2",
+   "latitude": 39.3039,
+   "longitude": -0.2895,
+   "reason": "complex-local-coastline",
+   "distanceMetres": 5,
+   "nextReviewAt": "2027-01-29"
+  }
+ ]
+}

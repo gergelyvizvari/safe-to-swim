@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-30",
+  "status": "prepared-awaiting-pr",
+  "note": "Scheduled run. Reduced scope: Spain (Valencia city coast) shore orientations only. The EA Brighton sample source could not be diagnosed (HTTP 429 from the research environment); no provider, warning or camera research completed this run. Earlier daily PRs #9/#12/#13 are merged; #14/#15 are no-batch run logs.",
+  "counts": {
+    "newLocationsReviewed": 15,
+    "locationsPrepared": 13,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "cameraSourcePagesBrowserReviewed": 0,
+    "newCamerasVerified": 0,
+    "existingCamerasReverified": 0,
+    "newCamerasIntegrated": 0,
+    "camerasRemoved": 0,
+    "locationsWithNewCameraCoverage": 0,
+    "shoreOrientationsDetermined": 13,
+    "shoreOrientationsApplied": 0,
+    "shoreOrientationsPreparedInImport": 13,
+    "shoreOrientationsDeferred": 2,
+    "locationsWithNewCoverage": 0
+  },
+  "serverSignals": {
+    "webcamsChecked": 71,
+    "flagged": 3,
+    "details": [
+      {
+        "id": "aberdeen-beach",
+        "status": "gone",
+        "action": "none; already removed from shared/webcamSources.js on main (server keeps the historical failure series, 17 failures)",
+        "evidence": "GET /api/webcams 2026-12-30"
+      },
+      {
+        "id": "tynemouth-longsands",
+        "status": "kept",
+        "evidence": "unreachable x17 per server; not browser-reviewed this run; unchanged."
+      },
+      {
+        "id": "llandudno-north-parade",
+        "status": "kept",
+        "evidence": "unreachable x17 per server; not browser-reviewed this run; unchanged."
+      }
+    ]
+  },
+  "audit": "docs/data-sources/audits/catalogue-audit-2026-12-30.md (21100 locations, 0 errors, 14241 missing bearings, 455 source_unavailable: Hungary Balaton storm/temperature targets (148 each), 13 EA Brighton sample targets, some Hungarian official-quality targets).",
+  "providers": [
+    {
+      "sourceId": "osm-coastline-spain-valencia",
+      "status": "prepared",
+      "license": "ODbL-1.0",
+      "evidence": "15 bounded OSM API map extracts (HTTP 200). Same acceptance rule as 2026-12-17. Not individually plot-reviewed (reviewed:false).",
+      "snapshot": "data/shorelines/2026-12-30-spain-valencia-osm.json",
+      "import": "supabase/imports/20261230_spain_valencia_shore_orientations.sql"
+    },
+    {
+      "sourceId": "ea-brighton-samples",
+      "status": "failed",
+      "evidence": "13 EA Brighton/Sussex sample targets are unavailable in the audit. Probing the adapter URL from the research environment returned HTTP 429 twice, so the cause (off-season empty collection vs adapter fault) is undetermined. Not evidence of provider failure.",
+      "nextReviewAt": "2027-01-06"
+    },
+    {
+      "sourceId": "balaton-official-storm-temperature",
+      "status": "failed",
+      "evidence": "148 Hungarian targets (official-storm:balaton, official-temperature:balaton) unavailable in the audit; cause not investigated this run.",
+      "nextReviewAt": "2027-01-06"
+    }
+  ],
+  "shoreReview": {
+    "determined": [
+      {
+        "locationId": "eea-ES523M2501075",
+        "seaBearing": 77
+      },
+      {
+        "locationId": "eea-ES523M2501074",
+        "seaBearing": 68
+      },
+      {
+        "locationId": "eea-ES523M2501076",
+        "seaBearing": 74
+      },
+      {
+        "locationId": "eea-ES523M2501066",
+        "seaBearing": 87
+      },
+      {
+        "locationId": "eea-ES523M0131012",
+        "seaBearing": 91
+      },
+      {
+        "locationId": "eea-ES523M2501068",
+        "seaBearing": 104
+      },
+      {
+        "locationId": "eea-ES523M0131011",
+        "seaBearing": 103
+      },
+      {
+        "locationId": "eea-ES523M2501067",
+        "seaBearing": 75
+      },
+      {
+        "locationId": "eea-ES523M2501072",
+        "seaBearing": 71
+      },
+      {
+        "locationId": "eea-ES523M2501069",
+        "seaBearing": 75
+      },
+      {
+        "locationId": "eea-ES523M2501070",
+        "seaBearing": 76
+      },
+      {
+        "locationId": "eea-ES523M2501071",
+        "seaBearing": 80
+      },
+      {
+        "locationId": "eea-ES523M0132773",
+        "seaBearing": 96
+      }
+    ],
+    "deferred": [
+      {
+        "locationId": "eea-ES523M0131010",
+        "name": "PLAYA DE PORT SAPLAYA PM1",
+        "latitude": 39.5078,
+        "longitude": -0.3212,
+        "reason": "complex-local-coastline",
+        "distanceMetres": 17,
+        "nextReviewAt": "2027-01-29"
+      },
+      {
+        "locationId": "eea-ES523M2501073",
+        "name": "PLAYA DEL RECATI PM2",
+        "latitude": 39.3039,
+        "longitude": -0.2895,
+        "reason": "complex-local-coastline",
+        "distanceMetres": 5,
+        "nextReviewAt": "2027-01-29"
+      }
+    ]
+  },
+  "nextStep": "Investigate EA Brighton and Balaton unavailable-source causes first (retry later to avoid 429), then continue with Portugal or a Spain daily-source screen (PlatgesCat, Meteocat, AEMET CAP)."
+}
