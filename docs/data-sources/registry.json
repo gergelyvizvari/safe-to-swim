@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRun": "2026-12-19",
-  "nextCountry": "Spain",
+  "lastRun": "2026-12-30",
+  "nextCountry": "Portugal",
   "entries": [
     {
       "locationId": "eea-SE0441290000000676",
@@ -20201,6 +20201,186 @@
       "nextReviewAt": "2027-12-18",
       "evidence": "runs/2026-12-18.json",
       "scope": "Shore orientation 90 deg estimated automatically from OSM coastline (data/shorelines/2026-12-18-malta-osm.json); not map-reviewed; import prepared in supabase/imports/20261218_malta_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501075",
+      "name": "PLAYA DE L'ARBRE DEL GOS PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 77 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501074",
+      "name": "PLAYA DE LA DEVESA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 68 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501076",
+      "name": "PLAYA DE LA GARROFERA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 74 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501066",
+      "name": "PLAYA DE LA MALVA-ROSA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 87 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M0131012",
+      "name": "PLAYA DE LA PATACONA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 91 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501068",
+      "name": "PLAYA DE PINEDO PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 104 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M0131011",
+      "name": "PLAYA DE PORT SAPLAYA PM3",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 103 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501067",
+      "name": "PLAYA DEL CABANYAL PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 75 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501072",
+      "name": "PLAYA DEL RECATI PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 71 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501069",
+      "name": "PLAYA DEL SALER PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 75 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501070",
+      "name": "PLAYA DEL SALER PM2",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 76 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501071",
+      "name": "PLAYA DEL SALER PM3",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 80 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M0132773",
+      "name": "PLAYA DELS PEIXETS PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "candidate",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-12-30",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation 96 deg estimated automatically from OSM coastline (data/shorelines/2026-12-30-spain-valencia-osm.json); not map-reviewed; import prepared in supabase/imports/20261230_spain_valencia_shore_orientations.sql, not applied. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M0131010",
+      "name": "PLAYA DE PORT SAPLAYA PM1",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "not_found",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-01-29",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation deferred: complex-local-coastline (dist 17 m). No bearing assigned. No live data source, camera or warning source researched yet."
+    },
+    {
+      "locationId": "eea-ES523M2501073",
+      "name": "PLAYA DEL RECATI PM2",
+      "country": "Spain",
+      "waterType": "coastal",
+      "provider": "osm-coastline-spain-valencia",
+      "status": "not_found",
+      "checkedAt": "2026-12-30",
+      "nextReviewAt": "2027-01-29",
+      "evidence": "runs/2026-12-30.json",
+      "scope": "Shore orientation deferred: complex-local-coastline (dist 5 m). No bearing assigned. No live data source, camera or warning source researched yet."
     }
   ]
 }
