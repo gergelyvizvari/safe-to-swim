@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "status": "completed-no-change",
+  "summary": "Négy nyitott, beolvasztatlan napi PR (#14, #15, #16, #17) miatt új adag nem indult; a #16 már a registry nextCountry (Spain) szerinti Valencia-adagot tartalmazza. Csak a szerveres kamerajelzéseket olvastuk.",
+  "counts": {
+    "newLocationsReviewed": 0,
+    "locationsPrepared": 0,
+    "locationsWithNewLiveCoverage": 0,
+    "newDynamicAdapters": 0,
+    "newCamerasVerified": 0,
+    "newCamerasIntegrated": 0,
+    "shoreOrientationsDetermined": 0,
+    "shoreOrientationsPreparedInImport": 0
+  },
+  "webcamServerSignals": {
+    "webcamsChecked": 71,
+    "flagged": 3,
+    "details": [
+      {"id": "tynemouth-longsands", "status": "unreachable", "consecutiveFailures": 19, "action": "változatlan; böngészős vizsgálat nem történt"},
+      {"id": "llandudno-north-parade", "status": "unreachable", "consecutiveFailures": 19, "action": "változatlan; böngészős vizsgálat nem történt"},
+      {"id": "aberdeen-beach", "status": "gone", "consecutiveFailures": 19, "action": "a forrás a main ágon már nincs a listán (#13); a szerver a korábbi telepítés miatt még ellenőrzi"}
+    ]
+  },
+  "nextStep": "Előbb a #14, #15, #16, #17 PR beolvasztása (a #17 és ez a PR csak run-napló); utána új adag a registry nextCountry szerint.",
+  "blockers": ["Négy nyitott, beolvasztatlan napi PR."]
+}
